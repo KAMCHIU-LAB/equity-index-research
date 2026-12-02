@@ -1,0 +1,1909 @@
+{
+  "cutoff": "2026-11-30",
+  "base_currency": "USD",
+  "initial_value": 10000,
+  "sources": {
+    "yahoo_daily_adjusted_market_close": {
+      "VT": {
+        "id": "VT",
+        "first_date": "2008-06-26",
+        "last_date": "2026-11-30",
+        "observations": 4636,
+        "sha256": "78aebcdb1c3f20bd8ffe0de2340af7a0a0af18b707287e06896555c589438cac"
+      },
+      "VTI": {
+        "id": "VTI",
+        "first_date": "2001-06-15",
+        "last_date": "2026-11-30",
+        "observations": 6402,
+        "sha256": "b30cba457ad53256fbff2a03c4557506085fac4dc550aa36b7cf7725b173a8d0"
+      },
+      "VOO": {
+        "id": "VOO",
+        "first_date": "2010-09-09",
+        "last_date": "2026-11-30",
+        "observations": 4081,
+        "sha256": "0152cf777d684c7352f41fe661ed8ad36fc573253ab1e766ab9fe9521ca8e3ec"
+      },
+      "VXUS": {
+        "id": "VXUS",
+        "first_date": "2011-01-28",
+        "last_date": "2026-11-30",
+        "observations": 3983,
+        "sha256": "941efda3a7ac6cf77bcacd6bbeb97fa737885e3cbc2eb60ded3d2a0cff8b8126"
+      },
+      "VEU": {
+        "id": "VEU",
+        "first_date": "2007-03-08",
+        "last_date": "2026-11-30",
+        "observations": 4965,
+        "sha256": "2809b3082ab4454fbc920babf7c58f6c95d9f58a6231758e42fa05adc71141cf"
+      }
+    },
+    "msci_daily_net_total_return_levels": {
+      "MSCI USA": {
+        "id": "984000",
+        "first_date": "2000-12-29",
+        "last_date": "2026-11-30",
+        "observations": 6762,
+        "sha256": "455dd5fb6e9e28031f11f5336cb6a7c3f50c7ca33ea96097bb174d099fc0530e"
+      },
+      "MSCI ACWI": {
+        "id": "892400",
+        "first_date": "2000-12-29",
+        "last_date": "2026-11-30",
+        "observations": 6762,
+        "sha256": "a2c507f85938fbf07591895647d770aa63930a05ff3668beda3b08f328103556"
+      },
+      "MSCI World ex USA": {
+        "id": "991000",
+        "first_date": "2000-12-29",
+        "last_date": "2026-11-30",
+        "observations": 6762,
+        "sha256": "b80b4bc0f4f19600ab18979164ae6eb2a013d4a90ed8b52d53f7b61a809e6f8e"
+      },
+      "MSCI ACWI ex USA": {
+        "id": "899901",
+        "first_date": "2000-12-29",
+        "last_date": "2026-11-30",
+        "observations": 6762,
+        "sha256": "3098bb8debf6e2a5c2b43c62ceac15f6b21e0239c74c0d7ddff7ffd6b1df3067"
+      }
+    }
+  },
+  "etf_all": {
+    "start": "2011-01-28",
+    "end": "2026-11-30",
+    "observations": 3983,
+    "benchmark": "VTI",
+    "tracking_annualization_observations": 252,
+    "series": {
+      "VT": {
+        "full": {
+          "start": "2011-01-28",
+          "end": "2026-11-30",
+          "return": 3.4268544882093463,
+          "benchmark_return": 6.195317214790913,
+          "cagr": 0.09847948910467585,
+          "benchmark_cagr": 0.1326893443871453,
+          "cagr_gap": -0.03420985528246945,
+          "relative_wealth": 0.6152410458164888,
+          "ending_usd": 44268.54488209346,
+          "usd_gap": -27684.62726581567
+        },
+        "absolute_max_drawdown": {
+          "drawdown": -0.3423617581192745,
+          "peak": "2020-02-12",
+          "trough": "2020-03-23",
+          "recovery": "2020-08-24"
+        },
+        "relative_max_drawdown": {
+          "drawdown": -0.41561544830899577,
+          "peak": "2011-06-09",
+          "trough": "2024-12-24",
+          "recovery": null
+        },
+        "daily_active_return_stdev": 0.0026245831516983563,
+        "annualized_tracking_error_to_comparison_benchmark": 0.04166396588762377,
+        "segments": {
+          "2011 first close–2019": {
+            "start": "2011-01-28",
+            "end": "2019-12-31",
+            "return": 1.0849892033048247,
+            "benchmark_return": 1.9600611231694045,
+            "cagr": 0.08583187841385476,
+            "benchmark_cagr": 0.12932667989507696,
+            "cagr_gap": -0.0434948014812222,
+            "relative_wealth": 0.7043736992405006,
+            "ending_usd": 20849.892033048247,
+            "usd_gap": -8750.719198645798
+          },
+          "2020–2024": {
+            "start": "2019-12-31",
+            "end": "2024-12-31",
+            "return": 0.6071174038035507,
+            "benchmark_return": 0.9111266838542087,
+            "cagr": 0.09949120092356956,
+            "benchmark_cagr": 0.13823948280452103,
+            "cagr_gap": -0.038748281880951474,
+            "relative_wealth": 0.8409266729311967,
+            "ending_usd": 16071.174038035508,
+            "usd_gap": -3040.09280050658
+          },
+          "2022": {
+            "start": "2021-12-31",
+            "end": "2022-12-30",
+            "return": -0.18003366097292683,
+            "benchmark_return": -0.19523433521962053,
+            "cagr": -0.1805890367119114,
+            "benchmark_cagr": -0.19583078182589875,
+            "cagr_gap": 0.015241745113987348,
+            "relative_wealth": 1.0188883235355748,
+            "ending_usd": 8199.66339027073,
+            "usd_gap": 152.0067424669369
+          },
+          "2025": {
+            "start": "2024-12-31",
+            "end": "2025-12-31",
+            "return": 0.22433904979182717,
+            "benchmark_return": 0.1709825744388338,
+            "cagr": 0.22450370017666121,
+            "benchmark_cagr": 0.17110537998181097,
+            "cagr_gap": 0.053398320194850246,
+            "relative_wealth": 1.0455655588030959,
+            "ending_usd": 12243.390497918272,
+            "usd_gap": 533.5647535299337
+          },
+          "2026 YTD": {
+            "start": "2025-12-31",
+            "end": "2026-11-30",
+            "return": 0.07905139590447408,
+            "benchmark_return": 0.0861988970442431,
+            "cagr": 0.08675814965647666,
+            "benchmark_cagr": 0.09463248857463014,
+            "cagr_gap": -0.007874338918153478,
+            "relative_wealth": 0.993419712394094,
+            "ending_usd": 10790.513959044742,
+            "usd_gap": -71.47501139769031
+          }
+        },
+        "parity_after_segment": {},
+        "rolling_10y_month_end": {
+          "windows": 71,
+          "wins": 0,
+          "ties": 0,
+          "losses": 71,
+          "first_end": "2021-01-29",
+          "last_end": "2026-11-30",
+          "median_cagr_gap": -0.034567679029895215,
+          "worst_cagr_gap": {
+            "start": "2011-07-29",
+            "end": "2021-07-30",
+            "return": 1.697961105623739,
+            "benchmark_return": 3.1020127185952893,
+            "cagr": 0.10429470388065498,
+            "benchmark_cagr": 0.15152475312387925,
+            "cagr_gap": -0.04723004924322427,
+            "relative_wealth": 0.6577164164785038,
+            "ending_usd": 26979.61105623739,
+            "usd_gap": -14040.516129715503
+          },
+          "best_cagr_gap": {
+            "start": "2016-02-29",
+            "end": "2026-02-27",
+            "return": 2.4241265135231322,
+            "benchmark_return": 3.062010960825199,
+            "cagr": 0.1310344778852066,
+            "benchmark_cagr": 0.15052979111437037,
+            "cagr_gap": -0.019495313229163758,
+            "relative_wealth": 0.8429633860041381,
+            "ending_usd": 34241.265135231326,
+            "usd_gap": -6378.844473020667
+          },
+          "latest": {
+            "start": "2016-11-30",
+            "end": "2026-11-30",
+            "return": 2.0796825253495537,
+            "benchmark_return": 2.7210350170977824,
+            "cagr": 0.119067491545227,
+            "benchmark_cagr": 0.14044151084241618,
+            "cagr_gap": -0.021374019297189184,
+            "relative_wealth": 0.8276413716072871,
+            "ending_usd": 30796.825253495535,
+            "usd_gap": -6413.5249174822875
+          }
+        }
+      },
+      "VTI": {
+        "full": {
+          "start": "2011-01-28",
+          "end": "2026-11-30",
+          "return": 6.195317214790913,
+          "benchmark_return": 6.195317214790913,
+          "cagr": 0.1326893443871453,
+          "benchmark_cagr": 0.1326893443871453,
+          "cagr_gap": 0.0,
+          "relative_wealth": 1.0,
+          "ending_usd": 71953.17214790914,
+          "usd_gap": 0.0
+        },
+        "absolute_max_drawdown": {
+          "drawdown": -0.3500028310193818,
+          "peak": "2020-02-19",
+          "trough": "2020-03-23",
+          "recovery": "2020-08-12"
+        },
+        "relative_max_drawdown": {
+          "drawdown": 0.0,
+          "peak": null,
+          "trough": null,
+          "recovery": null
+        },
+        "daily_active_return_stdev": 0.0,
+        "annualized_tracking_error_to_comparison_benchmark": 0.0,
+        "segments": {
+          "2011 first close–2019": {
+            "start": "2011-01-28",
+            "end": "2019-12-31",
+            "return": 1.9600611231694045,
+            "benchmark_return": 1.9600611231694045,
+            "cagr": 0.12932667989507696,
+            "benchmark_cagr": 0.12932667989507696,
+            "cagr_gap": 0.0,
+            "relative_wealth": 1.0,
+            "ending_usd": 29600.611231694045,
+            "usd_gap": 0.0
+          },
+          "2020–2024": {
+            "start": "2019-12-31",
+            "end": "2024-12-31",
+            "return": 0.9111266838542087,
+            "benchmark_return": 0.9111266838542087,
+            "cagr": 0.13823948280452103,
+            "benchmark_cagr": 0.13823948280452103,
+            "cagr_gap": 0.0,
+            "relative_wealth": 1.0,
+            "ending_usd": 19111.266838542087,
+            "usd_gap": 0.0
+          },
+          "2022": {
+            "start": "2021-12-31",
+            "end": "2022-12-30",
+            "return": -0.19523433521962053,
+            "benchmark_return": -0.19523433521962053,
+            "cagr": -0.19583078182589875,
+            "benchmark_cagr": -0.19583078182589875,
+            "cagr_gap": 0.0,
+            "relative_wealth": 1.0,
+            "ending_usd": 8047.656647803795,
+            "usd_gap": 0.0
+          },
+          "2025": {
+            "start": "2024-12-31",
+            "end": "2025-12-31",
+            "return": 0.1709825744388338,
+            "benchmark_return": 0.1709825744388338,
+            "cagr": 0.17110537998181097,
+            "benchmark_cagr": 0.17110537998181097,
+            "cagr_gap": 0.0,
+            "relative_wealth": 1.0,
+            "ending_usd": 11709.825744388338,
+            "usd_gap": 0.0
+          },
+          "2026 YTD": {
+            "start": "2025-12-31",
+            "end": "2026-11-30",
+            "return": 0.0861988970442431,
+            "benchmark_return": 0.0861988970442431,
+            "cagr": 0.09463248857463014,
+            "benchmark_cagr": 0.09463248857463014,
+            "cagr_gap": 0.0,
+            "relative_wealth": 1.0,
+            "ending_usd": 10861.988970442431,
+            "usd_gap": 0.0
+          }
+        },
+        "parity_after_segment": {},
+        "rolling_10y_month_end": {
+          "windows": 71,
+          "wins": 0,
+          "ties": 71,
+          "losses": 0,
+          "first_end": "2021-01-29",
+          "last_end": "2026-11-30",
+          "median_cagr_gap": 0.0,
+          "worst_cagr_gap": {
+            "start": "2011-01-31",
+            "end": "2021-01-29",
+            "return": 2.548776483247655,
+            "benchmark_return": 2.548776483247655,
+            "cagr": 0.1350874826279269,
+            "benchmark_cagr": 0.1350874826279269,
+            "cagr_gap": 0.0,
+            "relative_wealth": 1.0,
+            "ending_usd": 35487.76483247655,
+            "usd_gap": 0.0
+          },
+          "best_cagr_gap": {
+            "start": "2011-01-31",
+            "end": "2021-01-29",
+            "return": 2.548776483247655,
+            "benchmark_return": 2.548776483247655,
+            "cagr": 0.1350874826279269,
+            "benchmark_cagr": 0.1350874826279269,
+            "cagr_gap": 0.0,
+            "relative_wealth": 1.0,
+            "ending_usd": 35487.76483247655,
+            "usd_gap": 0.0
+          },
+          "latest": {
+            "start": "2016-11-30",
+            "end": "2026-11-30",
+            "return": 2.7210350170977824,
+            "benchmark_return": 2.7210350170977824,
+            "cagr": 0.14044151084241618,
+            "benchmark_cagr": 0.14044151084241618,
+            "cagr_gap": 0.0,
+            "relative_wealth": 1.0,
+            "ending_usd": 37210.35017097782,
+            "usd_gap": 0.0
+          }
+        }
+      },
+      "VOO": {
+        "full": {
+          "start": "2011-01-28",
+          "end": "2026-11-30",
+          "return": 6.591787726560108,
+          "benchmark_return": 6.195317214790913,
+          "cagr": 0.1365315990716851,
+          "benchmark_cagr": 0.1326893443871453,
+          "cagr_gap": 0.003842254684539803,
+          "relative_wealth": 1.0551011859427404,
+          "ending_usd": 75917.87726560108,
+          "usd_gap": 3964.705117691949
+        },
+        "absolute_max_drawdown": {
+          "drawdown": -0.3399299213394168,
+          "peak": "2020-02-19",
+          "trough": "2020-03-23",
+          "recovery": "2020-08-10"
+        },
+        "relative_max_drawdown": {
+          "drawdown": -0.061632658550408226,
+          "peak": "2020-03-18",
+          "trough": "2021-02-12",
+          "recovery": "2023-04-27"
+        },
+        "daily_active_return_stdev": 0.0010287170371364078,
+        "annualized_tracking_error_to_comparison_benchmark": 0.016330376698308793,
+        "segments": {
+          "2011 first close–2019": {
+            "start": "2011-01-28",
+            "end": "2019-12-31",
+            "return": 2.0243841466375083,
+            "benchmark_return": 1.9600611231694045,
+            "cagr": 0.1320508177303905,
+            "benchmark_cagr": 0.12932667989507696,
+            "cagr_gap": 0.002724137835313556,
+            "relative_wealth": 1.0217303024470088,
+            "ending_usd": 30243.841466375085,
+            "usd_gap": 643.2302346810382
+          },
+          "2020–2024": {
+            "start": "2019-12-31",
+            "end": "2024-12-31",
+            "return": 0.9686776106943704,
+            "benchmark_return": 0.9111266838542087,
+            "cagr": 0.14501074067964081,
+            "benchmark_cagr": 0.13823948280452103,
+            "cagr_gap": 0.006771257875119785,
+            "relative_wealth": 1.0301136116859075,
+            "ending_usd": 19686.776106943704,
+            "usd_gap": 575.5092684016172
+          },
+          "2022": {
+            "start": "2021-12-31",
+            "end": "2022-12-30",
+            "return": -0.1817405046292433,
+            "benchmark_return": -0.19523433521962053,
+            "cagr": -0.1823005405111403,
+            "benchmark_cagr": -0.19583078182589875,
+            "cagr_gap": 0.01353024131475844,
+            "relative_wealth": 1.016767403457825,
+            "ending_usd": 8182.594953707567,
+            "usd_gap": 134.93830590377232
+          },
+          "2025": {
+            "start": "2024-12-31",
+            "end": "2025-12-31",
+            "return": 0.17823359684059636,
+            "benchmark_return": 0.1709825744388338,
+            "cagr": 0.1783619956883442,
+            "benchmark_cagr": 0.17110537998181097,
+            "cagr_gap": 0.007256615706533243,
+            "relative_wealth": 1.0061922547440447,
+            "ending_usd": 11782.335968405963,
+            "usd_gap": 72.51022401762563
+          },
+          "2026 YTD": {
+            "start": "2025-12-31",
+            "end": "2026-11-30",
+            "return": 0.08218397580437031,
+            "benchmark_return": 0.0861988970442431,
+            "cagr": 0.09020868661656745,
+            "benchmark_cagr": 0.09463248857463014,
+            "cagr_gap": -0.00442380195806269,
+            "relative_wealth": 0.9963036960810786,
+            "ending_usd": 10821.839758043703,
+            "usd_gap": -40.149212398727926
+          }
+        },
+        "parity_after_segment": {},
+        "rolling_10y_month_end": {
+          "windows": 71,
+          "wins": 68,
+          "ties": 0,
+          "losses": 3,
+          "first_end": "2021-01-29",
+          "last_end": "2026-11-30",
+          "median_cagr_gap": 0.004999537631906081,
+          "worst_cagr_gap": {
+            "start": "2011-02-28",
+            "end": "2021-02-26",
+            "return": 2.4911624624397017,
+            "benchmark_return": 2.529674741089246,
+            "cagr": 0.13323035276824902,
+            "benchmark_cagr": 0.1344747833698774,
+            "cagr_gap": -0.0012444306016283768,
+            "relative_wealth": 0.9890890006942511,
+            "ending_usd": 34911.624624397016,
+            "usd_gap": -385.1227864954421
+          },
+          "best_cagr_gap": {
+            "start": "2015-03-31",
+            "end": "2025-03-31",
+            "return": 2.2411061287403564,
+            "benchmark_return": 2.040517977279764,
+            "cagr": 0.12476368685226191,
+            "benchmark_cagr": 0.11760196250202748,
+            "cagr_gap": 0.007161724350234433,
+            "relative_wealth": 1.0659717038213505,
+            "ending_usd": 32411.061287403565,
+            "usd_gap": 2005.8815146059228
+          },
+          "latest": {
+            "start": "2016-11-30",
+            "end": "2026-11-30",
+            "return": 2.914235443842727,
+            "benchmark_return": 2.7210350170977824,
+            "cagr": 0.14622952616927365,
+            "benchmark_cagr": 0.14044151084241618,
+            "cagr_gap": 0.005788015326857465,
+            "relative_wealth": 1.0519211525441734,
+            "ending_usd": 39142.35443842727,
+            "usd_gap": 1932.0042674494475
+          }
+        }
+      },
+      "VXUS": {
+        "full": {
+          "start": "2011-01-28",
+          "end": "2026-11-30",
+          "return": 1.5753339286527033,
+          "benchmark_return": 6.195317214790913,
+          "cagr": 0.061545074414854906,
+          "benchmark_cagr": 0.1326893443871453,
+          "cagr_gap": -0.0711442699722904,
+          "relative_wealth": 0.35791805305800395,
+          "ending_usd": 25753.339286527033,
+          "usd_gap": -46199.83286138209
+        },
+        "absolute_max_drawdown": {
+          "drawdown": -0.3597232679996605,
+          "peak": "2018-01-26",
+          "trough": "2020-03-23",
+          "recovery": "2020-11-16"
+        },
+        "relative_max_drawdown": {
+          "drawdown": -0.6879346952336791,
+          "peak": "2011-06-07",
+          "trough": "2024-12-24",
+          "recovery": null
+        },
+        "daily_active_return_stdev": 0.005742179230078916,
+        "annualized_tracking_error_to_comparison_benchmark": 0.09115426935809492,
+        "segments": {
+          "2011 first close–2019": {
+            "start": "2011-01-28",
+            "end": "2019-12-31",
+            "return": 0.47674985066921893,
+            "benchmark_return": 1.9600611231694045,
+            "cagr": 0.044659021712100344,
+            "benchmark_cagr": 0.12932667989507696,
+            "cagr_gap": -0.08466765818297661,
+            "relative_wealth": 0.4988916746043505,
+            "ending_usd": 14767.498506692189,
+            "usd_gap": -14833.112725001856
+          },
+          "2020–2024": {
+            "start": "2019-12-31",
+            "end": "2024-12-31",
+            "return": 0.2322516330177371,
+            "benchmark_return": 0.9111266838542087,
+            "cagr": 0.04263442857613908,
+            "benchmark_cagr": 0.13823948280452103,
+            "cagr_gap": -0.09560505422838195,
+            "relative_wealth": 0.644777577241834,
+            "ending_usd": 12322.516330177372,
+            "usd_gap": -6788.750508364716
+          },
+          "2022": {
+            "start": "2021-12-31",
+            "end": "2022-12-30",
+            "return": -0.16080302671713764,
+            "benchmark_return": -0.19523433521962053,
+            "cagr": -0.16130506316759707,
+            "benchmark_cagr": -0.19583078182589875,
+            "cagr_gap": 0.034525718658301674,
+            "relative_wealth": 1.0427842662893418,
+            "ending_usd": 8391.969732828624,
+            "usd_gap": 344.3130850248288
+          },
+          "2025": {
+            "start": "2024-12-31",
+            "end": "2025-12-31",
+            "return": 0.3234882998794737,
+            "benchmark_return": 0.1709825744388338,
+            "cagr": 0.3237347661149008,
+            "benchmark_cagr": 0.17110537998181097,
+            "cagr_gap": 0.15262938613308985,
+            "relative_wealth": 1.1302373995733666,
+            "ending_usd": 13234.882998794737,
+            "usd_gap": 1525.057254406399
+          },
+          "2026 YTD": {
+            "start": "2025-12-31",
+            "end": "2026-11-30",
+            "return": 0.06931856072850517,
+            "benchmark_return": 0.0861988970442431,
+            "cagr": 0.07604341964037609,
+            "benchmark_cagr": 0.09463248857463014,
+            "cagr_gap": -0.01858906893425405,
+            "relative_wealth": 0.9844592584639217,
+            "ending_usd": 10693.185607285051,
+            "usd_gap": -168.80336315737932
+          }
+        },
+        "parity_after_segment": {},
+        "rolling_10y_month_end": {
+          "windows": 71,
+          "wins": 0,
+          "ties": 0,
+          "losses": 71,
+          "first_end": "2021-01-29",
+          "last_end": "2026-11-30",
+          "median_cagr_gap": -0.0745613653305861,
+          "worst_cagr_gap": {
+            "start": "2011-07-29",
+            "end": "2021-07-30",
+            "return": 0.7442439541222248,
+            "benchmark_return": 3.1020127185952893,
+            "cagr": 0.05718333512358309,
+            "benchmark_cagr": 0.15152475312387925,
+            "cagr_gap": -0.09434141800029616,
+            "relative_wealth": 0.4252166128630462,
+            "ending_usd": 17442.439541222247,
+            "usd_gap": -23577.687644730646
+          },
+          "best_cagr_gap": {
+            "start": "2016-02-29",
+            "end": "2026-02-27",
+            "return": 1.733286637619075,
+            "benchmark_return": 3.062010960825199,
+            "cagr": 0.10582285546416248,
+            "benchmark_cagr": 0.15052979111437037,
+            "cagr_gap": -0.04470693565020789,
+            "relative_wealth": 0.6728900202336743,
+            "ending_usd": 27332.86637619075,
+            "usd_gap": -13287.243232061239
+          },
+          "latest": {
+            "start": "2016-11-30",
+            "end": "2026-11-30",
+            "return": 1.3611248642711198,
+            "benchmark_return": 2.7210350170977824,
+            "cagr": 0.08972330181928023,
+            "benchmark_cagr": 0.14044151084241618,
+            "cagr_gap": -0.05071820902313595,
+            "relative_wealth": 0.6345344382468824,
+            "ending_usd": 23611.248642711198,
+            "usd_gap": -13599.101528266627
+          }
+        }
+      },
+      "VEU": {
+        "full": {
+          "start": "2011-01-28",
+          "end": "2026-11-30",
+          "return": 1.6233531567988049,
+          "benchmark_return": 6.195317214790913,
+          "cagr": 0.06278396664574193,
+          "benchmark_cagr": 0.1326893443871453,
+          "cagr_gap": -0.06990537774140337,
+          "relative_wealth": 0.364591730772642,
+          "ending_usd": 26233.531567988048,
+          "usd_gap": -45719.640579921084
+        },
+        "absolute_max_drawdown": {
+          "drawdown": -0.3497722924976766,
+          "peak": "2018-01-26",
+          "trough": "2020-03-23",
+          "recovery": "2020-11-11"
+        },
+        "relative_max_drawdown": {
+          "drawdown": -0.6847283416490366,
+          "peak": "2011-06-07",
+          "trough": "2024-12-24",
+          "recovery": null
+        },
+        "daily_active_return_stdev": 0.00569541829985968,
+        "annualized_tracking_error_to_comparison_benchmark": 0.09041196260349006,
+        "segments": {
+          "2011 first close–2019": {
+            "start": "2011-01-28",
+            "end": "2019-12-31",
+            "return": 0.4840994614491627,
+            "benchmark_return": 1.9600611231694045,
+            "cagr": 0.04524041665720757,
+            "benchmark_cagr": 0.12932667989507696,
+            "cagr_gap": -0.08408626323786939,
+            "relative_wealth": 0.5013745999474848,
+            "ending_usd": 14840.994614491627,
+            "usd_gap": -14759.616617202419
+          },
+          "2020–2024": {
+            "start": "2019-12-31",
+            "end": "2024-12-31",
+            "return": 0.2417151434267164,
+            "benchmark_return": 0.9111266838542087,
+            "cagr": 0.04423029850966431,
+            "benchmark_cagr": 0.13823948280452103,
+            "cagr_gap": -0.09400918429485672,
+            "relative_wealth": 0.6497293737338876,
+            "ending_usd": 12417.151434267163,
+            "usd_gap": -6694.115404274923
+          },
+          "2022": {
+            "start": "2021-12-31",
+            "end": "2022-12-30",
+            "return": -0.15579351005677156,
+            "benchmark_return": -0.19523433521962053,
+            "cagr": -0.1562814027290963,
+            "benchmark_cagr": -0.19583078182589875,
+            "cagr_gap": 0.03954937909680245,
+            "relative_wealth": 1.0490090803931258,
+            "ending_usd": 8442.064899432284,
+            "usd_gap": 394.40825162848967
+          },
+          "2025": {
+            "start": "2024-12-31",
+            "end": "2025-12-31",
+            "return": 0.32350305071530383,
+            "benchmark_return": 0.1709825744388338,
+            "cagr": 0.32374952949979385,
+            "benchmark_cagr": 0.17110537998181097,
+            "cagr_gap": 0.15264414951798289,
+            "relative_wealth": 1.1302499965463295,
+            "ending_usd": 13235.030507153038,
+            "usd_gap": 1525.2047627647003
+          },
+          "2026 YTD": {
+            "start": "2025-12-31",
+            "end": "2026-11-30",
+            "return": 0.07559017774030208,
+            "benchmark_return": 0.0861988970442431,
+            "cagr": 0.0829467072043717,
+            "benchmark_cagr": 0.09463248857463014,
+            "cagr_gap": -0.011685781370258441,
+            "relative_wealth": 0.9902331706165332,
+            "ending_usd": 10755.90177740302,
+            "usd_gap": -106.08719303941028
+          }
+        },
+        "parity_after_segment": {},
+        "rolling_10y_month_end": {
+          "windows": 71,
+          "wins": 0,
+          "ties": 0,
+          "losses": 71,
+          "first_end": "2021-01-29",
+          "last_end": "2026-11-30",
+          "median_cagr_gap": -0.07433758734487683,
+          "worst_cagr_gap": {
+            "start": "2011-07-29",
+            "end": "2021-07-30",
+            "return": 0.7489075894156441,
+            "benchmark_return": 3.1020127185952893,
+            "cagr": 0.05746553605140825,
+            "benchmark_cagr": 0.15152475312387925,
+            "cagr_gap": -0.094059217072471,
+            "relative_wealth": 0.42635352676686666,
+            "ending_usd": 17489.07589415644,
+            "usd_gap": -23531.05129179645
+          },
+          "best_cagr_gap": {
+            "start": "2016-02-29",
+            "end": "2026-02-27",
+            "return": 1.7727188841317827,
+            "benchmark_return": 3.062010960825199,
+            "cagr": 0.10740854633411612,
+            "benchmark_cagr": 0.15052979111437037,
+            "cagr_gap": -0.04312124478025425,
+            "relative_wealth": 0.6825975879613343,
+            "ending_usd": 27727.188841317828,
+            "usd_gap": -12892.920766934161
+          },
+          "latest": {
+            "start": "2016-11-30",
+            "end": "2026-11-30",
+            "return": 1.4000483622933295,
+            "benchmark_return": 2.7210350170977824,
+            "cagr": 0.09150674578419382,
+            "benchmark_cagr": 0.14044151084241618,
+            "cagr_gap": -0.04893476505822236,
+            "relative_wealth": 0.6449948337667741,
+            "ending_usd": 24000.483622933294,
+            "usd_gap": -13209.866548044529
+          }
+        }
+      }
+    }
+  },
+  "etf_early": {
+    "start": "2008-06-26",
+    "end": "2026-11-30",
+    "observations": 4636,
+    "benchmark": "VTI",
+    "tracking_annualization_observations": 252,
+    "series": {
+      "VT": {
+        "full": {
+          "start": "2008-06-26",
+          "end": "2026-11-30",
+          "return": 3.466745344822467,
+          "benchmark_return": 6.779271253969358,
+          "cagr": 0.08460175503750178,
+          "benchmark_cagr": 0.11775027738475452,
+          "cagr_gap": -0.03314852234725274,
+          "relative_wealth": 0.5741855758716884,
+          "ending_usd": 44667.45344822467,
+          "usd_gap": -33125.25909146891
+        },
+        "absolute_max_drawdown": {
+          "drawdown": -0.5026416418497037,
+          "peak": "2008-06-26",
+          "trough": "2009-03-09",
+          "recovery": "2010-12-29"
+        },
+        "relative_max_drawdown": {
+          "drawdown": -0.454044608626215,
+          "peak": "2008-07-07",
+          "trough": "2024-12-24",
+          "recovery": null
+        },
+        "daily_active_return_stdev": 0.003808192689691464,
+        "annualized_tracking_error_to_comparison_benchmark": 0.060453184809226686,
+        "segments": {
+          "2008 from VT first close": {
+            "start": "2008-06-26",
+            "end": "2008-12-31",
+            "return": -0.3304947702886505,
+            "benchmark_return": -0.2955190125633794,
+            "cagr": -0.5413531290789926,
+            "benchmark_cagr": -0.4936584264064968,
+            "cagr_gap": -0.04769470267249576,
+            "relative_wealth": 0.9503524461993835,
+            "ending_usd": 6695.052297113495,
+            "usd_gap": -349.75757725271063
+          },
+          "2009–2010": {
+            "start": "2008-12-31",
+            "end": "2010-12-31",
+            "return": 0.5001948589940959,
+            "benchmark_return": 0.5137050616828396,
+            "cagr": 0.22498945789641156,
+            "benchmark_cagr": 0.23049666169782457,
+            "cagr_gap": -0.005507203801413008,
+            "relative_wealth": 0.9910747456484529,
+            "ending_usd": 15001.94858994096,
+            "usd_gap": -135.102026887437
+          },
+          "2020–2024": {
+            "start": "2019-12-31",
+            "end": "2024-12-31",
+            "return": 0.6071174038035507,
+            "benchmark_return": 0.9111266838542087,
+            "cagr": 0.09949120092356956,
+            "benchmark_cagr": 0.13823948280452103,
+            "cagr_gap": -0.038748281880951474,
+            "relative_wealth": 0.8409266729311967,
+            "ending_usd": 16071.174038035508,
+            "usd_gap": -3040.09280050658
+          },
+          "2022": {
+            "start": "2021-12-31",
+            "end": "2022-12-30",
+            "return": -0.18003366097292683,
+            "benchmark_return": -0.19523433521962053,
+            "cagr": -0.1805890367119114,
+            "benchmark_cagr": -0.19583078182589875,
+            "cagr_gap": 0.015241745113987348,
+            "relative_wealth": 1.0188883235355748,
+            "ending_usd": 8199.66339027073,
+            "usd_gap": 152.0067424669369
+          },
+          "2025": {
+            "start": "2024-12-31",
+            "end": "2025-12-31",
+            "return": 0.22433904979182717,
+            "benchmark_return": 0.1709825744388338,
+            "cagr": 0.22450370017666121,
+            "benchmark_cagr": 0.17110537998181097,
+            "cagr_gap": 0.053398320194850246,
+            "relative_wealth": 1.0455655588030959,
+            "ending_usd": 12243.390497918272,
+            "usd_gap": 533.5647535299337
+          },
+          "2026 YTD": {
+            "start": "2025-12-31",
+            "end": "2026-11-30",
+            "return": 0.07905139590447408,
+            "benchmark_return": 0.0861988970442431,
+            "cagr": 0.08675814965647666,
+            "benchmark_cagr": 0.09463248857463014,
+            "cagr_gap": -0.007874338918153478,
+            "relative_wealth": 0.993419712394094,
+            "ending_usd": 10790.513959044742,
+            "usd_gap": -71.47501139769031
+          }
+        },
+        "parity_after_segment": {},
+        "rolling_10y_month_end": {
+          "windows": 102,
+          "wins": 0,
+          "ties": 0,
+          "losses": 102,
+          "first_end": "2018-06-29",
+          "last_end": "2026-11-30",
+          "median_cagr_gap": -0.03690382705645101,
+          "worst_cagr_gap": {
+            "start": "2010-08-31",
+            "end": "2020-08-31",
+            "return": 1.607820039633808,
+            "benchmark_return": 3.0185512429166703,
+            "cagr": 0.1005789685236178,
+            "benchmark_cagr": 0.14920483024689823,
+            "cagr_gap": -0.04862586172328043,
+            "relative_wealth": 0.6489453243206744,
+            "ending_usd": 26078.20039633808,
+            "usd_gap": -14107.312032828622
+          },
+          "best_cagr_gap": {
+            "start": "2016-02-29",
+            "end": "2026-02-27",
+            "return": 2.4241265135231322,
+            "benchmark_return": 3.062010960825199,
+            "cagr": 0.1310344778852066,
+            "benchmark_cagr": 0.15052979111437037,
+            "cagr_gap": -0.019495313229163758,
+            "relative_wealth": 0.8429633860041381,
+            "ending_usd": 34241.265135231326,
+            "usd_gap": -6378.844473020667
+          },
+          "latest": {
+            "start": "2016-11-30",
+            "end": "2026-11-30",
+            "return": 2.0796825253495537,
+            "benchmark_return": 2.7210350170977824,
+            "cagr": 0.119067491545227,
+            "benchmark_cagr": 0.14044151084241618,
+            "cagr_gap": -0.021374019297189184,
+            "relative_wealth": 0.8276413716072871,
+            "ending_usd": 30796.825253495535,
+            "usd_gap": -6413.5249174822875
+          }
+        }
+      },
+      "VTI": {
+        "full": {
+          "start": "2008-06-26",
+          "end": "2026-11-30",
+          "return": 6.779271253969358,
+          "benchmark_return": 6.779271253969358,
+          "cagr": 0.11775027738475452,
+          "benchmark_cagr": 0.11775027738475452,
+          "cagr_gap": 0.0,
+          "relative_wealth": 1.0,
+          "ending_usd": 77792.71253969357,
+          "usd_gap": 0.0
+        },
+        "absolute_max_drawdown": {
+          "drawdown": -0.4801870878440321,
+          "peak": "2008-08-11",
+          "trough": "2009-03-09",
+          "recovery": "2010-11-04"
+        },
+        "relative_max_drawdown": {
+          "drawdown": 0.0,
+          "peak": null,
+          "trough": null,
+          "recovery": null
+        },
+        "daily_active_return_stdev": 0.0,
+        "annualized_tracking_error_to_comparison_benchmark": 0.0,
+        "segments": {
+          "2008 from VT first close": {
+            "start": "2008-06-26",
+            "end": "2008-12-31",
+            "return": -0.2955190125633794,
+            "benchmark_return": -0.2955190125633794,
+            "cagr": -0.4936584264064968,
+            "benchmark_cagr": -0.4936584264064968,
+            "cagr_gap": 0.0,
+            "relative_wealth": 1.0,
+            "ending_usd": 7044.809874366206,
+            "usd_gap": 0.0
+          },
+          "2009–2010": {
+            "start": "2008-12-31",
+            "end": "2010-12-31",
+            "return": 0.5137050616828396,
+            "benchmark_return": 0.5137050616828396,
+            "cagr": 0.23049666169782457,
+            "benchmark_cagr": 0.23049666169782457,
+            "cagr_gap": 0.0,
+            "relative_wealth": 1.0,
+            "ending_usd": 15137.050616828396,
+            "usd_gap": 0.0
+          },
+          "2020–2024": {
+            "start": "2019-12-31",
+            "end": "2024-12-31",
+            "return": 0.9111266838542087,
+            "benchmark_return": 0.9111266838542087,
+            "cagr": 0.13823948280452103,
+            "benchmark_cagr": 0.13823948280452103,
+            "cagr_gap": 0.0,
+            "relative_wealth": 1.0,
+            "ending_usd": 19111.266838542087,
+            "usd_gap": 0.0
+          },
+          "2022": {
+            "start": "2021-12-31",
+            "end": "2022-12-30",
+            "return": -0.19523433521962053,
+            "benchmark_return": -0.19523433521962053,
+            "cagr": -0.19583078182589875,
+            "benchmark_cagr": -0.19583078182589875,
+            "cagr_gap": 0.0,
+            "relative_wealth": 1.0,
+            "ending_usd": 8047.656647803795,
+            "usd_gap": 0.0
+          },
+          "2025": {
+            "start": "2024-12-31",
+            "end": "2025-12-31",
+            "return": 0.1709825744388338,
+            "benchmark_return": 0.1709825744388338,
+            "cagr": 0.17110537998181097,
+            "benchmark_cagr": 0.17110537998181097,
+            "cagr_gap": 0.0,
+            "relative_wealth": 1.0,
+            "ending_usd": 11709.825744388338,
+            "usd_gap": 0.0
+          },
+          "2026 YTD": {
+            "start": "2025-12-31",
+            "end": "2026-11-30",
+            "return": 0.0861988970442431,
+            "benchmark_return": 0.0861988970442431,
+            "cagr": 0.09463248857463014,
+            "benchmark_cagr": 0.09463248857463014,
+            "cagr_gap": 0.0,
+            "relative_wealth": 1.0,
+            "ending_usd": 10861.988970442431,
+            "usd_gap": 0.0
+          }
+        },
+        "parity_after_segment": {},
+        "rolling_10y_month_end": {
+          "windows": 102,
+          "wins": 0,
+          "ties": 102,
+          "losses": 0,
+          "first_end": "2018-06-29",
+          "last_end": "2026-11-30",
+          "median_cagr_gap": 0.0,
+          "worst_cagr_gap": {
+            "start": "2008-06-30",
+            "end": "2018-06-29",
+            "return": 1.6754863120115853,
+            "benchmark_return": 1.6754863120115853,
+            "cagr": 0.10346091537501811,
+            "benchmark_cagr": 0.10346091537501811,
+            "cagr_gap": 0.0,
+            "relative_wealth": 1.0,
+            "ending_usd": 26754.863120115853,
+            "usd_gap": 0.0
+          },
+          "best_cagr_gap": {
+            "start": "2008-06-30",
+            "end": "2018-06-29",
+            "return": 1.6754863120115853,
+            "benchmark_return": 1.6754863120115853,
+            "cagr": 0.10346091537501811,
+            "benchmark_cagr": 0.10346091537501811,
+            "cagr_gap": 0.0,
+            "relative_wealth": 1.0,
+            "ending_usd": 26754.863120115853,
+            "usd_gap": 0.0
+          },
+          "latest": {
+            "start": "2016-11-30",
+            "end": "2026-11-30",
+            "return": 2.7210350170977824,
+            "benchmark_return": 2.7210350170977824,
+            "cagr": 0.14044151084241618,
+            "benchmark_cagr": 0.14044151084241618,
+            "cagr_gap": 0.0,
+            "relative_wealth": 1.0,
+            "ending_usd": 37210.35017097782,
+            "usd_gap": 0.0
+          }
+        }
+      },
+      "VEU": {
+        "full": {
+          "start": "2008-06-26",
+          "end": "2026-11-30",
+          "return": 1.5391497602554312,
+          "benchmark_return": 6.779271253969358,
+          "cagr": 0.05186377007719911,
+          "benchmark_cagr": 0.11775027738475452,
+          "cagr_gap": -0.06588650730755541,
+          "relative_wealth": 0.32639943734573273,
+          "ending_usd": 25391.49760255431,
+          "usd_gap": -52401.214937139266
+        },
+        "absolute_max_drawdown": {
+          "drawdown": -0.5434689502379935,
+          "peak": "2008-06-30",
+          "trough": "2009-03-09",
+          "recovery": "2011-02-18"
+        },
+        "relative_max_drawdown": {
+          "drawdown": -0.7165545871862227,
+          "peak": "2008-06-30",
+          "trough": "2024-12-24",
+          "recovery": null
+        },
+        "daily_active_return_stdev": 0.006281571579623268,
+        "annualized_tracking_error_to_comparison_benchmark": 0.099716857454006,
+        "segments": {
+          "2008 from VT first close": {
+            "start": "2008-06-26",
+            "end": "2008-12-31",
+            "return": -0.37006233297054236,
+            "benchmark_return": -0.2955190125633794,
+            "cagr": -0.5925451445425198,
+            "benchmark_cagr": -0.4936584264064968,
+            "cagr_gap": -0.09888671813602301,
+            "relative_wealth": 0.8941868954073522,
+            "ending_usd": 6299.376670294577,
+            "usd_gap": -745.4332040716293
+          },
+          "2009–2010": {
+            "start": "2008-12-31",
+            "end": "2010-12-31",
+            "return": 0.5387607789425344,
+            "benchmark_return": 0.5137050616828396,
+            "cagr": 0.24064557469975134,
+            "benchmark_cagr": 0.23049666169782457,
+            "cagr_gap": 0.010148913001926774,
+            "relative_wealth": 1.016552575461325,
+            "ending_usd": 15387.607789425343,
+            "usd_gap": 250.557172596948
+          },
+          "2020–2024": {
+            "start": "2019-12-31",
+            "end": "2024-12-31",
+            "return": 0.2417151434267164,
+            "benchmark_return": 0.9111266838542087,
+            "cagr": 0.04423029850966431,
+            "benchmark_cagr": 0.13823948280452103,
+            "cagr_gap": -0.09400918429485672,
+            "relative_wealth": 0.6497293737338876,
+            "ending_usd": 12417.151434267163,
+            "usd_gap": -6694.115404274923
+          },
+          "2022": {
+            "start": "2021-12-31",
+            "end": "2022-12-30",
+            "return": -0.15579351005677156,
+            "benchmark_return": -0.19523433521962053,
+            "cagr": -0.1562814027290963,
+            "benchmark_cagr": -0.19583078182589875,
+            "cagr_gap": 0.03954937909680245,
+            "relative_wealth": 1.0490090803931258,
+            "ending_usd": 8442.064899432284,
+            "usd_gap": 394.40825162848967
+          },
+          "2025": {
+            "start": "2024-12-31",
+            "end": "2025-12-31",
+            "return": 0.32350305071530383,
+            "benchmark_return": 0.1709825744388338,
+            "cagr": 0.32374952949979385,
+            "benchmark_cagr": 0.17110537998181097,
+            "cagr_gap": 0.15264414951798289,
+            "relative_wealth": 1.1302499965463295,
+            "ending_usd": 13235.030507153038,
+            "usd_gap": 1525.2047627647003
+          },
+          "2026 YTD": {
+            "start": "2025-12-31",
+            "end": "2026-11-30",
+            "return": 0.07559017774030208,
+            "benchmark_return": 0.0861988970442431,
+            "cagr": 0.0829467072043717,
+            "benchmark_cagr": 0.09463248857463014,
+            "cagr_gap": -0.011685781370258441,
+            "relative_wealth": 0.9902331706165332,
+            "ending_usd": 10755.90177740302,
+            "usd_gap": -106.08719303941028
+          }
+        },
+        "parity_after_segment": {},
+        "rolling_10y_month_end": {
+          "windows": 102,
+          "wins": 0,
+          "ties": 0,
+          "losses": 102,
+          "first_end": "2018-06-29",
+          "last_end": "2026-11-30",
+          "median_cagr_gap": -0.07595336702177491,
+          "worst_cagr_gap": {
+            "start": "2010-08-31",
+            "end": "2020-08-31",
+            "return": 0.7065027327365496,
+            "benchmark_return": 3.0185512429166703,
+            "cagr": 0.054889684105003944,
+            "benchmark_cagr": 0.14920483024689823,
+            "cagr_gap": -0.09431514614189429,
+            "relative_wealth": 0.42465620806616056,
+            "ending_usd": 17065.027327365497,
+            "usd_gap": -23120.48510180121
+          },
+          "best_cagr_gap": {
+            "start": "2016-02-29",
+            "end": "2026-02-27",
+            "return": 1.7727188841317827,
+            "benchmark_return": 3.062010960825199,
+            "cagr": 0.10740854633411612,
+            "benchmark_cagr": 0.15052979111437037,
+            "cagr_gap": -0.04312124478025425,
+            "relative_wealth": 0.6825975879613343,
+            "ending_usd": 27727.188841317828,
+            "usd_gap": -12892.920766934161
+          },
+          "latest": {
+            "start": "2016-11-30",
+            "end": "2026-11-30",
+            "return": 1.4000483622933295,
+            "benchmark_return": 2.7210350170977824,
+            "cagr": 0.09150674578419382,
+            "benchmark_cagr": 0.14044151084241618,
+            "cagr_gap": -0.04893476505822236,
+            "relative_wealth": 0.6449948337667741,
+            "ending_usd": 24000.483622933294,
+            "usd_gap": -13209.866548044529
+          }
+        }
+      }
+    }
+  },
+  "msci": {
+    "start": "2000-12-29",
+    "end": "2026-11-30",
+    "observations": 6762,
+    "benchmark": "MSCI USA",
+    "tracking_annualization_observations": 260,
+    "series": {
+      "MSCI USA": {
+        "full": {
+          "start": "2000-12-29",
+          "end": "2026-11-30",
+          "return": 6.807927607240032,
+          "benchmark_return": 6.807927607240032,
+          "cagr": 0.08251659307754067,
+          "benchmark_cagr": 0.08251659307754067,
+          "cagr_gap": 0.0,
+          "relative_wealth": 1.0,
+          "ending_usd": 78079.27607240032,
+          "usd_gap": 0.0
+        },
+        "absolute_max_drawdown": {
+          "drawdown": -0.5536481488604208,
+          "peak": "2007-10-09",
+          "trough": "2009-03-09",
+          "recovery": "2012-09-13"
+        },
+        "relative_max_drawdown": {
+          "drawdown": 0.0,
+          "peak": null,
+          "trough": null,
+          "recovery": null
+        },
+        "daily_active_return_stdev": 0.0,
+        "annualized_tracking_error_to_comparison_benchmark": 0.0,
+        "segments": {
+          "2001–2010": {
+            "start": "2000-12-29",
+            "end": "2010-12-31",
+            "return": 0.09591016902055993,
+            "benchmark_return": 0.09591016902055993,
+            "cagr": 0.009196605900348542,
+            "benchmark_cagr": 0.009196605900348542,
+            "cagr_gap": 0.0,
+            "relative_wealth": 1.0,
+            "ending_usd": 10959.1016902056,
+            "usd_gap": 0.0
+          },
+          "2011–2020": {
+            "start": "2010-12-31",
+            "end": "2020-12-31",
+            "return": 2.5247386253206416,
+            "benchmark_return": 2.5247386253206416,
+            "cagr": 0.13423770359464604,
+            "benchmark_cagr": 0.13423770359464604,
+            "cagr_gap": 0.0,
+            "relative_wealth": 1.0,
+            "ending_usd": 35247.386253206416,
+            "usd_gap": 0.0
+          },
+          "2008": {
+            "start": "2007-12-31",
+            "end": "2008-12-31",
+            "return": -0.3757119543754851,
+            "benchmark_return": -0.3757119543754851,
+            "cagr": -0.37510290647905253,
+            "benchmark_cagr": -0.37510290647905253,
+            "cagr_gap": 0.0,
+            "relative_wealth": 1.0,
+            "ending_usd": 6242.880456245149,
+            "usd_gap": 0.0
+          },
+          "2020–2024": {
+            "start": "2019-12-31",
+            "end": "2024-12-31",
+            "return": 0.9282808245249412,
+            "benchmark_return": 0.9282808245249412,
+            "cagr": 0.14027465902444414,
+            "benchmark_cagr": 0.14027465902444414,
+            "cagr_gap": 0.0,
+            "relative_wealth": 1.0,
+            "ending_usd": 19282.808245249413,
+            "usd_gap": 0.0
+          },
+          "2022": {
+            "start": "2021-12-31",
+            "end": "2022-12-30",
+            "return": -0.19845115906507726,
+            "benchmark_return": -0.19845115906507726,
+            "cagr": -0.19905617187695523,
+            "benchmark_cagr": -0.19905617187695523,
+            "cagr_gap": 0.0,
+            "relative_wealth": 1.0,
+            "ending_usd": 8015.488409349227,
+            "usd_gap": 0.0
+          },
+          "2025": {
+            "start": "2024-12-31",
+            "end": "2025-12-31",
+            "return": 0.17313264183938082,
+            "benchmark_return": 0.17313264183938082,
+            "cagr": 0.17325710279924889,
+            "benchmark_cagr": 0.17325710279924889,
+            "cagr_gap": 0.0,
+            "relative_wealth": 1.0,
+            "ending_usd": 11731.326418393808,
+            "usd_gap": 0.0
+          },
+          "2026 YTD": {
+            "start": "2025-12-31",
+            "end": "2026-11-30",
+            "return": 0.0787348776769996,
+            "benchmark_return": 0.0787348776769996,
+            "cagr": 0.08640955688195229,
+            "benchmark_cagr": 0.08640955688195229,
+            "cagr_gap": 0.0,
+            "relative_wealth": 1.0,
+            "ending_usd": 10787.348776769995,
+            "usd_gap": 0.0
+          }
+        },
+        "parity_after_segment": {
+          "2001–2010": {
+            "trailing": null,
+            "recovery": "2010-12-31",
+            "years_after_period_end": 0.0
+          },
+          "2011–2020": {
+            "trailing": null,
+            "recovery": "2020-12-31",
+            "years_after_period_end": 0.0
+          }
+        },
+        "rolling_10y_month_end": {
+          "windows": 192,
+          "wins": 0,
+          "ties": 192,
+          "losses": 0,
+          "first_end": "2010-12-31",
+          "last_end": "2026-11-30",
+          "median_cagr_gap": 0.0,
+          "worst_cagr_gap": {
+            "start": "2000-12-29",
+            "end": "2010-12-31",
+            "return": 0.09591016902055993,
+            "benchmark_return": 0.09591016902055993,
+            "cagr": 0.009196605900348542,
+            "benchmark_cagr": 0.009196605900348542,
+            "cagr_gap": 0.0,
+            "relative_wealth": 1.0,
+            "ending_usd": 10959.1016902056,
+            "usd_gap": 0.0
+          },
+          "best_cagr_gap": {
+            "start": "2000-12-29",
+            "end": "2010-12-31",
+            "return": 0.09591016902055993,
+            "benchmark_return": 0.09591016902055993,
+            "cagr": 0.009196605900348542,
+            "benchmark_cagr": 0.009196605900348542,
+            "cagr_gap": 0.0,
+            "relative_wealth": 1.0,
+            "ending_usd": 10959.1016902056,
+            "usd_gap": 0.0
+          },
+          "latest": {
+            "start": "2016-11-30",
+            "end": "2026-11-30",
+            "return": 2.7421824908512766,
+            "benchmark_return": 2.7421824908512766,
+            "cagr": 0.14108807286076108,
+            "benchmark_cagr": 0.14108807286076108,
+            "cagr_gap": 0.0,
+            "relative_wealth": 1.0,
+            "ending_usd": 37421.82490851277,
+            "usd_gap": 0.0
+          }
+        }
+      },
+      "MSCI ACWI": {
+        "full": {
+          "start": "2000-12-29",
+          "end": "2026-11-30",
+          "return": 5.011165280459725,
+          "benchmark_return": 6.807927607240032,
+          "cagr": 0.07164931212303394,
+          "benchmark_cagr": 0.08251659307754067,
+          "cagr_gap": -0.01086728095450673,
+          "relative_wealth": 0.7698797405454645,
+          "ending_usd": 60111.65280459725,
+          "usd_gap": -17967.62326780307
+        },
+        "absolute_max_drawdown": {
+          "drawdown": -0.5838466053811793,
+          "peak": "2007-10-31",
+          "trough": "2009-03-09",
+          "recovery": "2013-05-17"
+        },
+        "relative_max_drawdown": {
+          "drawdown": -0.44531449490724895,
+          "peak": "2007-11-07",
+          "trough": "2024-12-24",
+          "recovery": null
+        },
+        "daily_active_return_stdev": 0.005334930878942557,
+        "annualized_tracking_error_to_comparison_benchmark": 0.08602317563078363,
+        "segments": {
+          "2001–2010": {
+            "start": "2000-12-29",
+            "end": "2010-12-31",
+            "return": 0.3700250410979684,
+            "benchmark_return": 0.09591016902055993,
+            "cagr": 0.03196972621735017,
+            "benchmark_cagr": 0.009196605900348542,
+            "cagr_gap": 0.022773120317001627,
+            "relative_wealth": 1.2501253112035553,
+            "ending_usd": 13700.250410979685,
+            "usd_gap": 2741.1487207740847
+          },
+          "2011–2020": {
+            "start": "2010-12-31",
+            "end": "2020-12-31",
+            "return": 1.3956080757192821,
+            "benchmark_return": 2.5247386253206416,
+            "cagr": 0.09127851430002965,
+            "benchmark_cagr": 0.13423770359464604,
+            "cagr_gap": -0.042959189294616396,
+            "relative_wealth": 0.6796555235358356,
+            "ending_usd": 23956.08075719282,
+            "usd_gap": -11291.305496013594
+          },
+          "2008": {
+            "start": "2007-12-31",
+            "end": "2008-12-31",
+            "return": -0.42194966073442897,
+            "benchmark_return": -0.3757119543754851,
+            "cagr": -0.4212935625061909,
+            "benchmark_cagr": -0.37510290647905253,
+            "cagr_gap": -0.046190656027138344,
+            "relative_wealth": 0.9259353007269435,
+            "ending_usd": 5780.503392655711,
+            "usd_gap": -462.37706358943865
+          },
+          "2020–2024": {
+            "start": "2019-12-31",
+            "end": "2024-12-31",
+            "return": 0.615183799613966,
+            "benchmark_return": 0.9282808245249412,
+            "cagr": 0.10059222337376172,
+            "benchmark_cagr": 0.14027465902444414,
+            "cagr_gap": -0.03968243565068241,
+            "relative_wealth": 0.8376289278362186,
+            "ending_usd": 16151.83799613966,
+            "usd_gap": -3130.9702491097523
+          },
+          "2022": {
+            "start": "2021-12-31",
+            "end": "2022-12-30",
+            "return": -0.1836399989710864,
+            "benchmark_return": -0.19845115906507726,
+            "cagr": -0.18420520665583617,
+            "benchmark_cagr": -0.19905617187695523,
+            "cagr_gap": 0.014850965221119061,
+            "relative_wealth": 1.0184781754243637,
+            "ending_usd": 8163.600010289136,
+            "usd_gap": 148.1116009399086
+          },
+          "2025": {
+            "start": "2024-12-31",
+            "end": "2025-12-31",
+            "return": 0.2233740437183993,
+            "benchmark_return": 0.17313264183938082,
+            "cagr": 0.22353792336075817,
+            "benchmark_cagr": 0.17325710279924889,
+            "cagr_gap": 0.05028082056150929,
+            "relative_wealth": 1.0428267018469828,
+            "ending_usd": 12233.740437183993,
+            "usd_gap": 502.41401879018485
+          },
+          "2026 YTD": {
+            "start": "2025-12-31",
+            "end": "2026-11-30",
+            "return": 0.07756715344231102,
+            "benchmark_return": 0.0787348776769996,
+            "cagr": 0.08512358345405646,
+            "benchmark_cagr": 0.08640955688195229,
+            "cagr_gap": -0.0012859734278958257,
+            "relative_wealth": 0.998917505812732,
+            "ending_usd": 10775.67153442311,
+            "usd_gap": -11.67724234688583
+          }
+        },
+        "parity_after_segment": {
+          "2001–2010": {
+            "trailing": "benchmark",
+            "recovery": "2014-12-09",
+            "years_after_period_end": 3.9398481830564624
+          },
+          "2011–2020": {
+            "trailing": "series",
+            "recovery": null,
+            "years_after_period_end": null
+          }
+        },
+        "rolling_10y_month_end": {
+          "windows": 192,
+          "wins": 44,
+          "ties": 0,
+          "losses": 148,
+          "first_end": "2010-12-31",
+          "last_end": "2026-11-30",
+          "median_cagr_gap": -0.028824060343758395,
+          "worst_cagr_gap": {
+            "start": "2010-08-31",
+            "end": "2020-08-31",
+            "return": 1.571356658314424,
+            "benchmark_return": 2.9172672685015733,
+            "cagr": 0.09903057785475622,
+            "benchmark_cagr": 0.14627543782972374,
+            "cagr_gap": -0.047244859974967524,
+            "relative_wealth": 0.6564159354125498,
+            "ending_usd": 25713.566583144242,
+            "usd_gap": -13459.106101871492
+          },
+          "best_cagr_gap": {
+            "start": "2001-07-31",
+            "end": "2011-07-29",
+            "return": 0.5951252782469121,
+            "benchmark_return": 0.22872161078382613,
+            "cagr": 0.047835126303058306,
+            "benchmark_cagr": 0.020824989277149486,
+            "cagr_gap": 0.02701013702590882,
+            "relative_wealth": 1.2981990910287236,
+            "ending_usd": 15951.25278246912,
+            "usd_gap": 3664.0366746308596
+          },
+          "latest": {
+            "start": "2016-11-30",
+            "end": "2026-11-30",
+            "return": 2.092538085842689,
+            "benchmark_return": 2.7421824908512766,
+            "cagr": 0.11953380450584272,
+            "benchmark_cagr": 0.14108807286076108,
+            "cagr_gap": -0.02155426835491836,
+            "relative_wealth": 0.8263995925915399,
+            "ending_usd": 30925.38085842689,
+            "usd_gap": -6496.444050085875
+          }
+        }
+      },
+      "MSCI World ex USA": {
+        "full": {
+          "start": "2000-12-29",
+          "end": "2026-11-30",
+          "return": 3.08670312371601,
+          "benchmark_return": 6.807927607240032,
+          "cagr": 0.05581332323470045,
+          "benchmark_cagr": 0.08251659307754067,
+          "cagr_gap": -0.026703269842840216,
+          "relative_wealth": 0.5234043307377166,
+          "ending_usd": 40867.031237160096,
+          "usd_gap": -37212.24483524022
+        },
+        "absolute_max_drawdown": {
+          "drawdown": -0.6037409614424645,
+          "peak": "2007-10-31",
+          "trough": "2009-03-09",
+          "recovery": "2014-06-06"
+        },
+        "relative_max_drawdown": {
+          "drawdown": -0.7031361735654067,
+          "peak": "2007-11-07",
+          "trough": "2024-12-24",
+          "recovery": null
+        },
+        "daily_active_return_stdev": 0.01094546128969581,
+        "annualized_tracking_error_to_comparison_benchmark": 0.17649026018310376,
+        "segments": {
+          "2001–2010": {
+            "start": "2000-12-29",
+            "end": "2010-12-31",
+            "return": 0.4773588178955379,
+            "benchmark_return": 0.09591016902055993,
+            "cagr": 0.03977960219175114,
+            "benchmark_cagr": 0.009196605900348542,
+            "cagr_gap": 0.030582996291402598,
+            "relative_wealth": 1.3480656167429192,
+            "ending_usd": 14773.588178955379,
+            "usd_gap": 3814.4864887497797
+          },
+          "2011–2020": {
+            "start": "2010-12-31",
+            "end": "2020-12-31",
+            "return": 0.6579129799011663,
+            "benchmark_return": 2.5247386253206416,
+            "cagr": 0.05184735006034957,
+            "benchmark_cagr": 0.13423770359464604,
+            "cagr_gap": -0.08239035353429647,
+            "relative_wealth": 0.4703648003829923,
+            "ending_usd": 16579.12979901166,
+            "usd_gap": -18668.256454194754
+          },
+          "2008": {
+            "start": "2007-12-31",
+            "end": "2008-12-31",
+            "return": -0.43555142049339135,
+            "benchmark_return": -0.3757119543754851,
+            "cagr": -0.4348829109141231,
+            "benchmark_cagr": -0.37510290647905253,
+            "cagr_gap": -0.05978000443507059,
+            "relative_wealth": 0.9041476662298651,
+            "ending_usd": 5644.485795066086,
+            "usd_gap": -598.3946611790625
+          },
+          "2020–2024": {
+            "start": "2019-12-31",
+            "end": "2024-12-31",
+            "return": 0.28239850948300105,
+            "benchmark_return": 0.9282808245249412,
+            "cagr": 0.0509820256181992,
+            "benchmark_cagr": 0.14027465902444414,
+            "cagr_gap": -0.08929263340624494,
+            "relative_wealth": 0.6650475870385413,
+            "ending_usd": 12823.98509483001,
+            "usd_gap": -6458.823150419402
+          },
+          "2022": {
+            "start": "2021-12-31",
+            "end": "2022-12-30",
+            "return": -0.14290900615357283,
+            "benchmark_return": -0.19845115906507726,
+            "cagr": -0.14336005495243154,
+            "benchmark_cagr": -0.19905617187695523,
+            "cagr_gap": 0.0556961169245237,
+            "relative_wealth": 1.0692935353093647,
+            "ending_usd": 8570.909938464272,
+            "usd_gap": 555.4215291150443
+          },
+          "2025": {
+            "start": "2024-12-31",
+            "end": "2025-12-31",
+            "return": 0.31854437903513166,
+            "benchmark_return": 0.17313264183938082,
+            "cagr": 0.31878664546670477,
+            "benchmark_cagr": 0.17325710279924889,
+            "cagr_gap": 0.14552954266745588,
+            "relative_wealth": 1.1239516590108316,
+            "ending_usd": 13185.443790351317,
+            "usd_gap": 1454.1173719575086
+          },
+          "2026 YTD": {
+            "start": "2025-12-31",
+            "end": "2026-11-30",
+            "return": 0.06160973736028885,
+            "benchmark_return": 0.0787348776769996,
+            "cagr": 0.06756336112224748,
+            "benchmark_cagr": 0.08640955688195229,
+            "cagr_gap": -0.01884619575970481,
+            "relative_wealth": 0.9841247922255106,
+            "ending_usd": 10616.097373602888,
+            "usd_gap": -171.25140316710753
+          }
+        },
+        "parity_after_segment": {
+          "2001–2010": {
+            "trailing": "benchmark",
+            "recovery": "2014-09-26",
+            "years_after_period_end": 3.737243064539313
+          },
+          "2011–2020": {
+            "trailing": "series",
+            "recovery": null,
+            "years_after_period_end": null
+          }
+        },
+        "rolling_10y_month_end": {
+          "windows": 192,
+          "wins": 39,
+          "ties": 0,
+          "losses": 153,
+          "first_end": "2010-12-31",
+          "last_end": "2026-11-30",
+          "median_cagr_gap": -0.058580444678964394,
+          "worst_cagr_gap": {
+            "start": "2010-08-31",
+            "end": "2020-08-31",
+            "return": 0.7294083921546173,
+            "benchmark_return": 2.9172672685015733,
+            "cagr": 0.05629691545623161,
+            "benchmark_cagr": 0.14627543782972374,
+            "cagr_gap": -0.08997852237349213,
+            "relative_wealth": 0.44148337951322575,
+            "ending_usd": 17294.08392154617,
+            "usd_gap": -21878.58876346956
+          },
+          "best_cagr_gap": {
+            "start": "2001-07-31",
+            "end": "2011-07-29",
+            "return": 0.8151169232181086,
+            "benchmark_return": 0.22872161078382613,
+            "cagr": 0.061469847111164544,
+            "benchmark_cagr": 0.020824989277149486,
+            "cagr_gap": 0.04064485783401506,
+            "relative_wealth": 1.477240171644909,
+            "ending_usd": 18151.169232181084,
+            "usd_gap": 5863.953124342825
+          },
+          "latest": {
+            "start": "2016-11-30",
+            "end": "2026-11-30",
+            "return": 1.4228894521255233,
+            "benchmark_return": 2.7421824908512766,
+            "cagr": 0.09254122336881832,
+            "benchmark_cagr": 0.14108807286076108,
+            "cagr_gap": -0.04854684949194277,
+            "relative_wealth": 0.6474535803769317,
+            "ending_usd": 24228.89452125523,
+            "usd_gap": -13192.930387257533
+          }
+        }
+      },
+      "MSCI ACWI ex USA": {
+        "full": {
+          "start": "2000-12-29",
+          "end": "2026-11-30",
+          "return": 3.359424589809972,
+          "benchmark_return": 6.807927607240032,
+          "cagr": 0.058448077199453774,
+          "benchmark_cagr": 0.08251659307754067,
+          "cagr_gap": -0.024068515878086894,
+          "relative_wealth": 0.5583331210406745,
+          "ending_usd": 43594.24589809972,
+          "usd_gap": -34485.0301743006
+        },
+        "absolute_max_drawdown": {
+          "drawdown": -0.6082709698547797,
+          "peak": "2007-10-31",
+          "trough": "2009-03-09",
+          "recovery": "2014-07-03"
+        },
+        "relative_max_drawdown": {
+          "drawdown": -0.7193451641327722,
+          "peak": "2007-11-07",
+          "trough": "2024-12-24",
+          "recovery": null
+        },
+        "daily_active_return_stdev": 0.010901142342571331,
+        "annualized_tracking_error_to_comparison_benchmark": 0.17577563863340223,
+        "segments": {
+          "2001–2010": {
+            "start": "2000-12-29",
+            "end": "2010-12-31",
+            "return": 0.7153366787039703,
+            "benchmark_return": 0.09591016902055993,
+            "cagr": 0.05541882484392224,
+            "benchmark_cagr": 0.009196605900348542,
+            "cagr_gap": 0.0462222189435737,
+            "relative_wealth": 1.565216499667127,
+            "ending_usd": 17153.366787039704,
+            "usd_gap": 6194.265096834104
+          },
+          "2011–2020": {
+            "start": "2010-12-31",
+            "end": "2020-12-31",
+            "return": 0.6162719098179346,
+            "benchmark_return": 2.5247386253206416,
+            "cagr": 0.04917554797490942,
+            "benchmark_cagr": 0.13423770359464604,
+            "cagr_gap": -0.08506215561973662,
+            "relative_wealth": 0.45855085486541686,
+            "ending_usd": 16162.719098179346,
+            "usd_gap": -19084.66715502707
+          },
+          "2008": {
+            "start": "2007-12-31",
+            "end": "2008-12-31",
+            "return": -0.4552514029169322,
+            "benchmark_return": -0.3757119543754851,
+            "cagr": -0.4545661236990829,
+            "benchmark_cagr": -0.37510290647905253,
+            "cagr_gap": -0.07946321722003036,
+            "relative_wealth": 0.872591748153885,
+            "ending_usd": 5447.485970830678,
+            "usd_gap": -795.3944854144712
+          },
+          "2020–2024": {
+            "start": "2019-12-31",
+            "end": "2024-12-31",
+            "return": 0.222779095034062,
+            "benchmark_return": 0.9282808245249412,
+            "cagr": 0.04102718594691668,
+            "benchmark_cagr": 0.14027465902444414,
+            "cagr_gap": -0.09924747307752746,
+            "relative_wealth": 0.6341291576839233,
+            "ending_usd": 12227.79095034062,
+            "usd_gap": -7055.017294908792
+          },
+          "2022": {
+            "start": "2021-12-31",
+            "end": "2022-12-30",
+            "return": -0.16003156737964386,
+            "benchmark_return": -0.19845115906507726,
+            "cagr": -0.16053143235872547,
+            "benchmark_cagr": -0.19905617187695523,
+            "cagr_gap": 0.03852473951822977,
+            "relative_wealth": 1.047931691399642,
+            "ending_usd": 8399.684326203562,
+            "usd_gap": 384.1959168543341
+          },
+          "2025": {
+            "start": "2024-12-31",
+            "end": "2025-12-31",
+            "return": 0.3238702827823685,
+            "benchmark_return": 0.17313264183938082,
+            "cagr": 0.32411707401952716,
+            "benchmark_cagr": 0.17325710279924889,
+            "cagr_gap": 0.15085997122027828,
+            "relative_wealth": 1.128491558044658,
+            "ending_usd": 13238.702827823685,
+            "usd_gap": 1507.376409429877
+          },
+          "2026 YTD": {
+            "start": "2025-12-31",
+            "end": "2026-11-30",
+            "return": 0.07480845515317758,
+            "benchmark_return": 0.0787348776769996,
+            "cagr": 0.08208604448348988,
+            "benchmark_cagr": 0.08640955688195229,
+            "cagr_gap": -0.0043235123984624035,
+            "relative_wealth": 0.9963601598455059,
+            "ending_usd": 10748.084551531776,
+            "usd_gap": -39.26422523822026
+          }
+        },
+        "parity_after_segment": {
+          "2001–2010": {
+            "trailing": "benchmark",
+            "recovery": "2014-12-18",
+            "years_after_period_end": 3.964489346119359
+          },
+          "2011–2020": {
+            "trailing": "series",
+            "recovery": null,
+            "years_after_period_end": null
+          }
+        },
+        "rolling_10y_month_end": {
+          "windows": 192,
+          "wins": 45,
+          "ties": 0,
+          "losses": 147,
+          "first_end": "2010-12-31",
+          "last_end": "2026-11-30",
+          "median_cagr_gap": -0.05838909163526096,
+          "worst_cagr_gap": {
+            "start": "2011-07-29",
+            "end": "2021-07-30",
+            "return": 0.6948285382987516,
+            "benchmark_return": 2.984005201333461,
+            "cagr": 0.054150698129874275,
+            "benchmark_cagr": 0.1481697848397565,
+            "cagr_gap": -0.09401908670988224,
+            "relative_wealth": 0.42540821425923,
+            "ending_usd": 16948.285382987517,
+            "usd_gap": -22891.76663034709
+          },
+          "best_cagr_gap": {
+            "start": "2001-07-31",
+            "end": "2011-07-29",
+            "return": 1.075682017624306,
+            "benchmark_return": 0.22872161078382613,
+            "cagr": 0.07581390661518927,
+            "benchmark_cagr": 0.020824989277149486,
+            "cagr_gap": 0.05498891733803979,
+            "relative_wealth": 1.689302116449459,
+            "ending_usd": 20756.82017624306,
+            "usd_gap": 8469.604068404798
+          },
+          "latest": {
+            "start": "2016-11-30",
+            "end": "2026-11-30",
+            "return": 1.3663545415026106,
+            "benchmark_return": 2.7421824908512766,
+            "cagr": 0.08996445346928783,
+            "benchmark_cagr": 0.14108807286076108,
+            "cagr_gap": -0.05112361939147325,
+            "relative_wealth": 0.6323461101343321,
+            "ending_usd": 23663.545415026107,
+            "usd_gap": -13758.27949348666
+          }
+        }
+      }
+    }
+  }
+}

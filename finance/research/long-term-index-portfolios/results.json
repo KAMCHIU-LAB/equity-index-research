@@ -1,0 +1,1649 @@
+{
+  "start_date": "2015-10-12",
+  "end_date": "2026-11-30",
+  "trading_days": 2800,
+  "initial_value": 10000.0,
+  "data_fingerprint": "0587ac86c644e2202d5ccc461a282232936489b373342a621763d05c156d7964",
+  "assets": {
+    "BIL": {
+      "start_date": "2015-10-12",
+      "end_date": "2026-11-30",
+      "trading_days": 2800,
+      "sha256": "f8a7cb1efd28a73fcf53c7ba86ee6558fbccadb531a66de0dc52da2b4ed94590"
+    },
+    "BND": {
+      "start_date": "2015-10-12",
+      "end_date": "2026-11-30",
+      "trading_days": 2800,
+      "sha256": "fd97e19c30c98ef76b02c7e63486adb847fbd6810de86533f6a555f0e2a4d865"
+    },
+    "GLD": {
+      "start_date": "2015-10-12",
+      "end_date": "2026-11-30",
+      "trading_days": 2800,
+      "sha256": "e690f43623f1d3068100827889bb54184b34d6e7d4b18b6cc1135b20b13379ab"
+    },
+    "IEF": {
+      "start_date": "2015-10-12",
+      "end_date": "2026-11-30",
+      "trading_days": 2800,
+      "sha256": "5d942e2f32542f9ee5e7906bb9d391ef86c4cf42075b14449f066eb1d9964e7e"
+    },
+    "IJS": {
+      "start_date": "2015-10-12",
+      "end_date": "2026-11-30",
+      "trading_days": 2800,
+      "sha256": "e509427889f1606bd0a97e7945f3113597cdffdadd25a2ce812b7ef7def72512"
+    },
+    "QQQ": {
+      "start_date": "2015-10-12",
+      "end_date": "2026-11-30",
+      "trading_days": 2800,
+      "sha256": "d262aabf840e5fc9f6d7e75365524dfbe28f1e4d75a83d796b48a892b0736b00"
+    },
+    "SCHD": {
+      "start_date": "2015-10-12",
+      "end_date": "2026-11-30",
+      "trading_days": 2800,
+      "sha256": "f93e84c96d46ea41cdd2859342b28218d55c7be250ce7f620686dd0932e3595b"
+    },
+    "SMH": {
+      "start_date": "2015-10-12",
+      "end_date": "2026-11-30",
+      "trading_days": 2800,
+      "sha256": "172209bddc4ef952fce3a726c9b3e8a6f43a0ec900bad91844fcb901e8d16ff5"
+    },
+    "SPMO": {
+      "start_date": "2015-10-12",
+      "end_date": "2026-11-30",
+      "trading_days": 2800,
+      "sha256": "7464016a189faee76f429d03606cf6915adbac03b343ba720a06dcfade3ab222"
+    },
+    "TIP": {
+      "start_date": "2015-10-12",
+      "end_date": "2026-11-30",
+      "trading_days": 2800,
+      "sha256": "37de97340678be14241b12ccdbaa73879e2e1742509ff609cb2ba72ff01887a0"
+    },
+    "TLT": {
+      "start_date": "2015-10-12",
+      "end_date": "2026-11-30",
+      "trading_days": 2800,
+      "sha256": "9f57b18ffeb6b95483222224995092cd03a7626d565bd98124bc6f87afc5ee46"
+    },
+    "VB": {
+      "start_date": "2015-10-12",
+      "end_date": "2026-11-30",
+      "trading_days": 2800,
+      "sha256": "48e30de8be016cc0f2c2a684e378795bd75650b7a553b518709ff7c5e1b9492c"
+    },
+    "VEA": {
+      "start_date": "2015-10-12",
+      "end_date": "2026-11-30",
+      "trading_days": 2800,
+      "sha256": "2a5a2c59594c51e9cf34c8e9c309e1c6907f4399dbb66c9be682fb512701d096"
+    },
+    "VEU": {
+      "start_date": "2015-10-12",
+      "end_date": "2026-11-30",
+      "trading_days": 2800,
+      "sha256": "7efee1c1ddce52c53bfb8939f50ac1fe75584a4d1f900c3bba3c88bc119a5e8c"
+    },
+    "VGSH": {
+      "start_date": "2015-10-12",
+      "end_date": "2026-11-30",
+      "trading_days": 2800,
+      "sha256": "88a07a936b169b214932afc91f1f985aac44072a4a40ca0deec4eace5a0b9973"
+    },
+    "VGT": {
+      "start_date": "2015-10-12",
+      "end_date": "2026-11-30",
+      "trading_days": 2800,
+      "sha256": "994d72129ce2c88528ee43c97d1ef2eb03cc66a2ab89d0bfdd1a2b349f76e00e"
+    },
+    "VNQ": {
+      "start_date": "2015-10-12",
+      "end_date": "2026-11-30",
+      "trading_days": 2800,
+      "sha256": "8b58d34d1c279321cba1590c91fafc5452ed584a627b311bb94c358fd9f851b9"
+    },
+    "VOO": {
+      "start_date": "2015-10-12",
+      "end_date": "2026-11-30",
+      "trading_days": 2800,
+      "sha256": "1f8248206a8822306a0627350bc2becf6b546f7a2699daa23aa87797a1d8a451"
+    },
+    "VTI": {
+      "start_date": "2015-10-12",
+      "end_date": "2026-11-30",
+      "trading_days": 2800,
+      "sha256": "6b5ee01b51a8de375d691ba1b5bac33d4d3f12a43703a48da8b41e8fedfb2f98"
+    },
+    "VWO": {
+      "start_date": "2015-10-12",
+      "end_date": "2026-11-30",
+      "trading_days": 2800,
+      "sha256": "2abafe5447c2f85bd7b3a0769204c683028e7f9cf42ca7f0d3b30e18400af92a"
+    },
+    "VXUS": {
+      "start_date": "2015-10-12",
+      "end_date": "2026-11-30",
+      "trading_days": 2800,
+      "sha256": "97a107a2aacffe006bf5924729a87f3b40717cfb58648960d0281e485e5078e9"
+    },
+    "XLK": {
+      "start_date": "2015-10-12",
+      "end_date": "2026-11-30",
+      "trading_days": 2800,
+      "sha256": "c8341c1ccb3591ed9a5d3d1197566f938d2b301de8087ea4b0e89247e541e1e1"
+    }
+  },
+  "portfolios": {
+    "control_annual": {
+      "name": "SCHD/SPMO 年度恢复各半",
+      "group": "control",
+      "rule": "annual",
+      "weights": {
+        "SCHD": 0.5,
+        "SPMO": 0.5
+      },
+      "metrics": {
+        "ending_value": 49148.86223515934,
+        "cagr": 0.15372502613113626,
+        "max_drawdown": -0.3182872312723648,
+        "drawdown_peak": "2020-02-19",
+        "drawdown_trough": "2020-03-23",
+        "drawdown_recovery": "2020-08-03",
+        "daily_volatility": 0.010599076362757004,
+        "annualized_volatility": 0.16825512109702834,
+        "calendar_2016_2025_cagr": 0.14902087485591942,
+        "calendar_returns": {
+          "2015": {
+            "return": 0.025588596951932052,
+            "partial": true
+          },
+          "2016": {
+            "return": 0.1181177000855107,
+            "partial": false
+          },
+          "2017": {
+            "return": 0.24303798166750057,
+            "partial": false
+          },
+          "2018": {
+            "return": -0.03237916603484703,
+            "partial": false
+          },
+          "2019": {
+            "return": 0.2661067575989382,
+            "partial": false
+          },
+          "2020": {
+            "return": 0.21414034680916672,
+            "partial": false
+          },
+          "2021": {
+            "return": 0.2619103376216132,
+            "partial": false
+          },
+          "2022": {
+            "return": -0.06852994167815629,
+            "partial": false
+          },
+          "2023": {
+            "return": 0.11051014919695024,
+            "partial": false
+          },
+          "2024": {
+            "return": 0.28738522835418445,
+            "partial": false
+          },
+          "2025": {
+            "return": 0.15460753374820269,
+            "partial": false
+          },
+          "2026": {
+            "return": 0.19470614372953188,
+            "partial": true
+          }
+        },
+        "rolling_60m": {
+          "wins": 58,
+          "windows": 74,
+          "win_rate": 0.7837837837837838
+        },
+        "rebalance_dates": [
+          "2015-12-31",
+          "2016-12-30",
+          "2017-12-29",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-30",
+          "2023-12-29",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "since_2022_07_05_return": 1.1457218849097193,
+        "since_2026_07_10_return": -0.03702907332336036,
+        "since_2026_08_31_return": -0.05773117916015613
+      }
+    },
+    "control_hold": {
+      "name": "SCHD/SPMO 各半后持有",
+      "group": "control",
+      "rule": "hold",
+      "weights": {
+        "SCHD": 0.5,
+        "SPMO": 0.5
+      },
+      "metrics": {
+        "ending_value": 48635.543344089434,
+        "cagr": 0.15263770869811255,
+        "max_drawdown": -0.3182229680885629,
+        "drawdown_peak": "2020-02-19",
+        "drawdown_trough": "2020-03-23",
+        "drawdown_recovery": "2020-08-03",
+        "daily_volatility": 0.010838173886695932,
+        "annualized_volatility": 0.17205067662163062,
+        "calendar_2016_2025_cagr": 0.15126301262188768,
+        "calendar_returns": {
+          "2015": {
+            "return": 0.025588596951932052,
+            "partial": true
+          },
+          "2016": {
+            "return": 0.11801758833736731,
+            "partial": false
+          },
+          "2017": {
+            "return": 0.24167900356544458,
+            "partial": false
+          },
+          "2018": {
+            "return": -0.03264643994003524,
+            "partial": false
+          },
+          "2019": {
+            "return": 0.26602162248712236,
+            "partial": false
+          },
+          "2020": {
+            "return": 0.2145922558653912,
+            "partial": false
+          },
+          "2021": {
+            "return": 0.25971221281445667,
+            "partial": false
+          },
+          "2022": {
+            "return": -0.06962734739055565,
+            "partial": false
+          },
+          "2023": {
+            "return": 0.10998142388846621,
+            "partial": false
+          },
+          "2024": {
+            "return": 0.2960084767305018,
+            "partial": false
+          },
+          "2025": {
+            "return": 0.17484034731931897,
+            "partial": false
+          },
+          "2026": {
+            "return": 0.15940473140492917,
+            "partial": true
+          }
+        },
+        "rolling_60m": {
+          "wins": 58,
+          "windows": 74,
+          "win_rate": 0.7837837837837838
+        },
+        "rebalance_dates": [],
+        "since_2022_07_05_return": 1.140108936412748,
+        "since_2026_07_10_return": -0.03702907332336036,
+        "since_2026_08_31_return": -0.05773117916015613
+      }
+    },
+    "voo": {
+      "name": "仅持标普 500（VOO）",
+      "group": "control",
+      "rule": "hold",
+      "weights": {
+        "VOO": 1.0
+      },
+      "metrics": {
+        "ending_value": 43768.42951366442,
+        "cagr": 0.14177449544313525,
+        "max_drawdown": -0.3399299040011716,
+        "drawdown_peak": "2020-02-19",
+        "drawdown_trough": "2020-03-23",
+        "drawdown_recovery": "2020-08-10",
+        "daily_volatility": 0.011216400050987221,
+        "annualized_volatility": 0.1780548308419463,
+        "calendar_2016_2025_cagr": 0.1479694533809861,
+        "calendar_returns": {
+          "2015": {
+            "return": 0.017551742891007027,
+            "partial": true
+          },
+          "2016": {
+            "return": 0.12166749890284323,
+            "partial": false
+          },
+          "2017": {
+            "return": 0.2177360519659015,
+            "partial": false
+          },
+          "2018": {
+            "return": -0.04500706589724046,
+            "partial": false
+          },
+          "2019": {
+            "return": 0.313650544283546,
+            "partial": false
+          },
+          "2020": {
+            "return": 0.18324371754969127,
+            "partial": false
+          },
+          "2021": {
+            "return": 0.2879446265699708,
+            "partial": false
+          },
+          "2022": {
+            "return": -0.18174040276468806,
+            "partial": false
+          },
+          "2023": {
+            "return": 0.26323866385296557,
+            "partial": false
+          },
+          "2024": {
+            "return": 0.24976033092257266,
+            "partial": false
+          },
+          "2025": {
+            "return": 0.1782334811759212,
+            "partial": false
+          },
+          "2026": {
+            "return": 0.08218408204006966,
+            "partial": true
+          }
+        },
+        "rolling_60m": {
+          "wins": 0,
+          "windows": 74,
+          "win_rate": 0.0
+        },
+        "rebalance_dates": [],
+        "since_2022_07_05_return": 1.0331628489186926,
+        "since_2026_07_10_return": -0.027800839682633027,
+        "since_2026_08_31_return": -0.0430136454495752
+      }
+    },
+    "buffett": {
+      "name": "巴菲特 90/10",
+      "group": "selected",
+      "rule": "annual",
+      "weights": {
+        "VOO": 0.9,
+        "BIL": 0.1
+      },
+      "metrics": {
+        "ending_value": 39223.92943120517,
+        "cagr": 0.13058877327536922,
+        "max_drawdown": -0.30712644904677733,
+        "drawdown_peak": "2020-02-19",
+        "drawdown_trough": "2020-03-23",
+        "drawdown_recovery": "2020-08-10",
+        "daily_volatility": 0.010024373710636652,
+        "annualized_volatility": 0.15913199932511002,
+        "calendar_2016_2025_cagr": 0.13616575084521343,
+        "calendar_returns": {
+          "2015": {
+            "return": 0.01577469625540151,
+            "partial": true
+          },
+          "2016": {
+            "return": 0.10961015571611599,
+            "partial": false
+          },
+          "2017": {
+            "return": 0.19665162740590536,
+            "partial": false
+          },
+          "2018": {
+            "return": -0.038769044613219394,
+            "partial": false
+          },
+          "2019": {
+            "return": 0.2843174526554877,
+            "partial": false
+          },
+          "2020": {
+            "return": 0.16531785826691792,
+            "partial": false
+          },
+          "2021": {
+            "return": 0.2590518678319149,
+            "partial": false
+          },
+          "2022": {
+            "return": -0.16216182109862176,
+            "partial": false
+          },
+          "2023": {
+            "return": 0.24185968725218232,
+            "partial": false
+          },
+          "2024": {
+            "return": 0.22997733328103775,
+            "partial": false
+          },
+          "2025": {
+            "return": 0.16455723122355193,
+            "partial": false
+          },
+          "2026": {
+            "return": 0.07730028171931758,
+            "partial": true
+          }
+        },
+        "rolling_60m": {
+          "wins": 0,
+          "windows": 74,
+          "win_rate": 0.0
+        },
+        "rebalance_dates": [
+          "2015-12-31",
+          "2016-12-30",
+          "2017-12-29",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-30",
+          "2023-12-29",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "since_2022_07_05_return": 0.9360543687179885,
+        "since_2026_07_10_return": -0.02359709499092677,
+        "since_2026_08_31_return": -0.037767147662825074
+      }
+    },
+    "collins": {
+      "name": "JL Collins 积累期",
+      "group": "selected",
+      "rule": "hold",
+      "weights": {
+        "VTI": 1.0
+      },
+      "metrics": {
+        "ending_value": 41576.03813427923,
+        "cagr": 0.13651730171297194,
+        "max_drawdown": -0.3500029628085043,
+        "drawdown_peak": "2020-02-19",
+        "drawdown_trough": "2020-03-23",
+        "drawdown_recovery": "2020-08-12",
+        "daily_volatility": 0.011395826076204433,
+        "annualized_volatility": 0.18090313069069158,
+        "calendar_2016_2025_cagr": 0.14250692352695826,
+        "calendar_returns": {
+          "2015": {
+            "return": 0.010055735769967322,
+            "partial": true
+          },
+          "2016": {
+            "return": 0.12817749309390924,
+            "partial": false
+          },
+          "2017": {
+            "return": 0.21213469380455008,
+            "partial": false
+          },
+          "2018": {
+            "return": -0.052348275079790785,
+            "partial": false
+          },
+          "2019": {
+            "return": 0.3066861634718254,
+            "partial": false
+          },
+          "2020": {
+            "return": 0.21076163166650486,
+            "partial": false
+          },
+          "2021": {
+            "return": 0.2568185693887437,
+            "partial": false
+          },
+          "2022": {
+            "return": -0.19523448340852922,
+            "partial": false
+          },
+          "2023": {
+            "return": 0.2604696517246008,
+            "partial": false
+          },
+          "2024": {
+            "return": 0.23810268509993637,
+            "partial": false
+          },
+          "2025": {
+            "return": 0.17098244855880806,
+            "partial": false
+          },
+          "2026": {
+            "return": 0.0861988970442431,
+            "partial": true
+          }
+        },
+        "rolling_60m": {
+          "wins": 11,
+          "windows": 74,
+          "win_rate": 0.14864864864864866
+        },
+        "rebalance_dates": [],
+        "since_2022_07_05_return": 1.001936817484181,
+        "since_2026_07_10_return": -0.028706825224316335,
+        "since_2026_08_31_return": -0.04273105897997298
+      }
+    },
+    "couch": {
+      "name": "Scott Burns 传统 50/50",
+      "group": "selected",
+      "rule": "annual",
+      "weights": {
+        "VOO": 0.5,
+        "BND": 0.5
+      },
+      "metrics": {
+        "ending_value": 23752.038242947612,
+        "cagr": 0.08078754680413547,
+        "max_drawdown": -0.20083229833758887,
+        "drawdown_peak": "2021-12-27",
+        "drawdown_trough": "2022-10-14",
+        "drawdown_recovery": "2024-02-23",
+        "daily_volatility": 0.005955865488078578,
+        "annualized_volatility": 0.09454643354164947,
+        "calendar_2016_2025_cagr": 0.08558342240358319,
+        "calendar_returns": {
+          "2015": {
+            "return": 0.005203912454939896,
+            "partial": true
+          },
+          "2016": {
+            "return": 0.07344119428213358,
+            "partial": false
+          },
+          "2017": {
+            "return": 0.12886519816105024,
+            "partial": false
+          },
+          "2018": {
+            "return": -0.0219240019516318,
+            "partial": false
+          },
+          "2019": {
+            "return": 0.2009948422208896,
+            "partial": false
+          },
+          "2020": {
+            "return": 0.13019691950880818,
+            "partial": false
+          },
+          "2021": {
+            "return": 0.13466694481319563,
+            "partial": false
+          },
+          "2022": {
+            "return": -0.15643115426675336,
+            "partial": false
+          },
+          "2023": {
+            "return": 0.15989119095153503,
+            "partial": false
+          },
+          "2024": {
+            "return": 0.13179342426642848,
+            "partial": false
+          },
+          "2025": {
+            "return": 0.12452850973704277,
+            "partial": false
+          },
+          "2026": {
+            "return": 0.039476525851677824,
+            "partial": true
+          }
+        },
+        "rolling_60m": {
+          "wins": 0,
+          "windows": 74,
+          "win_rate": 0.0
+        },
+        "rebalance_dates": [
+          "2015-12-31",
+          "2016-12-30",
+          "2017-12-29",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-30",
+          "2023-12-29",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "since_2022_07_05_return": 0.5114021468605685,
+        "since_2026_07_10_return": -0.01652796412340507,
+        "since_2026_08_31_return": -0.0222334279731895
+      }
+    },
+    "margarita": {
+      "name": "Scott Burns 三等分",
+      "group": "selected",
+      "rule": "annual",
+      "weights": {
+        "VTI": 0.3333333333333333,
+        "VXUS": 0.3333333333333333,
+        "TIP": 0.3333333333333333
+      },
+      "metrics": {
+        "ending_value": 23932.801894317283,
+        "cagr": 0.08152368300592694,
+        "max_drawdown": -0.2389329904102363,
+        "drawdown_peak": "2020-02-12",
+        "drawdown_trough": "2020-03-18",
+        "drawdown_recovery": "2020-08-04",
+        "daily_volatility": 0.007217592600508695,
+        "annualized_volatility": 0.11457573051315581,
+        "calendar_2016_2025_cagr": 0.08735086072268827,
+        "calendar_returns": {
+          "2015": {
+            "return": -0.01389072741620656,
+            "partial": true
+          },
+          "2016": {
+            "return": 0.07424696042181633,
+            "partial": false
+          },
+          "2017": {
+            "return": 0.17196347299767578,
+            "partial": false
+          },
+          "2018": {
+            "return": -0.07030029285915396,
+            "partial": false
+          },
+          "2019": {
+            "return": 0.20254715702442794,
+            "partial": false
+          },
+          "2020": {
+            "return": 0.1419300577969589,
+            "partial": false
+          },
+          "2021": {
+            "return": 0.13447813946306408,
+            "partial": false
+          },
+          "2022": {
+            "return": -0.1595543187341596,
+            "partial": false
+          },
+          "2023": {
+            "return": 0.15238283976913958,
+            "partial": false
+          },
+          "2024": {
+            "return": 0.1018053559525165,
+            "partial": false
+          },
+          "2025": {
+            "return": 0.18737269677506618,
+            "partial": false
+          },
+          "2026": {
+            "return": 0.05044054775207507,
+            "partial": true
+          }
+        },
+        "rolling_60m": {
+          "wins": 0,
+          "windows": 74,
+          "win_rate": 0.0
+        },
+        "rebalance_dates": [
+          "2015-12-31",
+          "2016-12-30",
+          "2017-12-29",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-30",
+          "2023-12-29",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "since_2022_07_05_return": 0.5838200816017598,
+        "since_2026_07_10_return": -0.03424634852508024,
+        "since_2026_08_31_return": -0.04441940722328619
+      }
+    },
+    "ferri": {
+      "name": "Rick Ferri 核心四基金",
+      "group": "selected",
+      "rule": "annual",
+      "weights": {
+        "VTI": 0.35,
+        "VEU": 0.15,
+        "VNQ": 0.1,
+        "BND": 0.4
+      },
+      "metrics": {
+        "ending_value": 22252.672244658315,
+        "cagr": 0.07447701907072801,
+        "max_drawdown": -0.22404768034586942,
+        "drawdown_peak": "2021-12-30",
+        "drawdown_trough": "2022-10-14",
+        "drawdown_recovery": "2024-06-17",
+        "daily_volatility": 0.006675542714631296,
+        "annualized_volatility": 0.10597095533582056,
+        "calendar_2016_2025_cagr": 0.07828827514845149,
+        "calendar_returns": {
+          "2015": {
+            "return": -0.0034176304897038934,
+            "partial": true
+          },
+          "2016": {
+            "return": 0.07084531108536218,
+            "partial": false
+          },
+          "2017": {
+            "return": 0.1362420084008671,
+            "partial": false
+          },
+          "2018": {
+            "return": -0.0451575834597947,
+            "partial": false
+          },
+          "2019": {
+            "return": 0.20432817051783592,
+            "partial": false
+          },
+          "2020": {
+            "return": 0.11666335743035394,
+            "partial": false
+          },
+          "2021": {
+            "return": 0.13537740331690862,
+            "partial": false
+          },
+          "2022": {
+            "return": -0.17040097686978917,
+            "partial": false
+          },
+          "2023": {
+            "return": 0.14939733394768573,
+            "partial": false
+          },
+          "2024": {
+            "return": 0.10202172054839642,
+            "partial": false
+          },
+          "2025": {
+            "return": 0.1399442596913385,
+            "partial": false
+          },
+          "2026": {
+            "return": 0.05080018968935063,
+            "partial": true
+          }
+        },
+        "rolling_60m": {
+          "wins": 0,
+          "windows": 74,
+          "win_rate": 0.0
+        },
+        "rebalance_dates": [
+          "2015-12-31",
+          "2016-12-30",
+          "2017-12-29",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-30",
+          "2023-12-29",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "since_2022_07_05_return": 0.4936209054189755,
+        "since_2026_07_10_return": -0.02227377549702836,
+        "since_2026_08_31_return": -0.02766135596922281
+      }
+    },
+    "swensen": {
+      "name": "David Swensen 个人六资产",
+      "group": "selected",
+      "rule": "annual",
+      "weights": {
+        "VTI": 0.3,
+        "VEA": 0.15,
+        "VWO": 0.05,
+        "VNQ": 0.2,
+        "IEF": 0.15,
+        "TIP": 0.15
+      },
+      "metrics": {
+        "ending_value": 22509.604829314943,
+        "cagr": 0.07558535123929433,
+        "max_drawdown": -0.24849057841387734,
+        "drawdown_peak": "2020-02-14",
+        "drawdown_trough": "2020-03-23",
+        "drawdown_recovery": "2020-08-28",
+        "daily_volatility": 0.007369959484041824,
+        "annualized_volatility": 0.11699447980437942,
+        "calendar_2016_2025_cagr": 0.07910262429222659,
+        "calendar_returns": {
+          "2015": {
+            "return": -0.0062914580154888045,
+            "partial": true
+          },
+          "2016": {
+            "return": 0.07416142189721442,
+            "partial": false
+          },
+          "2017": {
+            "return": 0.13702150491114606,
+            "partial": false
+          },
+          "2018": {
+            "return": -0.057912938290448746,
+            "partial": false
+          },
+          "2019": {
+            "return": 0.21870308068663702,
+            "partial": false
+          },
+          "2020": {
+            "return": 0.10743304024138478,
+            "partial": false
+          },
+          "2021": {
+            "return": 0.1797691809232973,
+            "partial": false
+          },
+          "2022": {
+            "return": -0.184201410779824,
+            "partial": false
+          },
+          "2023": {
+            "return": 0.14454624439325792,
+            "partial": false
+          },
+          "2024": {
+            "return": 0.09260199851057127,
+            "partial": false
+          },
+          "2025": {
+            "return": 0.14553272548815954,
+            "partial": false
+          },
+          "2026": {
+            "return": 0.057989507361029924,
+            "partial": true
+          }
+        },
+        "rolling_60m": {
+          "wins": 0,
+          "windows": 74,
+          "win_rate": 0.0
+        },
+        "rebalance_dates": [
+          "2015-12-31",
+          "2016-12-30",
+          "2017-12-29",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-30",
+          "2023-12-29",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "since_2022_07_05_return": 0.4808008772490804,
+        "since_2026_07_10_return": -0.02662450217709611,
+        "since_2026_08_31_return": -0.0316317229452594
+      }
+    },
+    "merriman": {
+      "name": "Paul Merriman 标普＋小盘价值",
+      "group": "selected",
+      "rule": "annual",
+      "weights": {
+        "VOO": 0.5,
+        "IJS": 0.5
+      },
+      "metrics": {
+        "ending_value": 35337.92406560089,
+        "cagr": 0.1200451663691453,
+        "max_drawdown": -0.3894435517419421,
+        "drawdown_peak": "2020-01-17",
+        "drawdown_trough": "2020-03-23",
+        "drawdown_recovery": "2020-11-13",
+        "daily_volatility": 0.012028881354116483,
+        "annualized_volatility": 0.19095257167976457,
+        "calendar_2016_2025_cagr": 0.12238450698722403,
+        "calendar_returns": {
+          "2015": {
+            "return": -0.003594469470953321,
+            "partial": true
+          },
+          "2016": {
+            "return": 0.21697607692102006,
+            "partial": false
+          },
+          "2017": {
+            "return": 0.1656055078190639,
+            "partial": false
+          },
+          "2018": {
+            "return": -0.08677847843852171,
+            "partial": false
+          },
+          "2019": {
+            "return": 0.2774005451074828,
+            "partial": false
+          },
+          "2020": {
+            "return": 0.10475737342624636,
+            "partial": false
+          },
+          "2021": {
+            "return": 0.29660159853344137,
+            "partial": false
+          },
+          "2022": {
+            "return": -0.14756906455943875,
+            "partial": false
+          },
+          "2023": {
+            "return": 0.2050342169165742,
+            "partial": false
+          },
+          "2024": {
+            "return": 0.16153916444068428,
+            "partial": false
+          },
+          "2025": {
+            "return": 0.12179594220836343,
+            "partial": false
+          },
+          "2026": {
+            "return": 0.11786220195133268,
+            "partial": true
+          }
+        },
+        "rolling_60m": {
+          "wins": 0,
+          "windows": 74,
+          "win_rate": 0.0
+        },
+        "rebalance_dates": [
+          "2015-12-31",
+          "2016-12-30",
+          "2017-12-29",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-30",
+          "2023-12-29",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "since_2022_07_05_return": 0.7894749329442765,
+        "since_2026_07_10_return": -0.030799992260952758,
+        "since_2026_08_31_return": -0.044170149757050914
+      }
+    },
+    "bernstein": {
+      "name": "William Bernstein 四等分",
+      "group": "selected",
+      "rule": "annual",
+      "weights": {
+        "VOO": 0.25,
+        "VB": 0.25,
+        "VXUS": 0.25,
+        "VGSH": 0.25
+      },
+      "metrics": {
+        "ending_value": 25332.715634142573,
+        "cagr": 0.08705918960331416,
+        "max_drawdown": -0.2695789006955823,
+        "drawdown_peak": "2020-02-12",
+        "drawdown_trough": "2020-03-23",
+        "drawdown_recovery": "2020-08-28",
+        "daily_volatility": 0.008215255022300128,
+        "annualized_volatility": 0.13041313047588315,
+        "calendar_2016_2025_cagr": 0.09110723160430378,
+        "calendar_returns": {
+          "2015": {
+            "return": -0.012373744806331022,
+            "partial": true
+          },
+          "2016": {
+            "return": 0.09118765289248398,
+            "partial": false
+          },
+          "2017": {
+            "return": 0.16380757242237398,
+            "partial": false
+          },
+          "2018": {
+            "return": -0.06681419232909569,
+            "partial": false
+          },
+          "2019": {
+            "return": 0.2099254945791944,
+            "partial": false
+          },
+          "2020": {
+            "return": 0.12805531298192396,
+            "partial": false
+          },
+          "2021": {
+            "return": 0.13688802757270024,
+            "partial": false
+          },
+          "2022": {
+            "return": -0.13906088589541143,
+            "partial": false
+          },
+          "2023": {
+            "return": 0.1617960110331047,
+            "partial": false
+          },
+          "2024": {
+            "return": 0.12058800055863417,
+            "partial": false
+          },
+          "2025": {
+            "return": 0.16030079764392036,
+            "partial": false
+          },
+          "2026": {
+            "return": 0.07254316468840782,
+            "partial": true
+          }
+        },
+        "rolling_60m": {
+          "wins": 0,
+          "windows": 74,
+          "win_rate": 0.0
+        },
+        "rebalance_dates": [
+          "2015-12-31",
+          "2016-12-30",
+          "2017-12-29",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-30",
+          "2023-12-29",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "since_2022_07_05_return": 0.6493600393136032,
+        "since_2026_07_10_return": -0.028465787993364522,
+        "since_2026_08_31_return": -0.03928115348275574
+      }
+    },
+    "browne": {
+      "name": "Harry Browne 永久组合",
+      "group": "selected",
+      "rule": "band",
+      "weights": {
+        "VTI": 0.25,
+        "TLT": 0.25,
+        "GLD": 0.25,
+        "BIL": 0.25
+      },
+      "metrics": {
+        "ending_value": 21579.83098724975,
+        "cagr": 0.07151842005336873,
+        "max_drawdown": -0.17397738000051122,
+        "drawdown_peak": "2021-11-09",
+        "drawdown_trough": "2022-10-20",
+        "drawdown_recovery": "2024-03-06",
+        "daily_volatility": 0.005054800843869932,
+        "annualized_volatility": 0.08024247575903563,
+        "calendar_2016_2025_cagr": 0.08602034242926715,
+        "calendar_returns": {
+          "2015": {
+            "return": -0.02343171789159315,
+            "partial": true
+          },
+          "2016": {
+            "return": 0.05512122032039701,
+            "partial": false
+          },
+          "2017": {
+            "return": 0.11312760596474125,
+            "partial": false
+          },
+          "2018": {
+            "return": -0.020466171654959453,
+            "partial": false
+          },
+          "2019": {
+            "return": 0.17087350302005277,
+            "partial": false
+          },
+          "2020": {
+            "return": 0.17198532911926367,
+            "partial": false
+          },
+          "2021": {
+            "return": 0.06452998346029148,
+            "partial": false
+          },
+          "2022": {
+            "return": -0.12387264870904358,
+            "partial": false
+          },
+          "2023": {
+            "return": 0.11505564564767279,
+            "partial": false
+          },
+          "2024": {
+            "return": 0.1371652341297529,
+            "partial": false
+          },
+          "2025": {
+            "return": 0.22246222200772015,
+            "partial": false
+          },
+          "2026": {
+            "return": -0.03179834091837941,
+            "partial": true
+          }
+        },
+        "rolling_60m": {
+          "wins": 0,
+          "windows": 74,
+          "win_rate": 0.0
+        },
+        "rebalance_dates": [
+          "2022-01-03",
+          "2025-01-02"
+        ],
+        "since_2022_07_05_return": 0.5401920544076428,
+        "since_2026_07_10_return": -0.03821872723548092,
+        "since_2026_08_31_return": -0.055073700114674606
+      }
+    },
+    "sv": {
+      "name": "硅谷居士 温和三基金",
+      "group": "selected",
+      "rule": "hold",
+      "weights": {
+        "VOO": 0.5,
+        "VGT": 0.25,
+        "SMH": 0.25
+      },
+      "metrics": {
+        "ending_value": 92253.0701395965,
+        "cagr": 0.2208475154061782,
+        "max_drawdown": -0.3565247114284744,
+        "drawdown_peak": "2021-12-27",
+        "drawdown_trough": "2022-10-14",
+        "drawdown_recovery": "2023-07-18",
+        "daily_volatility": 0.015863656111113456,
+        "annualized_volatility": 0.2518277337255374,
+        "calendar_2016_2025_cagr": 0.22562542073308745,
+        "calendar_returns": {
+          "2015": {
+            "return": 0.026253926074073508,
+            "partial": true
+          },
+          "2016": {
+            "return": 0.18491881074974592,
+            "partial": false
+          },
+          "2017": {
+            "return": 0.30302498283916623,
+            "partial": false
+          },
+          "2018": {
+            "return": -0.041386955490417376,
+            "partial": false
+          },
+          "2019": {
+            "return": 0.4570766866433569,
+            "partial": false
+          },
+          "2020": {
+            "return": 0.3825469138918296,
+            "partial": false
+          },
+          "2021": {
+            "return": 0.34226041531394236,
+            "partial": false
+          },
+          "2022": {
+            "return": -0.27475521586481544,
+            "partial": false
+          },
+          "2023": {
+            "return": 0.5050656579041435,
+            "partial": false
+          },
+          "2024": {
+            "return": 0.32041290593473803,
+            "partial": false
+          },
+          "2025": {
+            "return": 0.3260015749749814,
+            "partial": false
+          },
+          "2026": {
+            "return": 0.17529907850135018,
+            "partial": true
+          }
+        },
+        "rolling_60m": {
+          "wins": 74,
+          "windows": 74,
+          "win_rate": 1.0
+        },
+        "rebalance_dates": [],
+        "since_2022_07_05_return": 1.840582894131361,
+        "since_2026_07_10_return": -0.1052492376695876,
+        "since_2026_08_31_return": -0.09939051809315802
+      }
+    },
+    "sv_annual": {
+      "name": "硅谷三基金 年度调仓情景",
+      "group": "scenario",
+      "rule": "annual",
+      "weights": {
+        "VOO": 0.5,
+        "VGT": 0.25,
+        "SMH": 0.25
+      },
+      "metrics": {
+        "ending_value": 78778.71422373345,
+        "cagr": 0.20365833289789115,
+        "max_drawdown": -0.32724206245246634,
+        "drawdown_peak": "2020-02-19",
+        "drawdown_trough": "2020-03-23",
+        "drawdown_recovery": "2020-07-09",
+        "daily_volatility": 0.014278009512472031,
+        "annualized_volatility": 0.22665637432209346,
+        "calendar_2016_2025_cagr": 0.210604308467516,
+        "calendar_returns": {
+          "2015": {
+            "return": 0.026253926074073508,
+            "partial": true
+          },
+          "2016": {
+            "return": 0.18411954910012018,
+            "partial": false
+          },
+          "2017": {
+            "return": 0.29776912910135156,
+            "partial": false
+          },
+          "2018": {
+            "return": -0.03898523743216842,
+            "partial": false
+          },
+          "2019": {
+            "return": 0.4395095997005618,
+            "partial": false
+          },
+          "2020": {
+            "return": 0.3455670629610379,
+            "partial": false
+          },
+          "2021": {
+            "return": 0.32542682940221734,
+            "partial": false
+          },
+          "2022": {
+            "return": -0.2489374999743531,
+            "partial": false
+          },
+          "2023": {
+            "return": 0.44670503969780073,
+            "partial": false
+          },
+          "2024": {
+            "return": 0.295890223964568,
+            "partial": false
+          },
+          "2025": {
+            "return": 0.26648236132474556,
+            "partial": false
+          },
+          "2026": {
+            "return": 0.13535559528348284,
+            "partial": true
+          }
+        },
+        "rolling_60m": {
+          "wins": 74,
+          "windows": 74,
+          "win_rate": 1.0
+        },
+        "rebalance_dates": [
+          "2015-12-31",
+          "2016-12-30",
+          "2017-12-29",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-30",
+          "2023-12-29",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "since_2022_07_05_return": 1.7139838206854452,
+        "since_2026_07_10_return": -0.1052492376695876,
+        "since_2026_08_31_return": -0.09939051809315802
+      }
+    },
+    "lee0": {
+      "name": "老李资产情景 短券 0%",
+      "group": "scenario",
+      "rule": "annual",
+      "weights": {
+        "VOO": 0.5,
+        "QQQ": 0.3,
+        "XLK": 0.2
+      },
+      "metrics": {
+        "ending_value": 58168.27991633104,
+        "cagr": 0.1713149663426372,
+        "max_drawdown": -0.31531530597929536,
+        "drawdown_peak": "2020-02-19",
+        "drawdown_trough": "2020-03-23",
+        "drawdown_recovery": "2020-07-06",
+        "daily_volatility": 0.012719846007946494,
+        "annualized_volatility": 0.20192129551238483,
+        "calendar_2016_2025_cagr": 0.17874154651796004,
+        "calendar_returns": {
+          "2015": {
+            "return": 0.031275015682974416,
+            "partial": true
+          },
+          "2016": {
+            "return": 0.11215092390522696,
+            "partial": false
+          },
+          "2017": {
+            "return": 0.27537155658134305,
+            "partial": false
+          },
+          "2018": {
+            "return": -0.026236459294214254,
+            "partial": false
+          },
+          "2019": {
+            "return": 0.3734215800153624,
+            "partial": false
+          },
+          "2020": {
+            "return": 0.32407771023903686,
+            "partial": false
+          },
+          "2021": {
+            "return": 0.2957198140026236,
+            "partial": false
+          },
+          "2022": {
+            "return": -0.2440537895755036,
+            "partial": false
+          },
+          "2023": {
+            "return": 0.40822277205019075,
+            "partial": false
+          },
+          "2024": {
+            "return": 0.2448762142164147,
+            "partial": false
+          },
+          "2025": {
+            "return": 0.20064628096164516,
+            "partial": false
+          },
+          "2026": {
+            "return": 0.08924559810692201,
+            "partial": true
+          }
+        },
+        "rolling_60m": {
+          "wins": 74,
+          "windows": 74,
+          "win_rate": 1.0
+        },
+        "rebalance_dates": [
+          "2015-12-31",
+          "2016-12-30",
+          "2017-12-29",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-30",
+          "2023-12-29",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "since_2022_07_05_return": 1.2433666120821951,
+        "since_2026_07_10_return": -0.06702865867172536,
+        "since_2026_08_31_return": -0.07198275733462
+      }
+    },
+    "lee10": {
+      "name": "老李资产情景 短券 10%",
+      "group": "scenario",
+      "rule": "annual",
+      "weights": {
+        "VOO": 0.45,
+        "QQQ": 0.27,
+        "XLK": 0.18,
+        "BIL": 0.1
+      },
+      "metrics": {
+        "ending_value": 51080.8267929185,
+        "cagr": 0.15772675910607714,
+        "max_drawdown": -0.2857118883510493,
+        "drawdown_peak": "2020-02-19",
+        "drawdown_trough": "2020-03-23",
+        "drawdown_recovery": "2020-07-06",
+        "daily_volatility": 0.0114028368168202,
+        "annualized_volatility": 0.18101442274774576,
+        "calendar_2016_2025_cagr": 0.16448002418638064,
+        "calendar_returns": {
+          "2015": {
+            "return": 0.028125641768171894,
+            "partial": true
+          },
+          "2016": {
+            "return": 0.10104523821826161,
+            "partial": false
+          },
+          "2017": {
+            "return": 0.24852358155980303,
+            "partial": false
+          },
+          "2018": {
+            "return": -0.021875498670495874,
+            "partial": false
+          },
+          "2019": {
+            "return": 0.3381113848141226,
+            "partial": false
+          },
+          "2020": {
+            "return": 0.29206845168732887,
+            "partial": false
+          },
+          "2021": {
+            "return": 0.2660495365213027,
+            "partial": false
+          },
+          "2022": {
+            "return": -0.21824386922835592,
+            "partial": false
+          },
+          "2023": {
+            "return": 0.3723453846296845,
+            "partial": false
+          },
+          "2024": {
+            "return": 0.22558162824549566,
+            "partial": false
+          },
+          "2025": {
+            "return": 0.18472875103070363,
+            "partial": false
+          },
+          "2026": {
+            "return": 0.08365564617948462,
+            "partial": true
+          }
+        },
+        "rolling_60m": {
+          "wins": 71,
+          "windows": 74,
+          "win_rate": 0.9594594594594594
+        },
+        "rebalance_dates": [
+          "2015-12-31",
+          "2016-12-30",
+          "2017-12-29",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-30",
+          "2023-12-29",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "since_2022_07_05_return": 1.1203151726284446,
+        "since_2026_07_10_return": -0.05890213208110984,
+        "since_2026_08_31_return": -0.06383934835936544
+      }
+    },
+    "lee20": {
+      "name": "老李资产情景 短券 20%",
+      "group": "scenario",
+      "rule": "annual",
+      "weights": {
+        "VOO": 0.4,
+        "QQQ": 0.24,
+        "XLK": 0.16,
+        "BIL": 0.2
+      },
+      "metrics": {
+        "ending_value": 44647.376137262254,
+        "cagr": 0.14381506857432247,
+        "max_drawdown": -0.25565235104038264,
+        "drawdown_peak": "2020-02-19",
+        "drawdown_trough": "2020-03-23",
+        "drawdown_recovery": "2020-07-06",
+        "daily_volatility": 0.010103429480066818,
+        "annualized_volatility": 0.16038697075881253,
+        "calendar_2016_2025_cagr": 0.14985662155950408,
+        "calendar_returns": {
+          "2015": {
+            "return": 0.02497626785336915,
+            "partial": true
+          },
+          "2016": {
+            "return": 0.08993955253129604,
+            "partial": false
+          },
+          "2017": {
+            "return": 0.2216756065382628,
+            "partial": false
+          },
+          "2018": {
+            "return": -0.017514538046777384,
+            "partial": false
+          },
+          "2019": {
+            "return": 0.3028011896128826,
+            "partial": false
+          },
+          "2020": {
+            "return": 0.2600591931356202,
+            "partial": false
+          },
+          "2021": {
+            "return": 0.2363792590399818,
+            "partial": false
+          },
+          "2022": {
+            "return": -0.19243394888120802,
+            "partial": false
+          },
+          "2023": {
+            "return": 0.3364679972091784,
+            "partial": false
+          },
+          "2024": {
+            "return": 0.2062870422745764,
+            "partial": false
+          },
+          "2025": {
+            "return": 0.16881122109976188,
+            "partial": false
+          },
+          "2026": {
+            "return": 0.07806569425204701,
+            "partial": true
+          }
+        },
+        "rolling_60m": {
+          "wins": 59,
+          "windows": 74,
+          "win_rate": 0.7972972972972973
+        },
+        "rebalance_dates": [
+          "2015-12-31",
+          "2016-12-30",
+          "2017-12-29",
+          "2018-12-31",
+          "2019-12-31",
+          "2020-12-31",
+          "2021-12-31",
+          "2022-12-30",
+          "2023-12-29",
+          "2024-12-31",
+          "2025-12-31"
+        ],
+        "since_2022_07_05_return": 1.0017080313943643,
+        "since_2026_07_10_return": -0.050775605490494535,
+        "since_2026_08_31_return": -0.055695939384111104
+      }
+    }
+  }
+}

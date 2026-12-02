@@ -1,0 +1,967 @@
+{
+  "end": "2026-11-30",
+  "initial_usd": 10000,
+  "inputs": {
+    "BIL": {
+      "first_usable_in_download": "2007-05-30",
+      "last": "2026-11-30",
+      "sha256": "52e959e788a9097db51af02c4967f808957ead8d491b7affe8a672b34c2c096f"
+    },
+    "BND": {
+      "first_usable_in_download": "2007-04-10",
+      "last": "2026-11-30",
+      "sha256": "4436d631eb515d090533838afedda40be6026fc5b65906d5824befdafb05d562"
+    },
+    "EFA": {
+      "first_usable_in_download": "2001-08-27",
+      "last": "2026-11-30",
+      "sha256": "507388730226f5021fefcbb325a20c957342e9905e424dc5a92309f2163bb174"
+    },
+    "GLD": {
+      "first_usable_in_download": "2004-11-18",
+      "last": "2026-11-30",
+      "sha256": "abbc86e2c7d2f93214688548ad20d457430a0be02b2547b5750407a9473dda5e"
+    },
+    "IEF": {
+      "first_usable_in_download": "2002-07-30",
+      "last": "2026-11-30",
+      "sha256": "46fc5feffb0995b1bdec4bbae8f6bc46e0868dd20290ff5edb66d185ca5c8ac8"
+    },
+    "IJS": {
+      "first_usable_in_download": "2000-07-28",
+      "last": "2026-11-30",
+      "sha256": "078d62ba9ad9a05cd3c0c5638a75b07b54facb1eb2ebae89faa9c76f04edfc8b"
+    },
+    "NAESX": {
+      "first_usable_in_download": "1993-01-04",
+      "last": "2026-11-30",
+      "sha256": "9d19d5e33fa6129375fcd34d8824ed12a7fc9bac7f126bbed062d08101bdd9ea"
+    },
+    "SCHD": {
+      "first_usable_in_download": "2011-10-20",
+      "last": "2026-11-30",
+      "sha256": "b179e4582e5dbfa22047b8786ff66bbf0b838fc3947950cb005b661bd8f636bb"
+    },
+    "SMH": {
+      "first_usable_in_download": "2011-12-21",
+      "last": "2026-11-30",
+      "sha256": "5fad6e1c2d9b1f598ef48390178f25852a3a016e45ca9b1297ad8264cc508e2a"
+    },
+    "SOXX": {
+      "first_usable_in_download": "2001-07-13",
+      "last": "2026-11-30",
+      "sha256": "f2b051c64c5b1908c52dc07b46f38f71f5fbb2e28dec2fcd80fc1053a139be6f"
+    },
+    "SPMO": {
+      "first_usable_in_download": "2015-10-12",
+      "last": "2026-11-30",
+      "sha256": "8df3eaeba7ce96238b7dc6d5eaede805abbceaa5450303cbd63a283df336bb0d"
+    },
+    "SPY": {
+      "first_usable_in_download": "1993-01-29",
+      "last": "2026-11-30",
+      "sha256": "04900d5dbc3f80ef09ad9814e864dd9e768709a4d3bb783af33cdc768d0cc577"
+    },
+    "TIP": {
+      "first_usable_in_download": "2003-12-05",
+      "last": "2026-11-30",
+      "sha256": "c8dd70e3b527a4ef953e0983e0dd7bed65a53d4b28635010eaf8fbca3410a741"
+    },
+    "TLT": {
+      "first_usable_in_download": "2002-07-30",
+      "last": "2026-11-30",
+      "sha256": "b12b5d84879050b830af5218be194e4f0d4b5d004b522ddb57ef8d55947d3f96"
+    },
+    "VB": {
+      "first_usable_in_download": "2004-01-30",
+      "last": "2026-11-30",
+      "sha256": "a1a1a09016eb7d08b7cf1390ec6dd0057d1d1e1fa26992924c2c4f2145ddecc0"
+    },
+    "VBMFX": {
+      "first_usable_in_download": "1993-01-04",
+      "last": "2026-11-30",
+      "sha256": "2fcb3885c18d072c9b278fa7540abbbb41a883856cd8fcc5f00e9eb3f92cc466"
+    },
+    "VEA": {
+      "first_usable_in_download": "2007-07-26",
+      "last": "2026-11-30",
+      "sha256": "d58a499550625e031ec04a3a601c4b2bd97133ecdf254ca024ac953434f27999"
+    },
+    "VEU": {
+      "first_usable_in_download": "2007-03-08",
+      "last": "2026-11-30",
+      "sha256": "2809b3082ab4454fbc920babf7c58f6c95d9f58a6231758e42fa05adc71141cf"
+    },
+    "VFISX": {
+      "first_usable_in_download": "1993-01-04",
+      "last": "2026-11-30",
+      "sha256": "2e924abb1f2744fa4aa698c693878363e9f54c0305b187f63afe1dad8fe1e825"
+    },
+    "VGSH": {
+      "first_usable_in_download": "2009-11-23",
+      "last": "2026-11-30",
+      "sha256": "1e162756dc94bcab22d4b8434b7e24b0db3dfbc4b1cbcdc25ee9b3308576545c"
+    },
+    "VGSIX": {
+      "first_usable_in_download": "1996-05-13",
+      "last": "2026-11-30",
+      "sha256": "f830e4dd3ad5b6619c9e116143239649b261a753b06db63f0d161296bdc7358e"
+    },
+    "VGT": {
+      "first_usable_in_download": "2004-01-30",
+      "last": "2026-11-30",
+      "sha256": "441e50473ada4e697df270cebbbfa814451cb05d6cc40d03dfc53750a98d93ee"
+    },
+    "VGTSX": {
+      "first_usable_in_download": "1996-04-29",
+      "last": "2026-11-30",
+      "sha256": "caa0282ee2672d49104d6fa2a1211c00436a291e2c82565923599cee5930c163"
+    },
+    "VNQ": {
+      "first_usable_in_download": "2004-09-29",
+      "last": "2026-11-30",
+      "sha256": "789ed25e47103b51f34fa75b86ec0bf2079874c7520bb9b5e89a28eed3b0fe6f"
+    },
+    "VOO": {
+      "first_usable_in_download": "2010-09-09",
+      "last": "2026-11-30",
+      "sha256": "0152cf777d684c7352f41fe661ed8ad36fc573253ab1e766ab9fe9521ca8e3ec"
+    },
+    "VTI": {
+      "first_usable_in_download": "2001-06-15",
+      "last": "2026-11-30",
+      "sha256": "b30cba457ad53256fbff2a03c4557506085fac4dc550aa36b7cf7725b173a8d0"
+    },
+    "VTSMX": {
+      "first_usable_in_download": "1993-01-04",
+      "last": "2026-11-30",
+      "sha256": "17c3267d87c063cd6b0099b72fbd80dd94d0dd024afe3256c70c6d3c4ac25e81"
+    },
+    "VWO": {
+      "first_usable_in_download": "2005-03-10",
+      "last": "2026-11-30",
+      "sha256": "955397ae396a1b9fb69a8f8f35fde9c6455cc71bcde1139ca3de8bf9a36a2dcf"
+    },
+    "VXUS": {
+      "first_usable_in_download": "2011-01-28",
+      "last": "2026-11-30",
+      "sha256": "941efda3a7ac6cf77bcacd6bbeb97fa737885e3cbc2eb60ded3d2a0cff8b8126"
+    }
+  },
+  "distribution_reconciliation": [
+    {
+      "symbol": "VBMFX",
+      "date": "2025-08-29",
+      "amount_per_share": 0.031235385,
+      "reinvestment_nav": 9.7,
+      "observed_adjustment_factor": 0.9999997923378994,
+      "treatment": "added_on_reinvestment_date",
+      "source": "https://investor.vanguard.com/irr/funds/profile/VBMFX.json"
+    },
+    {
+      "symbol": "VBMFX",
+      "date": "2026-11-30",
+      "amount_per_share": 0.032720381,
+      "reinvestment_nav": 9.38,
+      "observed_adjustment_factor": 1.0,
+      "treatment": "added_on_reinvestment_date",
+      "source": "https://investor.vanguard.com/irr/funds/profile/VBMFX.json"
+    },
+    {
+      "symbol": "VFISX",
+      "date": "2026-11-30",
+      "amount_per_share": 0.035781654,
+      "reinvestment_nav": 9.69,
+      "observed_adjustment_factor": 1.0,
+      "treatment": "added_on_reinvestment_date",
+      "source": "https://investor.vanguard.com/irr/funds/profile/VFISX.json"
+    }
+  ],
+  "windows": {
+    "10": {
+      "start": "2016-11-30",
+      "end": "2026-11-30",
+      "sessions": 2513,
+      "original": {
+        "control_annual": {
+          "ending_usd": 44050.02097605873,
+          "cagr": 0.15985074518045672,
+          "max_drawdown": -0.31828722024576905,
+          "peak": "2020-02-19",
+          "trough": "2020-03-23",
+          "recovery": "2020-08-03"
+        },
+        "control_hold": {
+          "ending_usd": 44003.11131493299,
+          "cagr": 0.1597271569746812,
+          "max_drawdown": -0.3178180175113625,
+          "peak": "2020-02-19",
+          "trough": "2020-03-23",
+          "recovery": "2020-07-31"
+        },
+        "voo": {
+          "ending_usd": 39142.354438427275,
+          "cagr": 0.14622952616927365,
+          "max_drawdown": -0.3399299213394168,
+          "peak": "2020-02-19",
+          "trough": "2020-03-23",
+          "recovery": "2020-08-10"
+        },
+        "buffett": {
+          "ending_usd": 35450.03990773639,
+          "cagr": 0.13492736834085317,
+          "max_drawdown": -0.30712640748596665,
+          "peak": "2020-02-19",
+          "trough": "2020-03-23",
+          "recovery": "2020-08-10"
+        },
+        "collins": {
+          "ending_usd": 37210.35017097782,
+          "cagr": 0.14044151084241618,
+          "max_drawdown": -0.3500028310193818,
+          "peak": "2020-02-19",
+          "trough": "2020-03-23",
+          "recovery": "2020-08-12"
+        },
+        "couch": {
+          "ending_usd": 22276.80902531788,
+          "cagr": 0.08340128485079235,
+          "max_drawdown": -0.20083237760564554,
+          "peak": "2021-12-27",
+          "trough": "2022-10-14",
+          "recovery": "2024-02-23"
+        },
+        "margarita": {
+          "ending_usd": 22887.165410902067,
+          "cagr": 0.08633403329123723,
+          "max_drawdown": -0.23893294120931308,
+          "peak": "2020-02-12",
+          "trough": "2020-03-18",
+          "recovery": "2020-08-04"
+        },
+        "ferri": {
+          "ending_usd": 21185.28749686204,
+          "cagr": 0.07797137967907908,
+          "max_drawdown": -0.2240476903402019,
+          "peak": "2021-12-30",
+          "trough": "2022-10-14",
+          "recovery": "2024-06-17"
+        },
+        "swensen": {
+          "ending_usd": 21481.67712482336,
+          "cagr": 0.07947026278555969,
+          "max_drawdown": -0.2484906258213384,
+          "peak": "2020-02-14",
+          "trough": "2020-03-23",
+          "recovery": "2020-08-28"
+        },
+        "merriman": {
+          "ending_usd": 29910.319368576944,
+          "cagr": 0.1158033022259255,
+          "max_drawdown": -0.389443507185683,
+          "peak": "2020-01-17",
+          "trough": "2020-03-23",
+          "recovery": "2020-11-13"
+        },
+        "bernstein": {
+          "ending_usd": 23879.935972467643,
+          "cagr": 0.09095720576074307,
+          "max_drawdown": -0.26957882228269137,
+          "peak": "2020-02-12",
+          "trough": "2020-03-23",
+          "recovery": "2020-08-28"
+        },
+        "browne": {
+          "ending_usd": 20642.88581503989,
+          "cagr": 0.07517882879267823,
+          "max_drawdown": -0.17459472414488442,
+          "peak": "2021-11-09",
+          "trough": "2022-10-20",
+          "recovery": "2024-03-07"
+        },
+        "sv": {
+          "ending_usd": 73497.87772336708,
+          "cagr": 0.22078043706682515,
+          "max_drawdown": -0.34847132058792607,
+          "peak": "2021-12-27",
+          "trough": "2022-10-14",
+          "recovery": "2023-11-17"
+        }
+      },
+      "substitutes": {
+        "spy": {
+          "ending_usd": 38942.950461342756,
+          "cagr": 0.14564418824683023,
+          "max_drawdown": -0.3371725721081139,
+          "peak": "2020-02-19",
+          "trough": "2020-03-23",
+          "recovery": "2020-08-10"
+        },
+        "us_total": {
+          "ending_usd": 36861.72456728458,
+          "cagr": 0.1393683690358294,
+          "max_drawdown": -0.3498091647538647,
+          "peak": "2020-02-19",
+          "trough": "2020-03-23",
+          "recovery": "2020-08-12"
+        },
+        "short_treasury": {
+          "ending_usd": 35014.742249001385,
+          "cagr": 0.13352584591458827,
+          "max_drawdown": -0.30307449172314505,
+          "peak": "2020-02-19",
+          "trough": "2020-03-23",
+          "recovery": "2020-08-06"
+        },
+        "balanced": {
+          "ending_usd": 22056.05243923487,
+          "cagr": 0.08232272286864473,
+          "max_drawdown": -0.20070484641712139,
+          "peak": "2021-12-27",
+          "trough": "2022-10-14",
+          "recovery": "2024-02-29"
+        },
+        "international_tips": {
+          "ending_usd": 22824.0443094799,
+          "cagr": 0.08603402305503915,
+          "max_drawdown": -0.23710434072761022,
+          "peak": "2020-02-19",
+          "trough": "2020-03-18",
+          "recovery": "2020-08-04"
+        },
+        "core_four": {
+          "ending_usd": 20876.031290309395,
+          "cagr": 0.07638717310977627,
+          "max_drawdown": -0.2250580541465368,
+          "peak": "2021-12-31",
+          "trough": "2022-10-14",
+          "recovery": "2024-06-18"
+        },
+        "six_assets": {
+          "ending_usd": 21295.486764283298,
+          "cagr": 0.07853086371669393,
+          "max_drawdown": -0.24642707024478339,
+          "peak": "2020-02-14",
+          "trough": "2020-03-23",
+          "recovery": "2020-09-01"
+        },
+        "small_value": {
+          "ending_usd": 29830.140561807442,
+          "cagr": 0.11550379923026344,
+          "max_drawdown": -0.3880052247269139,
+          "peak": "2020-01-17",
+          "trough": "2020-03-23",
+          "recovery": "2020-11-13"
+        },
+        "four_equal": {
+          "ending_usd": 23620.646766240687,
+          "cagr": 0.08976667399358851,
+          "max_drawdown": -0.2686314132279235,
+          "peak": "2020-02-12",
+          "trough": "2020-03-23",
+          "recovery": "2020-08-28"
+        },
+        "technology": {
+          "ending_usd": 67254.99919232707,
+          "cagr": 0.2099908600731406,
+          "max_drawdown": -0.35138201536155267,
+          "peak": "2021-12-27",
+          "trough": "2022-10-14",
+          "recovery": "2023-12-11"
+        }
+      }
+    },
+    "20": {
+      "start": "2006-11-30",
+      "end": "2026-11-30",
+      "sessions": 5030,
+      "original": {
+        "control_annual": {
+          "unavailable_at_start": {
+            "SCHD": "2011-10-20",
+            "SPMO": "2015-10-12"
+          }
+        },
+        "control_hold": {
+          "unavailable_at_start": {
+            "SCHD": "2011-10-20",
+            "SPMO": "2015-10-12"
+          }
+        },
+        "voo": {
+          "unavailable_at_start": {
+            "VOO": "2010-09-09"
+          }
+        },
+        "buffett": {
+          "unavailable_at_start": {
+            "VOO": "2010-09-09",
+            "BIL": "2007-05-30"
+          }
+        },
+        "collins": {
+          "ending_usd": 74201.05324707282,
+          "cagr": 0.10540038078698521,
+          "max_drawdown": -0.5545374601670342,
+          "peak": "2007-10-09",
+          "trough": "2009-03-09",
+          "recovery": "2012-03-13"
+        },
+        "couch": {
+          "unavailable_at_start": {
+            "VOO": "2010-09-09",
+            "BND": "2007-04-10"
+          }
+        },
+        "margarita": {
+          "unavailable_at_start": {
+            "VXUS": "2011-01-28"
+          }
+        },
+        "ferri": {
+          "unavailable_at_start": {
+            "VEU": "2007-03-08",
+            "BND": "2007-04-10"
+          }
+        },
+        "swensen": {
+          "unavailable_at_start": {
+            "VEA": "2007-07-26"
+          }
+        },
+        "merriman": {
+          "unavailable_at_start": {
+            "VOO": "2010-09-09"
+          }
+        },
+        "bernstein": {
+          "unavailable_at_start": {
+            "VOO": "2010-09-09",
+            "VXUS": "2011-01-28",
+            "VGSH": "2009-11-23"
+          }
+        },
+        "browne": {
+          "unavailable_at_start": {
+            "BIL": "2007-05-30"
+          }
+        },
+        "sv": {
+          "unavailable_at_start": {
+            "VOO": "2010-09-09",
+            "SMH": "2011-12-21"
+          }
+        }
+      },
+      "substitutes": {
+        "spy": {
+          "ending_usd": 75174.84506116874,
+          "cagr": 0.10612122928912893,
+          "max_drawdown": -0.5518942728785527,
+          "peak": "2007-10-09",
+          "trough": "2009-03-09",
+          "recovery": "2012-08-16"
+        },
+        "us_total": {
+          "ending_usd": 72685.86114198771,
+          "cagr": 0.10426069086420786,
+          "max_drawdown": -0.5537773474569305,
+          "peak": "2007-10-09",
+          "trough": "2009-03-09",
+          "recovery": "2012-03-13"
+        },
+        "short_treasury": {
+          "ending_usd": 66196.67426504118,
+          "cagr": 0.09910951050853711,
+          "max_drawdown": -0.5009371431837333,
+          "peak": "2007-10-09",
+          "trough": "2009-03-09",
+          "recovery": "2012-03-01"
+        },
+        "balanced": {
+          "ending_usd": 39463.01082344086,
+          "cagr": 0.07104791158982038,
+          "max_drawdown": -0.2779087796921633,
+          "peak": "2007-10-09",
+          "trough": "2009-03-09",
+          "recovery": "2010-04-05"
+        },
+        "international_tips": {
+          "ending_usd": 36048.94161543107,
+          "cagr": 0.06621319819514837,
+          "max_drawdown": -0.4158107100808561,
+          "peak": "2007-10-31",
+          "trough": "2009-03-09",
+          "recovery": "2011-01-12"
+        },
+        "core_four": {
+          "ending_usd": 35252.14985609397,
+          "cagr": 0.06502234225777315,
+          "max_drawdown": -0.3689088774715824,
+          "peak": "2007-10-31",
+          "trough": "2009-03-09",
+          "recovery": "2010-10-05"
+        },
+        "six_assets": {
+          "ending_usd": 36494.87054772681,
+          "cagr": 0.06686879883699959,
+          "max_drawdown": -0.43589965625136684,
+          "peak": "2007-10-31",
+          "trough": "2009-03-09",
+          "recovery": "2010-10-18"
+        },
+        "small_value": {
+          "ending_usd": 60686.41297123994,
+          "cagr": 0.09434376886973928,
+          "max_drawdown": -0.5717042618818611,
+          "peak": "2007-07-19",
+          "trough": "2009-03-09",
+          "recovery": "2012-02-16"
+        },
+        "four_equal": {
+          "ending_usd": 38809.80521535846,
+          "cagr": 0.07015446662334135,
+          "max_drawdown": -0.4470831969611032,
+          "peak": "2007-10-31",
+          "trough": "2009-03-09",
+          "recovery": "2011-01-12"
+        },
+        "technology": {
+          "ending_usd": 144706.73208791213,
+          "cagr": 0.14293950825036283,
+          "max_drawdown": -0.5595219914181966,
+          "peak": "2007-10-09",
+          "trough": "2009-03-09",
+          "recovery": "2012-02-28"
+        }
+      }
+    },
+    "30": {
+      "start": "1996-11-29",
+      "end": "2026-11-30",
+      "sessions": 7547,
+      "original": {
+        "control_annual": {
+          "unavailable_at_start": {
+            "SCHD": "2011-10-20",
+            "SPMO": "2015-10-12"
+          }
+        },
+        "control_hold": {
+          "unavailable_at_start": {
+            "SCHD": "2011-10-20",
+            "SPMO": "2015-10-12"
+          }
+        },
+        "voo": {
+          "unavailable_at_start": {
+            "VOO": "2010-09-09"
+          }
+        },
+        "buffett": {
+          "unavailable_at_start": {
+            "VOO": "2010-09-09",
+            "BIL": "2007-05-30"
+          }
+        },
+        "collins": {
+          "unavailable_at_start": {
+            "VTI": "2001-06-15"
+          }
+        },
+        "couch": {
+          "unavailable_at_start": {
+            "VOO": "2010-09-09",
+            "BND": "2007-04-10"
+          }
+        },
+        "margarita": {
+          "unavailable_at_start": {
+            "VTI": "2001-06-15",
+            "VXUS": "2011-01-28",
+            "TIP": "2003-12-05"
+          }
+        },
+        "ferri": {
+          "unavailable_at_start": {
+            "VTI": "2001-06-15",
+            "VEU": "2007-03-08",
+            "VNQ": "2004-09-29",
+            "BND": "2007-04-10"
+          }
+        },
+        "swensen": {
+          "unavailable_at_start": {
+            "VTI": "2001-06-15",
+            "VEA": "2007-07-26",
+            "VWO": "2005-03-10",
+            "VNQ": "2004-09-29",
+            "IEF": "2002-07-30",
+            "TIP": "2003-12-05"
+          }
+        },
+        "merriman": {
+          "unavailable_at_start": {
+            "VOO": "2010-09-09",
+            "IJS": "2000-07-28"
+          }
+        },
+        "bernstein": {
+          "unavailable_at_start": {
+            "VOO": "2010-09-09",
+            "VB": "2004-01-30",
+            "VXUS": "2011-01-28",
+            "VGSH": "2009-11-23"
+          }
+        },
+        "browne": {
+          "unavailable_at_start": {
+            "VTI": "2001-06-15",
+            "TLT": "2002-07-30",
+            "GLD": "2004-11-18",
+            "BIL": "2007-05-30"
+          }
+        },
+        "sv": {
+          "unavailable_at_start": {
+            "VOO": "2010-09-09",
+            "VGT": "2004-01-30",
+            "SMH": "2011-12-21"
+          }
+        }
+      },
+      "substitutes": {
+        "spy": {
+          "ending_usd": 161164.38634241404,
+          "cagr": 0.09708339076623473,
+          "max_drawdown": -0.5518942728785527,
+          "peak": "2007-10-09",
+          "trough": "2009-03-09",
+          "recovery": "2012-08-16"
+        },
+        "us_total": {
+          "ending_usd": 161412.1580871701,
+          "cagr": 0.0971395666410586,
+          "max_drawdown": -0.5537773474569305,
+          "peak": "2007-10-09",
+          "trough": "2009-03-09",
+          "recovery": "2012-03-13"
+        },
+        "short_treasury": {
+          "ending_usd": 140227.43445063216,
+          "cagr": 0.09200653424411032,
+          "max_drawdown": -0.5009371431837335,
+          "peak": "2007-10-09",
+          "trough": "2009-03-09",
+          "recovery": "2012-03-01"
+        },
+        "balanced": {
+          "ending_usd": 80668.08692899291,
+          "cagr": 0.07206567779905959,
+          "max_drawdown": -0.27790877969216343,
+          "peak": "2007-10-09",
+          "trough": "2009-03-09",
+          "recovery": "2010-04-05"
+        },
+        "international_tips": {
+          "unavailable_at_start": {
+            "VTI": "2001-06-15",
+            "TIP": "2003-12-05"
+          }
+        },
+        "core_four": {
+          "ending_usd": 80593.59292418142,
+          "cagr": 0.07203266480712589,
+          "max_drawdown": -0.3689088774715824,
+          "peak": "2007-10-31",
+          "trough": "2009-03-09",
+          "recovery": "2010-10-05"
+        },
+        "six_assets": {
+          "unavailable_at_start": {
+            "VTI": "2001-06-15",
+            "EFA": "2001-08-27",
+            "VWO": "2005-03-10",
+            "VNQ": "2004-09-29",
+            "IEF": "2002-07-30",
+            "TIP": "2003-12-05"
+          }
+        },
+        "small_value": {
+          "unavailable_at_start": {
+            "IJS": "2000-07-28"
+          }
+        },
+        "four_equal": {
+          "ending_usd": 85275.0879954971,
+          "cagr": 0.0740521110426462,
+          "max_drawdown": -0.4470831969611031,
+          "peak": "2007-10-31",
+          "trough": "2009-03-09",
+          "recovery": "2011-01-12"
+        },
+        "technology": {
+          "unavailable_at_start": {
+            "VGT": "2004-01-30",
+            "SOXX": "2001-07-13"
+          }
+        }
+      }
+    }
+  },
+  "proxy_overlap": {
+    "spy": {
+      "original": "voo",
+      "weights": {
+        "SPY": 1.0
+      },
+      "rule": "hold",
+      "proxy_minus_original_cagr": -0.0006198100655008254,
+      "complete_months": 133,
+      "monthly_correlation": 0.9999094754700563,
+      "annual_tracking_error": 0.002012487463111614,
+      "worst_rolling_12m_return_gap": -0.002803484502909237,
+      "max_relative_drawdown_daily": -0.013506771412765683
+    },
+    "us_total": {
+      "original": "collins",
+      "weights": {
+        "VTSMX": 1.0
+      },
+      "rule": "hold",
+      "proxy_minus_original_cagr": -0.0011483057843471034,
+      "complete_months": 133,
+      "monthly_correlation": 0.9998023956674938,
+      "annual_tracking_error": 0.0031028217461141266,
+      "worst_rolling_12m_return_gap": -0.007049057383112567,
+      "max_relative_drawdown_daily": -0.022909012431106657
+    },
+    "short_treasury": {
+      "original": "buffett",
+      "weights": {
+        "SPY": 0.9,
+        "VFISX": 0.1
+      },
+      "rule": "annual",
+      "proxy_minus_original_cagr": -0.0013158823002037412,
+      "complete_months": 133,
+      "monthly_correlation": 0.9998185265132884,
+      "annual_tracking_error": 0.002563408652134714,
+      "worst_rolling_12m_return_gap": -0.007158297766519328,
+      "max_relative_drawdown_daily": -0.019730056428806764
+    },
+    "balanced": {
+      "original": "couch",
+      "weights": {
+        "SPY": 0.5,
+        "VBMFX": 0.5
+      },
+      "rule": "annual",
+      "proxy_minus_original_cagr": -0.0010354462256372265,
+      "complete_months": 133,
+      "monthly_correlation": 0.9994747008651603,
+      "annual_tracking_error": 0.003068696347493204,
+      "worst_rolling_12m_return_gap": -0.008504922000501125,
+      "max_relative_drawdown_daily": -0.04318785173173412
+    },
+    "international_tips": {
+      "original": "margarita",
+      "weights": {
+        "VTI": 0.3333333333333333,
+        "VGTSX": 0.3333333333333333,
+        "TIP": 0.3333333333333333
+      },
+      "rule": "annual",
+      "proxy_minus_original_cagr": -0.0003693077347382001,
+      "complete_months": 133,
+      "monthly_correlation": 0.999799073314577,
+      "annual_tracking_error": 0.0021281108120407752,
+      "worst_rolling_12m_return_gap": -0.003174182983838314,
+      "max_relative_drawdown_daily": -0.011161999835690661
+    },
+    "core_four": {
+      "original": "ferri",
+      "weights": {
+        "VTSMX": 0.35,
+        "VGTSX": 0.15,
+        "VGSIX": 0.1,
+        "VBMFX": 0.4
+      },
+      "rule": "annual",
+      "proxy_minus_original_cagr": -0.001534069098523494,
+      "complete_months": 133,
+      "monthly_correlation": 0.9996482051245752,
+      "annual_tracking_error": 0.002618601467315912,
+      "worst_rolling_12m_return_gap": -0.006765546713545456,
+      "max_relative_drawdown_daily": -0.04564336735242924
+    },
+    "six_assets": {
+      "original": "swensen",
+      "weights": {
+        "VTI": 0.3,
+        "EFA": 0.15,
+        "VWO": 0.05,
+        "VNQ": 0.2,
+        "IEF": 0.15,
+        "TIP": 0.15
+      },
+      "rule": "annual",
+      "proxy_minus_original_cagr": -0.001100163175819402,
+      "complete_months": 133,
+      "monthly_correlation": 0.9996873210892353,
+      "annual_tracking_error": 0.0029300023425395095,
+      "worst_rolling_12m_return_gap": -0.016558414333535776,
+      "max_relative_drawdown_daily": -0.017614209629671196
+    },
+    "small_value": {
+      "original": "merriman",
+      "weights": {
+        "SPY": 0.5,
+        "IJS": 0.5
+      },
+      "rule": "annual",
+      "proxy_minus_original_cagr": -0.0003112023098796879,
+      "complete_months": 133,
+      "monthly_correlation": 0.9999824859612322,
+      "annual_tracking_error": 0.001020096531219828,
+      "worst_rolling_12m_return_gap": -0.0015271097145093115,
+      "max_relative_drawdown_daily": -0.007016341878135823
+    },
+    "four_equal": {
+      "original": "bernstein",
+      "weights": {
+        "SPY": 0.25,
+        "NAESX": 0.25,
+        "VGTSX": 0.25,
+        "VFISX": 0.25
+      },
+      "rule": "annual",
+      "proxy_minus_original_cagr": -0.0011638639983593269,
+      "complete_months": 133,
+      "monthly_correlation": 0.999810071890624,
+      "annual_tracking_error": 0.002405939785823364,
+      "worst_rolling_12m_return_gap": -0.00505665591943294,
+      "max_relative_drawdown_daily": -0.019065718801066778
+    },
+    "technology": {
+      "original": "sv",
+      "weights": {
+        "SPY": 0.5,
+        "VGT": 0.25,
+        "SOXX": 0.25
+      },
+      "rule": "hold",
+      "proxy_minus_original_cagr": -0.009569057907052425,
+      "complete_months": 133,
+      "monthly_correlation": 0.9955089461426361,
+      "annual_tracking_error": 0.021110293056616915,
+      "worst_rolling_12m_return_gap": -0.10877850824537316,
+      "max_relative_drawdown_daily": -0.14344982187907862
+    }
+  },
+  "paired_blocks_annual_vs_voo": {
+    "first_close": "2015-10-30",
+    "last_close": "2026-11-30",
+    "months": 133,
+    "annualized_relative_growth": 0.010195117149975376,
+    "intervals": {
+      "12": {
+        "trials": 5000,
+        "p025": -0.018396809463917575,
+        "p975": 0.03639191409550514
+      },
+      "24": {
+        "trials": 5000,
+        "p025": -0.008135776453651374,
+        "p975": 0.029489043539910435
+      }
+    }
+  },
+  "decision_cases": {
+    "market": {
+      "weights": {
+        "VOO": 1.0
+      },
+      "ending_usd": 43768.4208248587,
+      "cagr": 0.14177447508740748,
+      "max_drawdown": -0.3399299213394168,
+      "peak": "2020-02-19",
+      "trough": "2020-03-23",
+      "recovery": "2020-08-10",
+      "complete_months": 133,
+      "monthly_correlation": 1.0000000000000002,
+      "annual_tracking_error": 0.0,
+      "worst_rolling_12m_return_gap": 0.0,
+      "max_relative_drawdown_daily": 0.0
+    },
+    "dividend20": {
+      "weights": {
+        "VOO": 0.8,
+        "SCHD": 0.2
+      },
+      "ending_usd": 43532.51801428155,
+      "cagr": 0.14122045267952044,
+      "max_drawdown": -0.33754505004197144,
+      "peak": "2020-02-19",
+      "trough": "2020-03-23",
+      "recovery": "2020-08-12",
+      "complete_months": 133,
+      "monthly_correlation": 0.9920885518705025,
+      "annual_tracking_error": 0.019087710261125317,
+      "worst_rolling_12m_return_gap": -0.04717316913769842,
+      "max_relative_drawdown_daily": -0.08630693227332153
+    },
+    "momentum20": {
+      "weights": {
+        "VOO": 0.8,
+        "SPMO": 0.2
+      },
+      "ending_usd": 46350.688035788466,
+      "cagr": 0.14766750996468714,
+      "max_drawdown": -0.333711081985819,
+      "peak": "2020-02-19",
+      "trough": "2020-03-23",
+      "recovery": "2020-08-04",
+      "complete_months": 133,
+      "monthly_correlation": 0.990984476826646,
+      "annual_tracking_error": 0.020199817760763877,
+      "worst_rolling_12m_return_gap": -0.019168290682724187,
+      "max_relative_drawdown_daily": -0.05546812159662129
+    },
+    "both20": {
+      "weights": {
+        "VOO": 0.8,
+        "SCHD": 0.1,
+        "SPMO": 0.1
+      },
+      "ending_usd": 44966.74744537451,
+      "cagr": 0.14454747681886504,
+      "max_drawdown": -0.33561628735610327,
+      "peak": "2020-02-19",
+      "trough": "2020-03-23",
+      "recovery": "2020-08-06",
+      "complete_months": 133,
+      "monthly_correlation": 0.9975567283676555,
+      "annual_tracking_error": 0.010650320844445298,
+      "worst_rolling_12m_return_gap": -0.03054573446647546,
+      "max_relative_drawdown_daily": -0.035738293039729085
+    },
+    "bills20": {
+      "weights": {
+        "VOO": 0.8,
+        "BIL": 0.2
+      },
+      "ending_usd": 35045.33072111933,
+      "cagr": 0.11920916279283489,
+      "max_drawdown": -0.27401310802540824,
+      "peak": "2020-02-19",
+      "trough": "2020-03-23",
+      "recovery": "2020-08-10",
+      "complete_months": 133,
+      "monthly_correlation": 0.9996298867580622,
+      "annual_tracking_error": 0.030639789615363067,
+      "worst_rolling_12m_return_gap": -0.13668662741406057,
+      "max_relative_drawdown_daily": -0.2246641327908282
+    }
+  }
+}

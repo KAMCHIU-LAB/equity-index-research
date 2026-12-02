@@ -1,0 +1,665 @@
+{
+  "end": "2026-11-30",
+  "currency": "USD",
+  "input": "Yahoo Finance daily adjusted close",
+  "inputs": {
+    "VOO": {
+      "first": "2010-09-09",
+      "last": "2026-11-30",
+      "rows": 4081,
+      "sha256": "0152cf777d684c7352f41fe661ed8ad36fc573253ab1e766ab9fe9521ca8e3ec"
+    },
+    "VTI": {
+      "first": "2001-06-15",
+      "last": "2026-11-30",
+      "rows": 6402,
+      "sha256": "b30cba457ad53256fbff2a03c4557506085fac4dc550aa36b7cf7725b173a8d0"
+    },
+    "VXF": {
+      "first": "2002-01-04",
+      "last": "2026-11-30",
+      "rows": 6266,
+      "sha256": "9a6a434ff15828bbac4c4f8c00cd9ce708ce1700492ed4d4670258c8eada8723"
+    },
+    "SPY": {
+      "first": "1993-01-29",
+      "last": "2026-11-30",
+      "rows": 8517,
+      "sha256": "04900d5dbc3f80ef09ad9814e864dd9e768709a4d3bb783af33cdc768d0cc577"
+    },
+    "VTSMX": {
+      "first": "1993-01-04",
+      "last": "2026-11-30",
+      "rows": 8536,
+      "sha256": "17c3267d87c063cd6b0099b72fbd80dd94d0dd024afe3256c70c6d3c4ac25e81"
+    },
+    "VFINX": {
+      "first": "1993-01-04",
+      "last": "2026-11-30",
+      "rows": 8536,
+      "sha256": "f1cbf7a3f30ff401697c697837f798081ba5b2fca4a87390d628f34c0640f4ba"
+    }
+  },
+  "issuer_2025_total_return_spot_check": {
+    "VOO": {
+      "1": {
+        "vendor": 0.17823359684059636,
+        "issuer": 0.1782,
+        "difference": 3.359684059636714e-05
+      },
+      "10": {
+        "vendor": 0.1479694758484249,
+        "issuer": 0.1478,
+        "difference": 0.00016947584842491592
+      }
+    },
+    "VTI": {
+      "1": {
+        "vendor": 0.1709825744388338,
+        "issuer": 0.171,
+        "difference": -1.742556116621219e-05
+      },
+      "10": {
+        "vendor": 0.14250692352695826,
+        "issuer": 0.1425,
+        "difference": 6.923526958274584e-06
+      }
+    },
+    "VXF": {
+      "1": {
+        "vendor": 0.11404918390053109,
+        "issuer": 0.114,
+        "difference": 4.9183900531088454e-05
+      },
+      "10": {
+        "vendor": 0.11014391816815894,
+        "issuer": 0.1101,
+        "difference": 4.391816815893512e-05
+      }
+    },
+    "VTSMX": {
+      "1": {
+        "vendor": 0.17009567870894693,
+        "issuer": 0.1701,
+        "difference": -4.321291053072107e-06
+      },
+      "10": {
+        "vendor": 0.14116888511235537,
+        "issuer": 0.1412,
+        "difference": -3.1114887644623224e-05
+      }
+    }
+  },
+  "comparisons": {
+    "etf": {
+      "start": "2010-09-09",
+      "end": "2026-11-30",
+      "sessions": 4081,
+      "broad": "VTI",
+      "baseline": "VOO",
+      "funds": {
+        "VTI": {
+          "total_return": 7.479532473880106,
+          "cagr": 0.1408254017617132,
+          "max_drawdown": -0.3500028310193818,
+          "peak": "2020-02-19",
+          "trough": "2020-03-23",
+          "recovery": "2020-08-12",
+          "underwater_sessions": 3470,
+          "longest_underwater": {
+            "peak": "2022-01-03",
+            "through": "2023-12-19",
+            "recovered": true,
+            "calendar_days": 715
+          },
+          "ending_usd_on_10000": 84795.32473880105
+        },
+        "VOO": {
+          "total_return": 7.8395051828942535,
+          "cagr": 0.14375247615372277,
+          "max_drawdown": -0.3399299213394168,
+          "peak": "2020-02-19",
+          "trough": "2020-03-23",
+          "recovery": "2020-08-10",
+          "underwater_sessions": 3440,
+          "longest_underwater": {
+            "peak": "2022-01-03",
+            "through": "2023-12-13",
+            "recovered": true,
+            "calendar_days": 709
+          },
+          "ending_usd_on_10000": 88395.05182894254
+        }
+      },
+      "relative_wealth": {
+        "total_return": -0.04072317415580562,
+        "cagr": -0.0025591851847638347,
+        "max_drawdown": -0.07419152259930994,
+        "peak": "2021-02-12",
+        "trough": "2026-10-14",
+        "recovery": null,
+        "underwater_sessions": 4029,
+        "longest_underwater": {
+          "peak": "2014-03-05",
+          "through": "2021-02-04",
+          "recovered": true,
+          "calendar_days": 2528
+        }
+      },
+      "broad_minus_baseline_cagr": -0.0029270743920095654,
+      "broad_minus_baseline_max_drawdown": -0.010072909679964992,
+      "ending_usd_gap": -3599.7270901414886,
+      "monthly_returns": 194,
+      "annualized_monthly_tracking_error": 0.013629211324168073,
+      "rolling_10y": {
+        "windows": 75,
+        "broad_leads": 4,
+        "median_cagr_gap": -0.004894710268145808,
+        "first": {
+          "start": "2010-09-30",
+          "end": "2020-09-30",
+          "broad_cagr": 0.13479064629453297,
+          "baseline_cagr": 0.13624539893166965,
+          "broad_minus_baseline_cagr": -0.0014547526371366803
+        },
+        "last": {
+          "start": "2016-11-30",
+          "end": "2026-11-30",
+          "broad_cagr": 0.14042407175167715,
+          "baseline_cagr": 0.14621132337574272,
+          "broad_minus_baseline_cagr": -0.00578725162406557
+        },
+        "worst": {
+          "start": "2015-03-31",
+          "end": "2025-03-31",
+          "broad_cagr": 0.11762152502243861,
+          "baseline_cagr": 0.12478450582452338,
+          "broad_minus_baseline_cagr": -0.007162980802084773
+        },
+        "best": {
+          "start": "2011-02-28",
+          "end": "2021-02-26",
+          "broad_cagr": 0.13441893980649056,
+          "baseline_cagr": 0.13317505568751642,
+          "broad_minus_baseline_cagr": 0.0012438841189741368
+        }
+      }
+    },
+    "same_etf_window_spy_control": {
+      "start": "2010-09-09",
+      "end": "2026-11-30",
+      "sessions": 4081,
+      "broad": "VTI",
+      "baseline": "SPY",
+      "funds": {
+        "VTI": {
+          "total_return": 7.479532473880106,
+          "cagr": 0.1408254017617132,
+          "max_drawdown": -0.3500028310193818,
+          "peak": "2020-02-19",
+          "trough": "2020-03-23",
+          "recovery": "2020-08-12",
+          "underwater_sessions": 3470,
+          "longest_underwater": {
+            "peak": "2022-01-03",
+            "through": "2023-12-19",
+            "recovered": true,
+            "calendar_days": 715
+          },
+          "ending_usd_on_10000": 84795.32473880105
+        },
+        "SPY": {
+          "total_return": 7.797571835326506,
+          "cagr": 0.14341731644542266,
+          "max_drawdown": -0.337172572108114,
+          "peak": "2020-02-19",
+          "trough": "2020-03-23",
+          "recovery": "2020-08-10",
+          "underwater_sessions": 3439,
+          "longest_underwater": {
+            "peak": "2022-01-03",
+            "through": "2023-12-13",
+            "recovered": true,
+            "calendar_days": 709
+          },
+          "ending_usd_on_10000": 87975.71835326507
+        }
+      },
+      "relative_wealth": {
+        "total_return": -0.0361508115420347,
+        "cagr": -0.0022668142649501233,
+        "max_drawdown": -0.07235735450715797,
+        "peak": "2021-02-12",
+        "trough": "2025-04-09",
+        "recovery": null,
+        "underwater_sessions": 4038,
+        "longest_underwater": {
+          "peak": "2014-03-04",
+          "through": "2021-02-05",
+          "recovered": true,
+          "calendar_days": 2530
+        }
+      },
+      "broad_minus_baseline_cagr": -0.002591914683709451,
+      "broad_minus_baseline_max_drawdown": -0.012830258911267767,
+      "ending_usd_gap": -3180.3936144640174,
+      "monthly_returns": 194,
+      "annualized_monthly_tracking_error": 0.013482894960597189,
+      "rolling_10y": {
+        "windows": 75,
+        "broad_leads": 5,
+        "median_cagr_gap": -0.004497161870821387,
+        "first": {
+          "start": "2010-09-30",
+          "end": "2020-09-30",
+          "broad_cagr": 0.13479064629453297,
+          "baseline_cagr": 0.13615518685092232,
+          "broad_minus_baseline_cagr": -0.0013645405563893487
+        },
+        "last": {
+          "start": "2016-11-30",
+          "end": "2026-11-30",
+          "broad_cagr": 0.14042407175167715,
+          "baseline_cagr": 0.14562606284086765,
+          "broad_minus_baseline_cagr": -0.005201991089190505
+        },
+        "worst": {
+          "start": "2014-06-30",
+          "end": "2024-06-28",
+          "broad_cagr": 0.12099038760635583,
+          "baseline_cagr": 0.12756260868599179,
+          "broad_minus_baseline_cagr": -0.006572221079635954
+        },
+        "best": {
+          "start": "2011-02-28",
+          "end": "2021-02-26",
+          "broad_cagr": 0.13441893980649056,
+          "baseline_cagr": 0.13299952300206996,
+          "broad_minus_baseline_cagr": 0.0014194168044205924
+        }
+      }
+    },
+    "older_etf": {
+      "start": "2001-06-15",
+      "end": "2026-11-30",
+      "sessions": 6402,
+      "broad": "VTI",
+      "baseline": "SPY",
+      "funds": {
+        "VTI": {
+          "total_return": 9.108063805296306,
+          "cagr": 0.09511810098449724,
+          "max_drawdown": -0.5545374601670342,
+          "peak": "2007-10-09",
+          "trough": "2009-03-09",
+          "recovery": "2012-03-13",
+          "underwater_sessions": 5727,
+          "longest_underwater": {
+            "peak": "2007-10-09",
+            "through": "2012-03-13",
+            "recovered": true,
+            "calendar_days": 1617
+          },
+          "ending_usd_on_10000": 101080.63805296306
+        },
+        "SPY": {
+          "total_return": 8.470337766645425,
+          "cagr": 0.09231853384923872,
+          "max_drawdown": -0.5518942728785527,
+          "peak": "2007-10-09",
+          "trough": "2009-03-09",
+          "recovery": "2012-08-16",
+          "underwater_sessions": 5715,
+          "longest_underwater": {
+            "peak": "2007-10-09",
+            "through": "2012-08-16",
+            "recovered": true,
+            "calendar_days": 1773
+          },
+          "ending_usd_on_10000": 94703.37766645425
+        }
+      },
+      "relative_wealth": {
+        "total_return": 0.06733931295428075,
+        "cagr": 0.0025629585587942927,
+        "max_drawdown": -0.07235735450715797,
+        "peak": "2021-02-12",
+        "trough": "2025-04-09",
+        "recovery": null,
+        "underwater_sessions": 6274,
+        "longest_underwater": {
+          "peak": "2014-03-04",
+          "through": "2021-02-05",
+          "recovered": true,
+          "calendar_days": 2530
+        }
+      },
+      "broad_minus_baseline_cagr": 0.0027995671352585294,
+      "broad_minus_baseline_max_drawdown": -0.0026431872884814522,
+      "ending_usd_gap": 6377.260386508802,
+      "monthly_returns": 305,
+      "annualized_monthly_tracking_error": 0.01453689003639872,
+      "rolling_10y": {
+        "windows": 186,
+        "broad_leads": 106,
+        "median_cagr_gap": 0.001434761557598141,
+        "first": {
+          "start": "2001-06-29",
+          "end": "2011-06-30",
+          "broad_cagr": 0.037614098173287536,
+          "baseline_cagr": 0.02646235942413333,
+          "broad_minus_baseline_cagr": 0.011151738749154205
+        },
+        "last": {
+          "start": "2016-11-30",
+          "end": "2026-11-30",
+          "broad_cagr": 0.14042407175167715,
+          "baseline_cagr": 0.14562606284086765,
+          "broad_minus_baseline_cagr": -0.005201991089190505
+        },
+        "worst": {
+          "start": "2014-06-30",
+          "end": "2024-06-28",
+          "broad_cagr": 0.12099038760635583,
+          "baseline_cagr": 0.12756260868599179,
+          "broad_minus_baseline_cagr": -0.006572221079635954
+        },
+        "best": {
+          "start": "2001-07-31",
+          "end": "2011-07-29",
+          "broad_cagr": 0.0372383750114329,
+          "baseline_cagr": 0.025440560607974838,
+          "broad_minus_baseline_cagr": 0.011797814403458062
+        }
+      }
+    },
+    "older_mixed_share_classes": {
+      "start": "1993-01-29",
+      "end": "2026-11-30",
+      "sessions": 8517,
+      "broad": "VTSMX",
+      "baseline": "SPY",
+      "funds": {
+        "VTSMX": {
+          "total_return": 27.973497162239575,
+          "cagr": 0.10461173138545488,
+          "max_drawdown": -0.5537773474569305,
+          "peak": "2007-10-09",
+          "trough": "2009-03-09",
+          "recovery": "2012-03-13",
+          "underwater_sessions": 7586,
+          "longest_underwater": {
+            "peak": "2000-03-24",
+            "through": "2006-10-04",
+            "recovered": true,
+            "calendar_days": 2385
+          },
+          "ending_usd_on_10000": 289734.97162239574
+        },
+        "SPY": {
+          "total_return": 29.470361663378924,
+          "cagr": 0.10625747963342569,
+          "max_drawdown": -0.5518942728785527,
+          "peak": "2007-10-09",
+          "trough": "2009-03-09",
+          "recovery": "2012-08-16",
+          "underwater_sessions": 7625,
+          "longest_underwater": {
+            "peak": "2000-03-24",
+            "through": "2006-10-26",
+            "recovered": true,
+            "calendar_days": 2407
+          },
+          "ending_usd_on_10000": 304703.61663378926
+        }
+      },
+      "relative_wealth": {
+        "total_return": -0.04912526203909051,
+        "cagr": -0.0014876719735410493,
+        "max_drawdown": -0.13592831972014907,
+        "peak": "1994-03-25",
+        "trough": "1998-10-15",
+        "recovery": "2010-11-24",
+        "underwater_sessions": 8489,
+        "longest_underwater": {
+          "peak": "1994-03-25",
+          "through": "2010-11-24",
+          "recovered": true,
+          "calendar_days": 6088
+        }
+      },
+      "broad_minus_baseline_cagr": -0.001645748247970813,
+      "broad_minus_baseline_max_drawdown": -0.0018830745783777747,
+      "ending_usd_gap": -14968.645011393528,
+      "monthly_returns": 406,
+      "annualized_monthly_tracking_error": 0.022602605940769207,
+      "rolling_10y": {
+        "windows": 287,
+        "broad_leads": 164,
+        "median_cagr_gap": 0.001188184192131514,
+        "first": {
+          "start": "1993-01-29",
+          "end": "2003-01-31",
+          "broad_cagr": 0.08063665265987385,
+          "baseline_cagr": 0.08803710828330558,
+          "broad_minus_baseline_cagr": -0.007400455623431723
+        },
+        "last": {
+          "start": "2016-11-30",
+          "end": "2026-11-30",
+          "broad_cagr": 0.13935107116629908,
+          "baseline_cagr": 0.14562606284086765,
+          "broad_minus_baseline_cagr": -0.006274991674568575
+        },
+        "worst": {
+          "start": "2015-03-31",
+          "end": "2025-03-31",
+          "broad_cagr": 0.11617137709397518,
+          "baseline_cagr": 0.12407506051598505,
+          "broad_minus_baseline_cagr": -0.007903683422009866
+        },
+        "best": {
+          "start": "2001-04-30",
+          "end": "2011-04-29",
+          "broad_cagr": 0.039292668238930295,
+          "baseline_cagr": 0.026313733883827295,
+          "broad_minus_baseline_cagr": 0.012978934355103
+        }
+      }
+    },
+    "older_investor_shares": {
+      "start": "1993-01-29",
+      "end": "2026-11-30",
+      "sessions": 8517,
+      "broad": "VTSMX",
+      "baseline": "VFINX",
+      "funds": {
+        "VTSMX": {
+          "total_return": 27.973497162239575,
+          "cagr": 0.10461173138545488,
+          "max_drawdown": -0.5537773474569305,
+          "peak": "2007-10-09",
+          "trough": "2009-03-09",
+          "recovery": "2012-03-13",
+          "underwater_sessions": 7586,
+          "longest_underwater": {
+            "peak": "2000-03-24",
+            "through": "2006-10-04",
+            "recovered": true,
+            "calendar_days": 2385
+          },
+          "ending_usd_on_10000": 289734.97162239574
+        },
+        "VFINX": {
+          "total_return": 29.507543302397398,
+          "cagr": 0.10629735303100585,
+          "max_drawdown": -0.5525312555626061,
+          "peak": "2007-10-09",
+          "trough": "2009-03-09",
+          "recovery": "2012-08-16",
+          "underwater_sessions": 7607,
+          "longest_underwater": {
+            "peak": "2000-09-01",
+            "through": "2006-10-26",
+            "recovered": true,
+            "calendar_days": 2246
+          },
+          "ending_usd_on_10000": 305075.43302397395
+        }
+      },
+      "relative_wealth": {
+        "total_return": -0.050284158411315394,
+        "cagr": -0.0015236605609989518,
+        "max_drawdown": -0.13157745938279974,
+        "peak": "1993-10-13",
+        "trough": "1998-10-08",
+        "recovery": "2011-03-29",
+        "underwater_sessions": 8489,
+        "longest_underwater": {
+          "peak": "1993-10-13",
+          "through": "2011-03-29",
+          "recovered": true,
+          "calendar_days": 6376
+        }
+      },
+      "broad_minus_baseline_cagr": -0.001685621645550972,
+      "broad_minus_baseline_max_drawdown": -0.0012460918943244526,
+      "ending_usd_gap": -15340.461401578214,
+      "monthly_returns": 406,
+      "annualized_monthly_tracking_error": 0.021110562924492215,
+      "rolling_10y": {
+        "windows": 287,
+        "broad_leads": 168,
+        "median_cagr_gap": 0.0014732291392656194,
+        "first": {
+          "start": "1993-01-29",
+          "end": "2003-01-31",
+          "broad_cagr": 0.08063665265987385,
+          "baseline_cagr": 0.08883319621232988,
+          "broad_minus_baseline_cagr": -0.008196543552456026
+        },
+        "last": {
+          "start": "2016-11-30",
+          "end": "2026-11-30",
+          "broad_cagr": 0.13935107116629908,
+          "baseline_cagr": 0.14506971756137332,
+          "broad_minus_baseline_cagr": -0.005718646395074245
+        },
+        "worst": {
+          "start": "1993-01-29",
+          "end": "2003-01-31",
+          "broad_cagr": 0.08063665265987385,
+          "baseline_cagr": 0.08883319621232988,
+          "broad_minus_baseline_cagr": -0.008196543552456026
+        },
+        "best": {
+          "start": "2001-03-30",
+          "end": "2011-03-31",
+          "broad_cagr": 0.044398201988042896,
+          "baseline_cagr": 0.031907147816596204,
+          "broad_minus_baseline_cagr": 0.012491054171446692
+        }
+      }
+    }
+  },
+  "separate_decades_vtsmx_spy": [
+    {
+      "start": "1996-11-29",
+      "end": "2006-11-30",
+      "broad_cagr": 0.08305030850361006,
+      "baseline_cagr": 0.07924402689686394,
+      "broad_minus_baseline_cagr": 0.0038062816067461203
+    },
+    {
+      "start": "2006-11-30",
+      "end": "2016-11-30",
+      "broad_cagr": 0.07025540315600698,
+      "baseline_cagr": 0.0679830719019896,
+      "broad_minus_baseline_cagr": 0.002272331254017379
+    },
+    {
+      "start": "2016-11-30",
+      "end": "2026-11-30",
+      "broad_cagr": 0.13935107116629908,
+      "baseline_cagr": 0.14562606284086765,
+      "broad_minus_baseline_cagr": -0.006274991674568575
+    }
+  ],
+  "completion_attribution": {
+    "full_etf_window": {
+      "first_month_close": "2010-09-30",
+      "last_month_close": "2026-11-30",
+      "months": 194,
+      "completion_beta": 0.16047477105319652,
+      "r_squared": 0.9350932474287974,
+      "annualized_arithmetic_broad_gap": -0.0022182107536296482,
+      "annualized_arithmetic_completion_component": -0.0025686289067089604,
+      "annualized_arithmetic_intercept": 0.00035041815307931194,
+      "completion_fund": {
+        "total_return": 5.234289285408057,
+        "cagr": 0.1194013352093255,
+        "max_drawdown": -0.41716251898360435,
+        "peak": "2020-02-20",
+        "trough": "2020-03-18",
+        "recovery": "2020-08-26",
+        "underwater_sessions": 3700,
+        "longest_underwater": {
+          "peak": "2021-11-08",
+          "through": "2024-11-06",
+          "recovered": true,
+          "calendar_days": 1094
+        }
+      }
+    },
+    "through_nov_2016": {
+      "first_month_close": "2010-09-30",
+      "last_month_close": "2016-11-30",
+      "months": 74,
+      "completion_beta": 0.19385487347358885,
+      "r_squared": 0.942489469850416,
+      "annualized_arithmetic_broad_gap": 0.0014524787027717135,
+      "annualized_arithmetic_completion_component": 0.000703478313693496,
+      "annualized_arithmetic_intercept": 0.0007490003890782177,
+      "completion_fund": {
+        "total_return": 1.2881831040570364,
+        "cagr": 0.14219496531982445,
+        "max_drawdown": -0.2764131354208025,
+        "peak": "2011-04-29",
+        "trough": "2011-10-03",
+        "recovery": "2012-03-26",
+        "underwater_sessions": 1390,
+        "longest_underwater": {
+          "peak": "2015-06-23",
+          "through": "2016-11-15",
+          "recovered": true,
+          "calendar_days": 511
+        }
+      }
+    },
+    "dec_2016_through_nov_2026": {
+      "first_month_close": "2016-11-30",
+      "last_month_close": "2026-11-30",
+      "months": 120,
+      "completion_beta": 0.1504310246615979,
+      "r_squared": 0.9493093217708002,
+      "annualized_arithmetic_broad_gap": -0.004481802585077154,
+      "annualized_arithmetic_completion_component": -0.004229351036677054,
+      "annualized_arithmetic_intercept": -0.0002524515484001004,
+      "completion_fund": {
+        "total_return": 1.7245587446015236,
+        "cagr": 0.10543874774047524,
+        "max_drawdown": -0.41716251898360435,
+        "peak": "2020-02-20",
+        "trough": "2020-03-18",
+        "recovery": "2020-08-26",
+        "underwater_sessions": 2309,
+        "longest_underwater": {
+          "peak": "2021-11-08",
+          "through": "2024-11-06",
+          "recovered": true,
+          "calendar_days": 1094
+        }
+      }
+    }
+  }
+}

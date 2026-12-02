@@ -1,0 +1,2022 @@
+{
+  "start_date": "2015-10-12",
+  "end_date": "2026-11-30",
+  "trading_days": 2800,
+  "initial_usd": 10000.0,
+  "benchmark": "VOO",
+  "data_fingerprint": "38c76a78afdb51431cf731274cdc329c20772af4e59f34a8771d48eec9e87687",
+  "assets": {
+    "SCHD": {
+      "start_date": "2015-10-12",
+      "end_date": "2026-11-30",
+      "trading_days": 2800,
+      "sha256": "f93e84c96d46ea41cdd2859342b28218d55c7be250ce7f620686dd0932e3595b"
+    },
+    "SPMO": {
+      "start_date": "2015-10-12",
+      "end_date": "2026-11-30",
+      "trading_days": 2800,
+      "sha256": "7464016a189faee76f429d03606cf6915adbac03b343ba720a06dcfade3ab222"
+    },
+    "VOO": {
+      "start_date": "2015-10-12",
+      "end_date": "2026-11-30",
+      "trading_days": 2800,
+      "sha256": "1f8248206a8822306a0627350bc2becf6b546f7a2699daa23aa87797a1d8a451"
+    }
+  },
+  "method": {
+    "prices": "Yahoo Finance daily dividend- and split-adjusted closes. USD, pre-tax, before trading costs.",
+    "rebalance": "Rebalance multi-fund allocations at the last session close of each complete calendar year. The new weights apply to the next session return. Single funds are held throughout.",
+    "rolling": "Compare same-date month-end slices of the existing strategy and VOO paths. Each window inherits the live allocation at its first close without placing a new trade. Rank the worst window by the ending portfolio-to-VOO growth ratio. Ratios within 1e-12 of 1 count as ties.",
+    "tracking_error": "Sample standard deviation of paired daily arithmetic return differences; annualize by multiplying by sqrt(252).",
+    "relative_drawdown": "Daily portfolio wealth divided by same-day VOO wealth. Drawdown is measured from the previous high in that ratio. A relative underwater spell counts closes below the prior high and excludes the recovery close. An unrecovered spell ends at the study cutoff."
+  },
+  "strategies": {
+    "equal_0": {
+      "weights": {
+        "VOO": 1.0
+      },
+      "rule": "hold",
+      "rebalance_dates": [],
+      "ending_usd": 43768.42951366442,
+      "cagr": 0.14177449544313525,
+      "absolute_max_drawdown": {
+        "drawdown": -0.3399299040011716,
+        "peak": "2020-02-19",
+        "trough": "2020-03-23",
+        "recovery": "2020-08-10"
+      },
+      "daily_tracking_error": 0.0,
+      "annualized_tracking_error_from_daily": 0.0,
+      "relative_max_drawdown": {
+        "drawdown": 0.0,
+        "peak": null,
+        "trough": null,
+        "recovery": null
+      },
+      "longest_relative_underwater": {
+        "underwater_sessions": 0,
+        "calendar_days_from_peak": 0,
+        "peak": null,
+        "first_underwater": null,
+        "last_underwater": null,
+        "recovery": null
+      },
+      "rolling_month_end": {
+        "3": {
+          "wins": 0,
+          "windows": 98,
+          "ties": 98,
+          "losses": 0,
+          "worst": {
+            "start": "2015-10-30",
+            "end": "2018-10-31",
+            "portfolio_return": 0.3860001530511321,
+            "voo_return": 0.3860001530511321,
+            "return_gap": 0.0,
+            "relative_wealth": 1.0
+          }
+        },
+        "5": {
+          "wins": 0,
+          "windows": 74,
+          "ties": 74,
+          "losses": 0,
+          "worst": {
+            "start": "2015-10-30",
+            "end": "2020-10-30",
+            "portfolio_return": 0.7382796763979271,
+            "voo_return": 0.7382796763979271,
+            "return_gap": 0.0,
+            "relative_wealth": 1.0
+          }
+        },
+        "10": {
+          "wins": 0,
+          "windows": 14,
+          "ties": 14,
+          "losses": 0,
+          "worst": {
+            "start": "2015-10-30",
+            "end": "2025-10-31",
+            "portfolio_return": 2.9105727048226027,
+            "voo_return": 2.9105727048226027,
+            "return_gap": 0.0,
+            "relative_wealth": 1.0
+          }
+        }
+      },
+      "full_calendar_years": {
+        "wins": 0,
+        "windows": 10,
+        "ties": 10,
+        "losses": 0,
+        "by_year": {
+          "2016": {
+            "start": "2015-12-31",
+            "end": "2016-12-30",
+            "portfolio_return": 0.12166749890284323,
+            "voo_return": 0.12166749890284323,
+            "return_gap": 0.0,
+            "relative_wealth": 1.0
+          },
+          "2017": {
+            "start": "2016-12-30",
+            "end": "2017-12-29",
+            "portfolio_return": 0.2177360519659015,
+            "voo_return": 0.2177360519659015,
+            "return_gap": 0.0,
+            "relative_wealth": 1.0
+          },
+          "2018": {
+            "start": "2017-12-29",
+            "end": "2018-12-31",
+            "portfolio_return": -0.04500706589724046,
+            "voo_return": -0.04500706589724046,
+            "return_gap": 0.0,
+            "relative_wealth": 1.0
+          },
+          "2019": {
+            "start": "2018-12-31",
+            "end": "2019-12-31",
+            "portfolio_return": 0.313650544283546,
+            "voo_return": 0.313650544283546,
+            "return_gap": 0.0,
+            "relative_wealth": 1.0
+          },
+          "2020": {
+            "start": "2019-12-31",
+            "end": "2020-12-31",
+            "portfolio_return": 0.18324371754969127,
+            "voo_return": 0.18324371754969127,
+            "return_gap": 0.0,
+            "relative_wealth": 1.0
+          },
+          "2021": {
+            "start": "2020-12-31",
+            "end": "2021-12-31",
+            "portfolio_return": 0.2879446265699708,
+            "voo_return": 0.2879446265699708,
+            "return_gap": 0.0,
+            "relative_wealth": 1.0
+          },
+          "2022": {
+            "start": "2021-12-31",
+            "end": "2022-12-30",
+            "portfolio_return": -0.18174040276468806,
+            "voo_return": -0.18174040276468806,
+            "return_gap": 0.0,
+            "relative_wealth": 1.0
+          },
+          "2023": {
+            "start": "2022-12-30",
+            "end": "2023-12-29",
+            "portfolio_return": 0.26323866385296557,
+            "voo_return": 0.26323866385296557,
+            "return_gap": 0.0,
+            "relative_wealth": 1.0
+          },
+          "2024": {
+            "start": "2023-12-29",
+            "end": "2024-12-31",
+            "portfolio_return": 0.24976033092257266,
+            "voo_return": 0.24976033092257266,
+            "return_gap": 0.0,
+            "relative_wealth": 1.0
+          },
+          "2025": {
+            "start": "2024-12-31",
+            "end": "2025-12-31",
+            "portfolio_return": 0.1782334811759212,
+            "voo_return": 0.1782334811759212,
+            "return_gap": 0.0,
+            "relative_wealth": 1.0
+          }
+        }
+      },
+      "relative_wealth_periods": {
+        "through_2025": {
+          "start": "2015-10-12",
+          "end": "2025-12-31",
+          "portfolio_return": 3.044453271864316,
+          "voo_return": 3.044453271864316,
+          "return_gap": 0.0,
+          "relative_wealth": 1.0
+        },
+        "2026_ytd": {
+          "start": "2025-12-31",
+          "end": "2026-11-30",
+          "portfolio_return": 0.08218408204006966,
+          "voo_return": 0.08218408204006966,
+          "return_gap": 0.0,
+          "relative_wealth": 1.0
+        },
+        "through_2026_11_30": {
+          "start": "2015-10-12",
+          "end": "2026-11-30",
+          "portfolio_return": 3.3768429513664415,
+          "voo_return": 3.3768429513664415,
+          "return_gap": 0.0,
+          "relative_wealth": 1.0
+        }
+      }
+    },
+    "equal_10": {
+      "weights": {
+        "VOO": 0.9,
+        "SCHD": 0.05,
+        "SPMO": 0.05
+      },
+      "rule": "annual",
+      "rebalance_dates": [
+        "2015-12-31",
+        "2016-12-30",
+        "2017-12-29",
+        "2018-12-31",
+        "2019-12-31",
+        "2020-12-31",
+        "2021-12-31",
+        "2022-12-30",
+        "2023-12-29",
+        "2024-12-31",
+        "2025-12-31"
+      ],
+      "ending_usd": 44374.32264446384,
+      "cagr": 0.1431850888986479,
+      "absolute_max_drawdown": {
+        "drawdown": -0.3377740176105727,
+        "peak": "2020-02-19",
+        "trough": "2020-03-23",
+        "recovery": "2020-08-06"
+      },
+      "daily_tracking_error": 0.00039121971972066723,
+      "annualized_tracking_error_from_daily": 0.006210420518191662,
+      "relative_max_drawdown": {
+        "drawdown": -0.017894575053074124,
+        "peak": "2022-12-27",
+        "trough": "2023-07-18",
+        "recovery": "2026-06-03"
+      },
+      "longest_relative_underwater": {
+        "underwater_sessions": 1050,
+        "calendar_days_from_peak": 1526,
+        "peak": "2016-01-13",
+        "first_underwater": "2016-01-14",
+        "last_underwater": "2020-03-17",
+        "recovery": "2020-03-18"
+      },
+      "rolling_month_end": {
+        "3": {
+          "wins": 72,
+          "windows": 98,
+          "ties": 0,
+          "losses": 26,
+          "worst": {
+            "start": "2022-12-30",
+            "end": "2025-12-31",
+            "portfolio_return": 0.8394778840037684,
+            "voo_return": 0.8601308895050188,
+            "return_gap": -0.020653005501250377,
+            "relative_wealth": 0.9888970149263281
+          }
+        },
+        "5": {
+          "wins": 63,
+          "windows": 74,
+          "ties": 0,
+          "losses": 11,
+          "worst": {
+            "start": "2018-07-31",
+            "end": "2023-07-31",
+            "portfolio_return": 0.7680149093566198,
+            "voo_return": 0.7759629824198333,
+            "return_gap": -0.007948073063213545,
+            "relative_wealth": 0.9955246403546183
+          }
+        },
+        "10": {
+          "wins": 14,
+          "windows": 14,
+          "ties": 0,
+          "losses": 0,
+          "worst": {
+            "start": "2015-12-31",
+            "end": "2025-12-31",
+            "portfolio_return": 2.9850967643516375,
+            "voo_return": 2.974690525686151,
+            "return_gap": 0.010406238665486622,
+            "relative_wealth": 1.0026181255114675
+          }
+        }
+      },
+      "full_calendar_years": {
+        "wins": 5,
+        "windows": 10,
+        "ties": 0,
+        "losses": 5,
+        "by_year": {
+          "2016": {
+            "start": "2015-12-31",
+            "end": "2016-12-30",
+            "portfolio_return": 0.12131251902110995,
+            "voo_return": 0.12166749890284323,
+            "return_gap": -0.000354979881733275,
+            "relative_wealth": 0.9996835248573391
+          },
+          "2017": {
+            "start": "2016-12-30",
+            "end": "2017-12-29",
+            "portfolio_return": 0.22026624493606128,
+            "voo_return": 0.2177360519659015,
+            "return_gap": 0.0025301929701597725,
+            "relative_wealth": 1.002077784398413
+          },
+          "2018": {
+            "start": "2017-12-29",
+            "end": "2018-12-31",
+            "portfolio_return": -0.04374427591100116,
+            "voo_return": -0.04500706589724046,
+            "return_gap": 0.0012627899862392988,
+            "relative_wealth": 1.001322302962823
+          },
+          "2019": {
+            "start": "2018-12-31",
+            "end": "2019-12-31",
+            "portfolio_return": 0.30889616561508526,
+            "voo_return": 0.313650544283546,
+            "return_gap": -0.004754378668460735,
+            "relative_wealth": 0.9963807888717819
+          },
+          "2020": {
+            "start": "2019-12-31",
+            "end": "2020-12-31",
+            "portfolio_return": 0.18633338047563908,
+            "voo_return": 0.18324371754969127,
+            "return_gap": 0.0030896629259478114,
+            "relative_wealth": 1.0026111805033253
+          },
+          "2021": {
+            "start": "2020-12-31",
+            "end": "2021-12-31",
+            "portfolio_return": 0.2853411976751348,
+            "voo_return": 0.2879446265699708,
+            "return_gap": -0.002603428894836002,
+            "relative_wealth": 0.9979786173713311
+          },
+          "2022": {
+            "start": "2021-12-31",
+            "end": "2022-12-30",
+            "portfolio_return": -0.1704193566560348,
+            "voo_return": -0.18174040276468806,
+            "return_gap": 0.011321046108653254,
+            "relative_wealth": 1.0138355188828878
+          },
+          "2023": {
+            "start": "2022-12-30",
+            "end": "2023-12-29",
+            "portfolio_return": 0.24796581238736426,
+            "voo_return": 0.26323866385296557,
+            "return_gap": -0.015272851465601311,
+            "relative_wealth": 0.9879097656661188
+          },
+          "2024": {
+            "start": "2023-12-29",
+            "end": "2024-12-31",
+            "portfolio_return": 0.25352282066573406,
+            "voo_return": 0.24976033092257266,
+            "return_gap": 0.0037624897431614013,
+            "relative_wealth": 1.00301056902677
+          },
+          "2025": {
+            "start": "2024-12-31",
+            "end": "2025-12-31",
+            "portfolio_return": 0.1758708864331493,
+            "voo_return": 0.1782334811759212,
+            "return_gap": -0.002362594742771895,
+            "relative_wealth": 0.9979947991798587
+          }
+        }
+      },
+      "relative_wealth_periods": {
+        "through_2025": {
+          "start": "2015-10-12",
+          "end": "2025-12-31",
+          "portfolio_return": 3.058244922266698,
+          "voo_return": 3.044453271864316,
+          "return_gap": 0.01379165040238206,
+          "relative_wealth": 1.0034100160084245
+        },
+        "2026_ytd": {
+          "start": "2025-12-31",
+          "end": "2026-11-30",
+          "portfolio_return": 0.09343628820901584,
+          "voo_return": 0.08218408204006966,
+          "return_gap": 0.011252206168946177,
+          "relative_wealth": 1.0103976822018432
+        },
+        "through_2026_11_30": {
+          "start": "2015-10-12",
+          "end": "2026-11-30",
+          "portfolio_return": 3.437432264446384,
+          "voo_return": 3.3768429513664415,
+          "return_gap": 0.06058931307994264,
+          "relative_wealth": 1.0138431544730264
+        }
+      }
+    },
+    "equal_20": {
+      "weights": {
+        "VOO": 0.8,
+        "SCHD": 0.1,
+        "SPMO": 0.1
+      },
+      "rule": "annual",
+      "rebalance_dates": [
+        "2015-12-31",
+        "2016-12-30",
+        "2017-12-29",
+        "2018-12-31",
+        "2019-12-31",
+        "2020-12-31",
+        "2021-12-31",
+        "2022-12-30",
+        "2023-12-29",
+        "2024-12-31",
+        "2025-12-31"
+      ],
+      "ending_usd": 44966.751722425855,
+      "cagr": 0.14454748659560157,
+      "absolute_max_drawdown": {
+        "drawdown": -0.3356162752151203,
+        "peak": "2020-02-19",
+        "trough": "2020-03-23",
+        "recovery": "2020-08-06"
+      },
+      "daily_tracking_error": 0.0007805121517601136,
+      "annualized_tracking_error_from_daily": 0.012390246292926992,
+      "relative_max_drawdown": {
+        "drawdown": -0.03573837825997561,
+        "peak": "2022-12-27",
+        "trough": "2023-07-18",
+        "recovery": "2026-06-03"
+      },
+      "longest_relative_underwater": {
+        "underwater_sessions": 1050,
+        "calendar_days_from_peak": 1526,
+        "peak": "2016-01-13",
+        "first_underwater": "2016-01-14",
+        "last_underwater": "2020-03-17",
+        "recovery": "2020-03-18"
+      },
+      "rolling_month_end": {
+        "3": {
+          "wins": 71,
+          "windows": 98,
+          "ties": 0,
+          "losses": 27,
+          "worst": {
+            "start": "2022-12-30",
+            "end": "2025-12-31",
+            "portfolio_return": 0.818758014334753,
+            "voo_return": 0.8601308895050188,
+            "return_gap": -0.04137287517026578,
+            "relative_wealth": 0.9777580839049046
+          }
+        },
+        "5": {
+          "wins": 62,
+          "windows": 74,
+          "ties": 0,
+          "losses": 12,
+          "worst": {
+            "start": "2018-07-31",
+            "end": "2023-07-31",
+            "portfolio_return": 0.7592786702418941,
+            "voo_return": 0.7759629824198333,
+            "return_gap": -0.016684312177939198,
+            "relative_wealth": 0.9906054842679175
+          }
+        },
+        "10": {
+          "wins": 14,
+          "windows": 14,
+          "ties": 0,
+          "losses": 0,
+          "worst": {
+            "start": "2015-12-31",
+            "end": "2025-12-31",
+            "portfolio_return": 2.994015015215163,
+            "voo_return": 2.974690525686151,
+            "return_gap": 0.019324489529012112,
+            "relative_wealth": 1.0048618853226758
+          }
+        }
+      },
+      "full_calendar_years": {
+        "wins": 5,
+        "windows": 10,
+        "ties": 0,
+        "losses": 5,
+        "by_year": {
+          "2016": {
+            "start": "2015-12-31",
+            "end": "2016-12-30",
+            "portfolio_return": 0.12095753913937668,
+            "voo_return": 0.12166749890284323,
+            "return_gap": -0.00070995976346655,
+            "relative_wealth": 0.9993670497146784
+          },
+          "2017": {
+            "start": "2016-12-30",
+            "end": "2017-12-29",
+            "portfolio_return": 0.2227964379062215,
+            "voo_return": 0.2177360519659015,
+            "return_gap": 0.005060385940319989,
+            "relative_wealth": 1.0041555687968264
+          },
+          "2018": {
+            "start": "2017-12-29",
+            "end": "2018-12-31",
+            "portfolio_return": -0.04248148592476175,
+            "voo_return": -0.04500706589724046,
+            "return_gap": 0.0025255799724787087,
+            "relative_wealth": 1.0026446059256464
+          },
+          "2019": {
+            "start": "2018-12-31",
+            "end": "2019-12-31",
+            "portfolio_return": 0.3041417869466243,
+            "voo_return": 0.313650544283546,
+            "return_gap": -0.009508757336921692,
+            "relative_wealth": 0.9927615777435637
+          },
+          "2020": {
+            "start": "2019-12-31",
+            "end": "2020-12-31",
+            "portfolio_return": 0.18942304340158644,
+            "voo_return": 0.18324371754969127,
+            "return_gap": 0.006179325851895179,
+            "relative_wealth": 1.00522236100665
+          },
+          "2021": {
+            "start": "2020-12-31",
+            "end": "2021-12-31",
+            "portfolio_return": 0.2827377687802992,
+            "voo_return": 0.2879446265699708,
+            "return_gap": -0.0052068577896715595,
+            "relative_wealth": 0.9959572347426625
+          },
+          "2022": {
+            "start": "2021-12-31",
+            "end": "2022-12-30",
+            "portfolio_return": -0.15909831054738166,
+            "voo_return": -0.18174040276468806,
+            "return_gap": 0.022642092217306398,
+            "relative_wealth": 1.0276710377657754
+          },
+          "2023": {
+            "start": "2022-12-30",
+            "end": "2023-12-29",
+            "portfolio_return": 0.23269296092176273,
+            "voo_return": 0.26323866385296557,
+            "return_gap": -0.030545702931202845,
+            "relative_wealth": 0.9758195313322374
+          },
+          "2024": {
+            "start": "2023-12-29",
+            "end": "2024-12-31",
+            "portfolio_return": 0.25728531040889524,
+            "voo_return": 0.24976033092257266,
+            "return_gap": 0.0075249794863225805,
+            "relative_wealth": 1.00602113805354
+          },
+          "2025": {
+            "start": "2024-12-31",
+            "end": "2025-12-31",
+            "portfolio_return": 0.17350829169037763,
+            "voo_return": 0.1782334811759212,
+            "return_gap": -0.004725189485543568,
+            "relative_wealth": 0.9959895983597176
+          }
+        }
+      },
+      "relative_wealth_periods": {
+        "through_2025": {
+          "start": "2015-10-12",
+          "end": "2025-12-31",
+          "portfolio_return": 3.070536803023927,
+          "voo_return": 3.044453271864316,
+          "return_gap": 0.026083531159611262,
+          "relative_wealth": 1.0064492106611946
+        },
+        "2026_ytd": {
+          "start": "2025-12-31",
+          "end": "2026-11-30",
+          "portfolio_return": 0.10468849437796224,
+          "voo_return": 0.08218408204006966,
+          "return_gap": 0.022504412337892576,
+          "relative_wealth": 1.020795364403687
+        },
+        "through_2026_11_30": {
+          "start": "2015-10-12",
+          "end": "2026-11-30",
+          "portfolio_return": 3.4966751722425853,
+          "voo_return": 3.3768429513664415,
+          "return_gap": 0.11983222087614376,
+          "relative_wealth": 1.027378688750697
+        }
+      }
+    },
+    "equal_40": {
+      "weights": {
+        "VOO": 0.6,
+        "SCHD": 0.2,
+        "SPMO": 0.2
+      },
+      "rule": "annual",
+      "rebalance_dates": [
+        "2015-12-31",
+        "2016-12-30",
+        "2017-12-29",
+        "2018-12-31",
+        "2019-12-31",
+        "2020-12-31",
+        "2021-12-31",
+        "2022-12-30",
+        "2023-12-29",
+        "2024-12-31",
+        "2025-12-31"
+      ],
+      "ending_usd": 46108.796261925134,
+      "cagr": 0.1471283448227243,
+      "absolute_max_drawdown": {
+        "drawdown": -0.3312952128143756,
+        "peak": "2020-02-19",
+        "trough": "2020-03-23",
+        "recovery": "2020-08-05"
+      },
+      "daily_tracking_error": 0.0015539467790089746,
+      "annualized_tracking_error_from_daily": 0.024668140367325554,
+      "relative_max_drawdown": {
+        "drawdown": -0.07128211184902655,
+        "peak": "2022-12-27",
+        "trough": "2023-07-18",
+        "recovery": "2026-06-11"
+      },
+      "longest_relative_underwater": {
+        "underwater_sessions": 1050,
+        "calendar_days_from_peak": 1526,
+        "peak": "2016-01-13",
+        "first_underwater": "2016-01-14",
+        "last_underwater": "2020-03-17",
+        "recovery": "2020-03-18"
+      },
+      "rolling_month_end": {
+        "3": {
+          "wins": 70,
+          "windows": 98,
+          "ties": 0,
+          "losses": 28,
+          "worst": {
+            "start": "2022-12-30",
+            "end": "2025-12-31",
+            "portfolio_return": 0.7771209408298865,
+            "voo_return": 0.8601308895050188,
+            "return_gap": -0.08300994867513234,
+            "relative_wealth": 0.9553741356893324
+          }
+        },
+        "5": {
+          "wins": 62,
+          "windows": 74,
+          "ties": 0,
+          "losses": 12,
+          "worst": {
+            "start": "2018-07-31",
+            "end": "2023-07-31",
+            "portfolio_return": 0.7394654473603557,
+            "voo_return": 0.7759629824198333,
+            "return_gap": -0.036497535059477615,
+            "relative_wealth": 0.9794491577691851
+          }
+        },
+        "10": {
+          "wins": 14,
+          "windows": 14,
+          "ties": 0,
+          "losses": 0,
+          "worst": {
+            "start": "2015-12-31",
+            "end": "2025-12-31",
+            "portfolio_return": 3.0073671629577374,
+            "voo_return": 2.974690525686151,
+            "return_gap": 0.03267663727158654,
+            "relative_wealth": 1.0082211777396042
+          }
+        }
+      },
+      "full_calendar_years": {
+        "wins": 5,
+        "windows": 10,
+        "ties": 0,
+        "losses": 5,
+        "by_year": {
+          "2016": {
+            "start": "2015-12-31",
+            "end": "2016-12-30",
+            "portfolio_return": 0.12024757937591013,
+            "voo_return": 0.12166749890284323,
+            "return_gap": -0.0014199195269331,
+            "relative_wealth": 0.9987340994293568
+          },
+          "2017": {
+            "start": "2016-12-30",
+            "end": "2017-12-29",
+            "portfolio_return": 0.22785682384654082,
+            "voo_return": 0.2177360519659015,
+            "return_gap": 0.010120771880639312,
+            "relative_wealth": 1.0083111375936522
+          },
+          "2018": {
+            "start": "2017-12-29",
+            "end": "2018-12-31",
+            "portfolio_return": -0.03995590595228293,
+            "voo_return": -0.04500706589724046,
+            "return_gap": 0.005051159944957528,
+            "relative_wealth": 1.005289211851293
+          },
+          "2019": {
+            "start": "2018-12-31",
+            "end": "2019-12-31",
+            "portfolio_return": 0.29463302960970283,
+            "voo_return": 0.313650544283546,
+            "return_gap": -0.01901751467384316,
+            "relative_wealth": 0.9855231554871275
+          },
+          "2020": {
+            "start": "2019-12-31",
+            "end": "2020-12-31",
+            "portfolio_return": 0.19560236925348184,
+            "voo_return": 0.18324371754969127,
+            "return_gap": 0.01235865170379058,
+            "relative_wealth": 1.0104447220133004
+          },
+          "2021": {
+            "start": "2020-12-31",
+            "end": "2021-12-31",
+            "portfolio_return": 0.27753091099062766,
+            "voo_return": 0.2879446265699708,
+            "return_gap": -0.010413715579343119,
+            "relative_wealth": 0.991914469485325
+          },
+          "2022": {
+            "start": "2021-12-31",
+            "end": "2022-12-30",
+            "portfolio_return": -0.13645621833007548,
+            "voo_return": -0.18174040276468806,
+            "return_gap": 0.04528418443461257,
+            "relative_wealth": 1.0553420755315503
+          },
+          "2023": {
+            "start": "2022-12-30",
+            "end": "2023-12-29",
+            "portfolio_return": 0.20214725799055966,
+            "voo_return": 0.26323866385296557,
+            "return_gap": -0.06109140586240591,
+            "relative_wealth": 0.9516390626644747
+          },
+          "2024": {
+            "start": "2023-12-29",
+            "end": "2024-12-31",
+            "portfolio_return": 0.2648102898952176,
+            "voo_return": 0.24976033092257266,
+            "return_gap": 0.015049958972644939,
+            "relative_wealth": 1.0120422761070798
+          },
+          "2025": {
+            "start": "2024-12-31",
+            "end": "2025-12-31",
+            "portfolio_return": 0.16878310220483383,
+            "voo_return": 0.1782334811759212,
+            "return_gap": -0.009450378971087359,
+            "relative_wealth": 0.991979196719435
+          }
+        }
+      },
+      "relative_wealth_periods": {
+        "through_2025": {
+          "start": "2015-10-12",
+          "end": "2025-12-31",
+          "portfolio_return": 3.090586091094729,
+          "voo_return": 3.044453271864316,
+          "return_gap": 0.04613281923041335,
+          "relative_wealth": 1.0114064413974915
+        },
+        "2026_ytd": {
+          "start": "2025-12-31",
+          "end": "2026-11-30",
+          "portfolio_return": 0.1271929067158546,
+          "voo_return": 0.08218408204006966,
+          "return_gap": 0.04500882467578493,
+          "relative_wealth": 1.0415907288073734
+        },
+        "through_2026_11_30": {
+          "start": "2015-10-12",
+          "end": "2026-11-30",
+          "portfolio_return": 3.6108796261925136,
+          "voo_return": 3.3768429513664415,
+          "return_gap": 0.23403667482607204,
+          "relative_wealth": 1.0534715724156851
+        }
+      }
+    },
+    "equal_60": {
+      "weights": {
+        "VOO": 0.4,
+        "SCHD": 0.3,
+        "SPMO": 0.3
+      },
+      "rule": "annual",
+      "rebalance_dates": [
+        "2015-12-31",
+        "2016-12-30",
+        "2017-12-29",
+        "2018-12-31",
+        "2019-12-31",
+        "2020-12-31",
+        "2021-12-31",
+        "2022-12-30",
+        "2023-12-29",
+        "2024-12-31",
+        "2025-12-31"
+      ],
+      "ending_usd": 47189.71988478526,
+      "cagr": 0.14951803067175584,
+      "absolute_max_drawdown": {
+        "drawdown": -0.3269666975670038,
+        "peak": "2020-02-19",
+        "trough": "2020-03-23",
+        "recovery": "2020-08-04"
+      },
+      "daily_tracking_error": 0.002321553860029738,
+      "annualized_tracking_error_from_daily": 0.03685352501328444,
+      "relative_max_drawdown": {
+        "drawdown": -0.10664694781424522,
+        "peak": "2022-12-27",
+        "trough": "2023-07-18",
+        "recovery": "2026-06-11"
+      },
+      "longest_relative_underwater": {
+        "underwater_sessions": 1050,
+        "calendar_days_from_peak": 1526,
+        "peak": "2016-01-13",
+        "first_underwater": "2016-01-14",
+        "last_underwater": "2020-03-17",
+        "recovery": "2020-03-18"
+      },
+      "rolling_month_end": {
+        "3": {
+          "wins": 70,
+          "windows": 98,
+          "ties": 0,
+          "losses": 28,
+          "worst": {
+            "start": "2022-12-30",
+            "end": "2025-12-31",
+            "portfolio_return": 0.7352261856633342,
+            "voo_return": 0.8601308895050188,
+            "return_gap": -0.12490470384168462,
+            "relative_wealth": 0.9328516586943396
+          }
+        },
+        "5": {
+          "wins": 59,
+          "windows": 74,
+          "ties": 0,
+          "losses": 15,
+          "worst": {
+            "start": "2018-07-31",
+            "end": "2023-07-31",
+            "portfolio_return": 0.7165717225399237,
+            "voo_return": 0.7759629824198333,
+            "return_gap": -0.059391259879909564,
+            "relative_wealth": 0.9665582782592764
+          }
+        },
+        "10": {
+          "wins": 14,
+          "windows": 14,
+          "ties": 0,
+          "losses": 0,
+          "worst": {
+            "start": "2015-12-31",
+            "end": "2025-12-31",
+            "portfolio_return": 3.01470968610961,
+            "voo_return": 2.974690525686151,
+            "return_gap": 0.04001916042345899,
+            "relative_wealth": 1.010068497198672
+          }
+        }
+      },
+      "full_calendar_years": {
+        "wins": 5,
+        "windows": 10,
+        "ties": 0,
+        "losses": 5,
+        "by_year": {
+          "2016": {
+            "start": "2015-12-31",
+            "end": "2016-12-30",
+            "portfolio_return": 0.11953761961244358,
+            "voo_return": 0.12166749890284323,
+            "return_gap": -0.00212987929039965,
+            "relative_wealth": 0.9981011491440351
+          },
+          "2017": {
+            "start": "2016-12-30",
+            "end": "2017-12-29",
+            "portfolio_return": 0.2329172097868608,
+            "voo_return": 0.2177360519659015,
+            "return_gap": 0.015181157820959301,
+            "relative_wealth": 1.0124667063904784
+          },
+          "2018": {
+            "start": "2017-12-29",
+            "end": "2018-12-31",
+            "portfolio_return": -0.037430325979804224,
+            "voo_return": -0.04500706589724046,
+            "return_gap": 0.007576739917436237,
+            "relative_wealth": 1.0079338177769397
+          },
+          "2019": {
+            "start": "2018-12-31",
+            "end": "2019-12-31",
+            "portfolio_return": 0.28512427227278114,
+            "voo_return": 0.313650544283546,
+            "return_gap": -0.028526272010764853,
+            "relative_wealth": 0.9782847332306912
+          },
+          "2020": {
+            "start": "2019-12-31",
+            "end": "2020-12-31",
+            "portfolio_return": 0.2017816951053768,
+            "voo_return": 0.18324371754969127,
+            "return_gap": 0.018537977555685536,
+            "relative_wealth": 1.0156670830199501
+          },
+          "2021": {
+            "start": "2020-12-31",
+            "end": "2021-12-31",
+            "portfolio_return": 0.2723240532009563,
+            "voo_return": 0.2879446265699708,
+            "return_gap": -0.015620573369014457,
+            "relative_wealth": 0.9878717042279878
+          },
+          "2022": {
+            "start": "2021-12-31",
+            "end": "2022-12-30",
+            "portfolio_return": -0.11381412611276898,
+            "voo_return": -0.18174040276468806,
+            "return_gap": 0.06792627665191908,
+            "relative_wealth": 1.0830131132973257
+          },
+          "2023": {
+            "start": "2022-12-30",
+            "end": "2023-12-29",
+            "portfolio_return": 0.1716015550593566,
+            "voo_return": 0.26323866385296557,
+            "return_gap": -0.09163710879360898,
+            "relative_wealth": 0.927458593996712
+          },
+          "2024": {
+            "start": "2023-12-29",
+            "end": "2024-12-31",
+            "portfolio_return": 0.27233526938153974,
+            "voo_return": 0.24976033092257266,
+            "return_gap": 0.022574938458967075,
+            "relative_wealth": 1.0180634141606193
+          },
+          "2025": {
+            "start": "2024-12-31",
+            "end": "2025-12-31",
+            "portfolio_return": 0.16405791271929004,
+            "voo_return": 0.1782334811759212,
+            "return_gap": -0.014175568456631149,
+            "relative_wealth": 0.9879687950791524
+          }
+        }
+      },
+      "relative_wealth_periods": {
+        "through_2025": {
+          "start": "2015-10-12",
+          "end": "2025-12-31",
+          "portfolio_return": 3.104534219808788,
+          "voo_return": 3.044453271864316,
+          "return_gap": 0.060080947944472385,
+          "relative_wealth": 1.0148551470139195
+        },
+        "2026_ytd": {
+          "start": "2025-12-31",
+          "end": "2026-11-30",
+          "portfolio_return": 0.14969731905374695,
+          "voo_return": 0.08218408204006966,
+          "return_gap": 0.06751323701367729,
+          "relative_wealth": 1.06238609321106
+        },
+        "through_2026_11_30": {
+          "start": "2015-10-12",
+          "end": "2026-11-30",
+          "portfolio_return": 3.7189719884785264,
+          "voo_return": 3.3768429513664415,
+          "return_gap": 0.34212903711208487,
+          "relative_wealth": 1.078167994811254
+        }
+      }
+    },
+    "equal_100": {
+      "weights": {
+        "SCHD": 0.5,
+        "SPMO": 0.5
+      },
+      "rule": "annual",
+      "rebalance_dates": [
+        "2015-12-31",
+        "2016-12-30",
+        "2017-12-29",
+        "2018-12-31",
+        "2019-12-31",
+        "2020-12-31",
+        "2021-12-31",
+        "2022-12-30",
+        "2023-12-29",
+        "2024-12-31",
+        "2025-12-31"
+      ],
+      "ending_usd": 49148.86223515934,
+      "cagr": 0.15372502613113626,
+      "absolute_max_drawdown": {
+        "drawdown": -0.3182872312723648,
+        "peak": "2020-02-19",
+        "trough": "2020-03-23",
+        "recovery": "2020-08-03"
+      },
+      "daily_tracking_error": 0.0038442787486737046,
+      "annualized_tracking_error_from_daily": 0.06102603323640719,
+      "relative_max_drawdown": {
+        "drawdown": -0.1768948566225793,
+        "peak": "2022-12-27",
+        "trough": "2023-07-18",
+        "recovery": "2026-06-12"
+      },
+      "longest_relative_underwater": {
+        "underwater_sessions": 1050,
+        "calendar_days_from_peak": 1526,
+        "peak": "2016-01-13",
+        "first_underwater": "2016-01-14",
+        "last_underwater": "2020-03-17",
+        "recovery": "2020-03-18"
+      },
+      "rolling_month_end": {
+        "3": {
+          "wins": 69,
+          "windows": 98,
+          "ties": 0,
+          "losses": 29,
+          "worst": {
+            "start": "2022-12-30",
+            "end": "2025-12-31",
+            "portfolio_return": 0.6506896970368312,
+            "voo_return": 0.8601308895050188,
+            "return_gap": -0.2094411924681876,
+            "relative_wealth": 0.8874051317303161
+          }
+        },
+        "5": {
+          "wins": 58,
+          "windows": 74,
+          "ties": 0,
+          "losses": 16,
+          "worst": {
+            "start": "2018-07-31",
+            "end": "2023-07-31",
+            "portfolio_return": 0.6617435089591279,
+            "voo_return": 0.7759629824198333,
+            "return_gap": -0.11421947346070538,
+            "relative_wealth": 0.9356858928979049
+          }
+        },
+        "10": {
+          "wins": 14,
+          "windows": 14,
+          "ties": 0,
+          "losses": 0,
+          "worst": {
+            "start": "2015-12-31",
+            "end": "2025-12-31",
+            "portfolio_return": 3.011244994129414,
+            "voo_return": 2.974690525686151,
+            "return_gap": 0.036554468443263044,
+            "relative_wealth": 1.0091968087092649
+          }
+        }
+      },
+      "full_calendar_years": {
+        "wins": 5,
+        "windows": 10,
+        "ties": 0,
+        "losses": 5,
+        "by_year": {
+          "2016": {
+            "start": "2015-12-31",
+            "end": "2016-12-30",
+            "portfolio_return": 0.1181177000855107,
+            "voo_return": 0.12166749890284323,
+            "return_gap": -0.003549798817332528,
+            "relative_wealth": 0.9968352485733921
+          },
+          "2017": {
+            "start": "2016-12-30",
+            "end": "2017-12-29",
+            "portfolio_return": 0.24303798166750057,
+            "voo_return": 0.2177360519659015,
+            "return_gap": 0.025301929701599057,
+            "relative_wealth": 1.0207778439841309
+          },
+          "2018": {
+            "start": "2017-12-29",
+            "end": "2018-12-31",
+            "portfolio_return": -0.03237916603484703,
+            "voo_return": -0.04500706589724046,
+            "return_gap": 0.012627899862393432,
+            "relative_wealth": 1.0132230296282325
+          },
+          "2019": {
+            "start": "2018-12-31",
+            "end": "2019-12-31",
+            "portfolio_return": 0.2661067575989382,
+            "voo_return": 0.313650544283546,
+            "return_gap": -0.04754378668460779,
+            "relative_wealth": 0.963807888717819
+          },
+          "2020": {
+            "start": "2019-12-31",
+            "end": "2020-12-31",
+            "portfolio_return": 0.21414034680916672,
+            "voo_return": 0.18324371754969127,
+            "return_gap": 0.03089662925947545,
+            "relative_wealth": 1.02611180503325
+          },
+          "2021": {
+            "start": "2020-12-31",
+            "end": "2021-12-31",
+            "portfolio_return": 0.2619103376216132,
+            "voo_return": 0.2879446265699708,
+            "return_gap": -0.026034288948357576,
+            "relative_wealth": 0.9797861737133128
+          },
+          "2022": {
+            "start": "2021-12-31",
+            "end": "2022-12-30",
+            "portfolio_return": -0.06852994167815629,
+            "voo_return": -0.18174040276468806,
+            "return_gap": 0.11321046108653177,
+            "relative_wealth": 1.138355188828876
+          },
+          "2023": {
+            "start": "2022-12-30",
+            "end": "2023-12-29",
+            "portfolio_return": 0.11051014919695024,
+            "voo_return": 0.26323866385296557,
+            "return_gap": -0.15272851465601534,
+            "relative_wealth": 0.8790976566611864
+          },
+          "2024": {
+            "start": "2023-12-29",
+            "end": "2024-12-31",
+            "portfolio_return": 0.28738522835418445,
+            "voo_return": 0.24976033092257266,
+            "return_gap": 0.03762489743161179,
+            "relative_wealth": 1.0301056902676988
+          },
+          "2025": {
+            "start": "2024-12-31",
+            "end": "2025-12-31",
+            "portfolio_return": 0.15460753374820269,
+            "voo_return": 0.1782334811759212,
+            "return_gap": -0.023625947427718508,
+            "relative_wealth": 0.9799479917985874
+          }
+        }
+      },
+      "relative_wealth_periods": {
+        "through_2025": {
+          "start": "2015-10-12",
+          "end": "2025-12-31",
+          "portfolio_return": 3.1138871255596463,
+          "voo_return": 3.044453271864316,
+          "return_gap": 0.0694338536953305,
+          "relative_wealth": 1.017167673608286
+        },
+        "2026_ytd": {
+          "start": "2025-12-31",
+          "end": "2026-11-30",
+          "portfolio_return": 0.19470614372953188,
+          "voo_return": 0.08218408204006966,
+          "return_gap": 0.11252206168946222,
+          "relative_wealth": 1.1039768220184336
+        },
+        "through_2026_11_30": {
+          "start": "2015-10-12",
+          "end": "2026-11-30",
+          "portfolio_return": 3.914886223515934,
+          "voo_return": 3.3768429513664415,
+          "return_gap": 0.5380432721494923,
+          "relative_wealth": 1.1229295357699587
+        }
+      }
+    },
+    "schd_only": {
+      "weights": {
+        "SCHD": 1.0
+      },
+      "rule": "hold",
+      "rebalance_dates": [],
+      "ending_usd": 40345.9095700439,
+      "cagr": 0.1334559692796482,
+      "absolute_max_drawdown": {
+        "drawdown": -0.3336709552885678,
+        "peak": "2020-01-23",
+        "trough": "2020-03-23",
+        "recovery": "2020-09-02"
+      },
+      "daily_tracking_error": 0.005850175209196311,
+      "annualized_tracking_error_from_daily": 0.09286865237813224,
+      "relative_max_drawdown": {
+        "drawdown": -0.381642066387899,
+        "peak": "2023-01-06",
+        "trough": "2025-11-03",
+        "recovery": null
+      },
+      "longest_relative_underwater": {
+        "underwater_sessions": 1474,
+        "calendar_days_from_peak": 2138,
+        "peak": "2016-06-27",
+        "first_underwater": "2016-06-28",
+        "last_underwater": "2022-05-04",
+        "recovery": "2022-05-05"
+      },
+      "rolling_month_end": {
+        "3": {
+          "wins": 26,
+          "windows": 98,
+          "ties": 0,
+          "losses": 72,
+          "worst": {
+            "start": "2022-12-30",
+            "end": "2025-12-31",
+            "portfolio_return": 0.2179989663117603,
+            "voo_return": 0.8601308895050188,
+            "return_gap": -0.6421319231932585,
+            "relative_wealth": 0.6547920757532659
+          }
+        },
+        "5": {
+          "wins": 15,
+          "windows": 74,
+          "ties": 0,
+          "losses": 59,
+          "worst": {
+            "start": "2020-10-30",
+            "end": "2025-10-31",
+            "portfolio_return": 0.7229360735662562,
+            "voo_return": 1.2496798173042634,
+            "return_gap": -0.5267437437380071,
+            "relative_wealth": 0.7658583502921801
+          }
+        },
+        "10": {
+          "wins": 0,
+          "windows": 14,
+          "ties": 0,
+          "losses": 14,
+          "worst": {
+            "start": "2015-10-30",
+            "end": "2025-10-31",
+            "portfolio_return": 1.8555619799640648,
+            "voo_return": 2.9105727048226027,
+            "return_gap": -1.0550107248585379,
+            "relative_wealth": 0.7302158009854987
+          }
+        }
+      },
+      "full_calendar_years": {
+        "wins": 3,
+        "windows": 10,
+        "ties": 0,
+        "losses": 7,
+        "by_year": {
+          "2016": {
+            "start": "2015-12-31",
+            "end": "2016-12-30",
+            "portfolio_return": 0.16448524165806888,
+            "voo_return": 0.12166749890284323,
+            "return_gap": 0.04281774275522565,
+            "relative_wealth": 1.0381732935982435
+          },
+          "2017": {
+            "start": "2016-12-30",
+            "end": "2017-12-29",
+            "portfolio_return": 0.20847044864253683,
+            "voo_return": 0.2177360519659015,
+            "return_gap": -0.00926560332336468,
+            "relative_wealth": 0.9923911234225131
+          },
+          "2018": {
+            "start": "2017-12-29",
+            "end": "2018-12-31",
+            "portfolio_return": -0.055585275123455236,
+            "voo_return": -0.04500706589724046,
+            "return_gap": -0.010578209226214774,
+            "relative_wealth": 0.9889232591692908
+          },
+          "2019": {
+            "start": "2018-12-31",
+            "end": "2019-12-31",
+            "portfolio_return": 0.27293466519661047,
+            "voo_return": 0.313650544283546,
+            "return_gap": -0.040715879086935525,
+            "relative_wealth": 0.9690055477355726
+          },
+          "2020": {
+            "start": "2019-12-31",
+            "end": "2020-12-31",
+            "portfolio_return": 0.15027833245968703,
+            "voo_return": 0.18324371754969127,
+            "return_gap": -0.03296538509000424,
+            "relative_wealth": 0.9721398181954684
+          },
+          "2021": {
+            "start": "2020-12-31",
+            "end": "2021-12-31",
+            "portfolio_return": 0.2987590580865662,
+            "voo_return": 0.2879446265699708,
+            "return_gap": 0.010814431516595446,
+            "relative_wealth": 1.008396658748751
+          },
+          "2022": {
+            "start": "2021-12-31",
+            "end": "2022-12-30",
+            "portfolio_return": -0.0325554062142942,
+            "voo_return": -0.18174040276468806,
+            "return_gap": 0.14918499655039386,
+            "relative_wealth": 1.1823198860782709
+          },
+          "2023": {
+            "start": "2022-12-30",
+            "end": "2023-12-29",
+            "portfolio_return": 0.045442278334963726,
+            "voo_return": 0.26323866385296557,
+            "return_gap": -0.21779638551800184,
+            "relative_wealth": 0.8275888858137799
+          },
+          "2024": {
+            "start": "2023-12-29",
+            "end": "2024-12-31",
+            "portfolio_return": 0.11659761056508966,
+            "voo_return": 0.24976033092257266,
+            "return_gap": -0.133162720357483,
+            "relative_wealth": 0.8934493942057016
+          },
+          "2025": {
+            "start": "2024-12-31",
+            "end": "2025-12-31",
+            "portfolio_return": 0.04339839973595305,
+            "voo_return": 0.1782334811759212,
+            "return_gap": -0.13483508143996814,
+            "relative_wealth": 0.8855616619335943
+          }
+        }
+      },
+      "relative_wealth_periods": {
+        "through_2025": {
+          "start": "2015-10-12",
+          "end": "2025-12-31",
+          "portfolio_return": 2.0477400762219635,
+          "voo_return": 3.044453271864316,
+          "return_gap": -0.9967131956423523,
+          "relative_wealth": 0.753560462034239
+        },
+        "2026_ytd": {
+          "start": "2025-12-31",
+          "end": "2026-11-30",
+          "portfolio_return": 0.3237975864417366,
+          "voo_return": 0.08218408204006966,
+          "return_gap": 0.24161350440166696,
+          "relative_wealth": 1.2232646999817178
+        },
+        "through_2026_11_30": {
+          "start": "2015-10-12",
+          "end": "2026-11-30",
+          "portfolio_return": 3.03459095700439,
+          "voo_return": 3.3768429513664415,
+          "return_gap": -0.34225199436205145,
+          "relative_wealth": 0.9218039125083981
+        }
+      }
+    },
+    "schd_20": {
+      "weights": {
+        "VOO": 0.8,
+        "SCHD": 0.2
+      },
+      "rule": "annual",
+      "rebalance_dates": [
+        "2015-12-31",
+        "2016-12-30",
+        "2017-12-29",
+        "2018-12-31",
+        "2019-12-31",
+        "2020-12-31",
+        "2021-12-31",
+        "2022-12-30",
+        "2023-12-29",
+        "2024-12-31",
+        "2025-12-31"
+      ],
+      "ending_usd": 43532.522744758346,
+      "cagr": 0.14122046381650932,
+      "absolute_max_drawdown": {
+        "drawdown": -0.33754502839644795,
+        "peak": "2020-02-19",
+        "trough": "2020-03-23",
+        "recovery": "2020-08-12"
+      },
+      "daily_tracking_error": 0.0011868610680461102,
+      "annualized_tracking_error_from_daily": 0.0188408353610071,
+      "relative_max_drawdown": {
+        "drawdown": -0.08630695115497711,
+        "peak": "2023-01-06",
+        "trough": "2025-11-03",
+        "recovery": null
+      },
+      "longest_relative_underwater": {
+        "underwater_sessions": 1474,
+        "calendar_days_from_peak": 2138,
+        "peak": "2016-06-27",
+        "first_underwater": "2016-06-28",
+        "last_underwater": "2022-05-04",
+        "recovery": "2022-05-05"
+      },
+      "rolling_month_end": {
+        "3": {
+          "wins": 28,
+          "windows": 98,
+          "ties": 0,
+          "losses": 70,
+          "worst": {
+            "start": "2022-12-30",
+            "end": "2025-12-31",
+            "portfolio_return": 0.7174866537270863,
+            "voo_return": 0.8601308895050188,
+            "return_gap": -0.1426442357779325,
+            "relative_wealth": 0.9233149470380064
+          }
+        },
+        "5": {
+          "wins": 20,
+          "windows": 74,
+          "ties": 0,
+          "losses": 54,
+          "worst": {
+            "start": "2020-10-30",
+            "end": "2025-10-31",
+            "portfolio_return": 1.1495823726439283,
+            "voo_return": 1.2496798173042634,
+            "return_gap": -0.1000974446603351,
+            "relative_wealth": 0.9555059151571714
+          }
+        },
+        "10": {
+          "wins": 0,
+          "windows": 14,
+          "ties": 0,
+          "losses": 14,
+          "worst": {
+            "start": "2015-10-30",
+            "end": "2025-10-31",
+            "portfolio_return": 2.702406929030886,
+            "voo_return": 2.9105727048226027,
+            "return_gap": -0.2081657757917168,
+            "relative_wealth": 0.9467684680724636
+          }
+        }
+      },
+      "full_calendar_years": {
+        "wins": 3,
+        "windows": 10,
+        "ties": 0,
+        "losses": 7,
+        "by_year": {
+          "2016": {
+            "start": "2015-12-31",
+            "end": "2016-12-30",
+            "portfolio_return": 0.13023104745388814,
+            "voo_return": 0.12166749890284323,
+            "return_gap": 0.008563548551044908,
+            "relative_wealth": 1.0076346587196485
+          },
+          "2017": {
+            "start": "2016-12-30",
+            "end": "2017-12-29",
+            "portfolio_return": 0.2158829313012285,
+            "voo_return": 0.2177360519659015,
+            "return_gap": -0.0018531206646730247,
+            "relative_wealth": 0.9984782246845025
+          },
+          "2018": {
+            "start": "2017-12-29",
+            "end": "2018-12-31",
+            "portfolio_return": -0.04712270774248328,
+            "voo_return": -0.04500706589724046,
+            "return_gap": -0.0021156418452428216,
+            "relative_wealth": 0.9977846518338583
+          },
+          "2019": {
+            "start": "2018-12-31",
+            "end": "2019-12-31",
+            "portfolio_return": 0.3055073684661589,
+            "voo_return": 0.313650544283546,
+            "return_gap": -0.008143175817387105,
+            "relative_wealth": 0.9938011095471145
+          },
+          "2020": {
+            "start": "2019-12-31",
+            "end": "2020-12-31",
+            "portfolio_return": 0.17665064053169055,
+            "voo_return": 0.18324371754969127,
+            "return_gap": -0.006593077018000715,
+            "relative_wealth": 0.9944279636390938
+          },
+          "2021": {
+            "start": "2020-12-31",
+            "end": "2021-12-31",
+            "portfolio_return": 0.29010751287328973,
+            "voo_return": 0.2879446265699708,
+            "return_gap": 0.002162886303318956,
+            "relative_wealth": 1.00167933174975
+          },
+          "2022": {
+            "start": "2021-12-31",
+            "end": "2022-12-30",
+            "portfolio_return": -0.1519034034546093,
+            "voo_return": -0.18174040276468806,
+            "return_gap": 0.02983699931007877,
+            "relative_wealth": 1.036463977215654
+          },
+          "2023": {
+            "start": "2022-12-30",
+            "end": "2023-12-29",
+            "portfolio_return": 0.21967938674936538,
+            "voo_return": 0.26323866385296557,
+            "return_gap": -0.04355927710360019,
+            "relative_wealth": 0.9655177771627561
+          },
+          "2024": {
+            "start": "2023-12-29",
+            "end": "2024-12-31",
+            "portfolio_return": 0.22312778685107615,
+            "voo_return": 0.24976033092257266,
+            "return_gap": -0.02663254407149651,
+            "relative_wealth": 0.9786898788411403
+          },
+          "2025": {
+            "start": "2024-12-31",
+            "end": "2025-12-31",
+            "portfolio_return": 0.1512664648879276,
+            "voo_return": 0.1782334811759212,
+            "return_gap": -0.026967016287993584,
+            "relative_wealth": 0.9771123323867189
+          }
+        }
+      },
+      "relative_wealth_periods": {
+        "through_2025": {
+          "start": "2015-10-12",
+          "end": "2025-12-31",
+          "portfolio_return": 2.8507086735297715,
+          "voo_return": 3.044453271864316,
+          "return_gap": -0.19374459833454427,
+          "relative_wealth": 0.9520962203513761
+        },
+        "2026_ytd": {
+          "start": "2025-12-31",
+          "end": "2026-11-30",
+          "portfolio_return": 0.13050678292040296,
+          "voo_return": 0.08218408204006966,
+          "return_gap": 0.0483227008803333,
+          "relative_wealth": 1.0446529399963436
+        },
+        "through_2026_11_30": {
+          "start": "2015-10-12",
+          "end": "2026-11-30",
+          "portfolio_return": 3.3532522744758344,
+          "voo_return": 3.3768429513664415,
+          "return_gap": -0.02359067689060712,
+          "relative_wealth": 0.9946101157494714
+        }
+      }
+    },
+    "spmo_only": {
+      "weights": {
+        "SPMO": 1.0
+      },
+      "rule": "hold",
+      "rebalance_dates": [],
+      "ending_usd": 56925.17711813497,
+      "cagr": 0.16904477264195927,
+      "absolute_max_drawdown": {
+        "drawdown": -0.30947548171730643,
+        "peak": "2020-02-19",
+        "trough": "2020-03-23",
+        "recovery": "2020-07-08"
+      },
+      "daily_tracking_error": 0.007028851339654744,
+      "annualized_tracking_error_from_daily": 0.11157955588301785,
+      "relative_max_drawdown": {
+        "drawdown": -0.23393333337944466,
+        "peak": "2026-06-25",
+        "trough": "2026-11-05",
+        "recovery": null
+      },
+      "longest_relative_underwater": {
+        "underwater_sessions": 600,
+        "calendar_days_from_peak": 873,
+        "peak": "2016-01-13",
+        "first_underwater": "2016-01-14",
+        "last_underwater": "2018-06-01",
+        "recovery": "2018-06-04"
+      },
+      "rolling_month_end": {
+        "3": {
+          "wins": 70,
+          "windows": 98,
+          "ties": 0,
+          "losses": 28,
+          "worst": {
+            "start": "2020-07-31",
+            "end": "2023-07-31",
+            "portfolio_return": 0.2561472852486242,
+            "voo_return": 0.46899848843580605,
+            "return_gap": -0.21285120318718187,
+            "relative_wealth": 0.8551045458094199
+          }
+        },
+        "5": {
+          "wins": 64,
+          "windows": 74,
+          "ties": 0,
+          "losses": 10,
+          "worst": {
+            "start": "2018-07-31",
+            "end": "2023-07-31",
+            "portfolio_return": 0.5856288863632249,
+            "voo_return": 0.7759629824198333,
+            "return_gap": -0.19033409605660845,
+            "relative_wealth": 0.892827667051219
+          }
+        },
+        "10": {
+          "wins": 14,
+          "windows": 14,
+          "ties": 0,
+          "losses": 0,
+          "worst": {
+            "start": "2016-01-29",
+            "end": "2026-01-30",
+            "portfolio_return": 4.438578777336136,
+            "voo_return": 3.2405513468531577,
+            "return_gap": 1.1980274304829779,
+            "relative_wealth": 1.2825169022825331
+          }
+        }
+      },
+      "full_calendar_years": {
+        "wins": 6,
+        "windows": 10,
+        "ties": 0,
+        "losses": 4,
+        "by_year": {
+          "2016": {
+            "start": "2015-12-31",
+            "end": "2016-12-30",
+            "portfolio_return": 0.07175015851295208,
+            "voo_return": 0.12166749890284323,
+            "return_gap": -0.04991734038989115,
+            "relative_wealth": 0.9554972035485403
+          },
+          "2017": {
+            "start": "2016-12-30",
+            "end": "2017-12-29",
+            "portfolio_return": 0.2776055146924641,
+            "voo_return": 0.2177360519659015,
+            "return_gap": 0.05986946272656257,
+            "relative_wealth": 1.0491645645457486
+          },
+          "2018": {
+            "start": "2017-12-29",
+            "end": "2018-12-31",
+            "portfolio_return": -0.009173056946238822,
+            "voo_return": -0.04500706589724046,
+            "return_gap": 0.03583400895100164,
+            "relative_wealth": 1.0375228000871741
+          },
+          "2019": {
+            "start": "2018-12-31",
+            "end": "2019-12-31",
+            "portfolio_return": 0.25927885000126616,
+            "voo_return": 0.313650544283546,
+            "return_gap": -0.05437169428227984,
+            "relative_wealth": 0.9586102297000656
+          },
+          "2020": {
+            "start": "2019-12-31",
+            "end": "2020-12-31",
+            "portfolio_return": 0.2780023611586466,
+            "voo_return": 0.18324371754969127,
+            "return_gap": 0.09475864360895536,
+            "relative_wealth": 1.0800837918710318
+          },
+          "2021": {
+            "start": "2020-12-31",
+            "end": "2021-12-31",
+            "portfolio_return": 0.22506161715666018,
+            "voo_return": 0.2879446265699708,
+            "return_gap": -0.0628830094133106,
+            "relative_wealth": 0.9511756886778747
+          },
+          "2022": {
+            "start": "2021-12-31",
+            "end": "2022-12-30",
+            "portfolio_return": -0.10450447714201849,
+            "voo_return": -0.18174040276468806,
+            "return_gap": 0.07723592562266957,
+            "relative_wealth": 1.0943904915794813
+          },
+          "2023": {
+            "start": "2022-12-30",
+            "end": "2023-12-29",
+            "portfolio_return": 0.1755780200589372,
+            "voo_return": 0.26323866385296557,
+            "return_gap": -0.08766064379402838,
+            "relative_wealth": 0.9306064275085933
+          },
+          "2024": {
+            "start": "2023-12-29",
+            "end": "2024-12-31",
+            "portfolio_return": 0.45817284614327924,
+            "voo_return": 0.24976033092257266,
+            "return_gap": 0.20841251522070658,
+            "relative_wealth": 1.166761986329696
+          },
+          "2025": {
+            "start": "2024-12-31",
+            "end": "2025-12-31",
+            "portfolio_return": 0.2658166677604521,
+            "voo_return": 0.1782334811759212,
+            "return_gap": 0.0875831865845309,
+            "relative_wealth": 1.0743343216635803
+          }
+        }
+      },
+      "relative_wealth_periods": {
+        "through_2025": {
+          "start": "2015-10-12",
+          "end": "2025-12-31",
+          "portfolio_return": 4.342003733975266,
+          "voo_return": 3.044453271864316,
+          "return_gap": 1.2975504621109506,
+          "relative_wealth": 1.3208222162282115
+        },
+        "2026_ytd": {
+          "start": "2025-12-31",
+          "end": "2026-11-30",
+          "portfolio_return": 0.0656147010173267,
+          "voo_return": 0.08218408204006966,
+          "return_gap": -0.01656938102274297,
+          "relative_wealth": 0.9846889440551487
+        },
+        "through_2026_11_30": {
+          "start": "2015-10-12",
+          "end": "2026-11-30",
+          "portfolio_return": 4.692517711813497,
+          "voo_return": 3.3768429513664415,
+          "return_gap": 1.3156747604470551,
+          "relative_wealth": 1.3005990333823387
+        }
+      }
+    },
+    "spmo_20": {
+      "weights": {
+        "VOO": 0.8,
+        "SPMO": 0.2
+      },
+      "rule": "annual",
+      "rebalance_dates": [
+        "2015-12-31",
+        "2016-12-30",
+        "2017-12-29",
+        "2018-12-31",
+        "2019-12-31",
+        "2020-12-31",
+        "2021-12-31",
+        "2022-12-30",
+        "2023-12-29",
+        "2024-12-31",
+        "2025-12-31"
+      ],
+      "ending_usd": 46350.691651330606,
+      "cagr": 0.14766751800439826,
+      "absolute_max_drawdown": {
+        "drawdown": -0.3337110795652424,
+        "peak": "2020-02-19",
+        "trough": "2020-03-23",
+        "recovery": "2020-08-04"
+      },
+      "daily_tracking_error": 0.0014508576203457167,
+      "annualized_tracking_error_from_daily": 0.023031650707186394,
+      "relative_max_drawdown": {
+        "drawdown": -0.055468117442547205,
+        "peak": "2026-06-25",
+        "trough": "2026-11-05",
+        "recovery": null
+      },
+      "longest_relative_underwater": {
+        "underwater_sessions": 600,
+        "calendar_days_from_peak": 873,
+        "peak": "2016-01-13",
+        "first_underwater": "2016-01-14",
+        "last_underwater": "2018-06-01",
+        "recovery": "2018-06-04"
+      },
+      "rolling_month_end": {
+        "3": {
+          "wins": 71,
+          "windows": 98,
+          "ties": 0,
+          "losses": 27,
+          "worst": {
+            "start": "2020-07-31",
+            "end": "2023-07-31",
+            "portfolio_return": 0.4278095689950183,
+            "voo_return": 0.46899848843580605,
+            "return_gap": -0.04118891944078773,
+            "relative_wealth": 0.9719612240822345
+          }
+        },
+        "5": {
+          "wins": 64,
+          "windows": 74,
+          "ties": 0,
+          "losses": 10,
+          "worst": {
+            "start": "2018-07-31",
+            "end": "2023-07-31",
+            "portfolio_return": 0.742619183927949,
+            "voo_return": 0.7759629824198333,
+            "return_gap": -0.03334379849188429,
+            "relative_wealth": 0.9812249473542226
+          }
+        },
+        "10": {
+          "wins": 14,
+          "windows": 14,
+          "ties": 0,
+          "losses": 0,
+          "worst": {
+            "start": "2016-01-29",
+            "end": "2026-01-30",
+            "portfolio_return": 3.47805969685833,
+            "voo_return": 3.2405513468531577,
+            "return_gap": 0.23750835000517245,
+            "relative_wealth": 1.0560088371955272
+          }
+        }
+      },
+      "full_calendar_years": {
+        "wins": 6,
+        "windows": 10,
+        "ties": 0,
+        "losses": 4,
+        "by_year": {
+          "2016": {
+            "start": "2015-12-31",
+            "end": "2016-12-30",
+            "portfolio_return": 0.111684030824865,
+            "voo_return": 0.12166749890284323,
+            "return_gap": -0.00998346807797823,
+            "relative_wealth": 0.991099440709708
+          },
+          "2017": {
+            "start": "2016-12-30",
+            "end": "2017-12-29",
+            "portfolio_return": 0.22970994451121407,
+            "voo_return": 0.2177360519659015,
+            "return_gap": 0.011973892545312559,
+            "relative_wealth": 1.0098329129091497
+          },
+          "2018": {
+            "start": "2017-12-29",
+            "end": "2018-12-31",
+            "portfolio_return": -0.03784026410704,
+            "voo_return": -0.04500706589724046,
+            "return_gap": 0.007166801790200461,
+            "relative_wealth": 1.007504560017435
+          },
+          "2019": {
+            "start": "2018-12-31",
+            "end": "2019-12-31",
+            "portfolio_return": 0.3027762054270897,
+            "voo_return": 0.313650544283546,
+            "return_gap": -0.010874338856456278,
+            "relative_wealth": 0.9917220459400129
+          },
+          "2020": {
+            "start": "2019-12-31",
+            "end": "2020-12-31",
+            "portfolio_return": 0.20219544627148256,
+            "voo_return": 0.18324371754969127,
+            "return_gap": 0.018951728721791294,
+            "relative_wealth": 1.0160167583742066
+          },
+          "2021": {
+            "start": "2020-12-31",
+            "end": "2021-12-31",
+            "portfolio_return": 0.2753680246873085,
+            "voo_return": 0.2879446265699708,
+            "return_gap": -0.012576601882662297,
+            "relative_wealth": 0.9902351377355748
+          },
+          "2022": {
+            "start": "2021-12-31",
+            "end": "2022-12-30",
+            "portfolio_return": -0.16629321764015415,
+            "voo_return": -0.18174040276468806,
+            "return_gap": 0.015447185124533913,
+            "relative_wealth": 1.0188780983158963
+          },
+          "2023": {
+            "start": "2022-12-30",
+            "end": "2023-12-29",
+            "portfolio_return": 0.24570653509415985,
+            "voo_return": 0.26323866385296557,
+            "return_gap": -0.01753212875880572,
+            "relative_wealth": 0.9861212855017186
+          },
+          "2024": {
+            "start": "2023-12-29",
+            "end": "2024-12-31",
+            "portfolio_return": 0.2914428339667141,
+            "voo_return": 0.24976033092257266,
+            "return_gap": 0.04168250304414145,
+            "relative_wealth": 1.0333523972659393
+          },
+          "2025": {
+            "start": "2024-12-31",
+            "end": "2025-12-31",
+            "portfolio_return": 0.19575011849282742,
+            "voo_return": 0.1782334811759212,
+            "return_gap": 0.017516637316906225,
+            "relative_wealth": 1.0148668643327161
+          }
+        }
+      },
+      "relative_wealth_periods": {
+        "through_2025": {
+          "start": "2015-10-12",
+          "end": "2025-12-31",
+          "portfolio_return": 3.2962250139658575,
+          "voo_return": 3.044453271864316,
+          "return_gap": 0.25177174210154174,
+          "relative_wealth": 1.0622511190456865
+        },
+        "2026_ytd": {
+          "start": "2025-12-31",
+          "end": "2026-11-30",
+          "portfolio_return": 0.07887020583552129,
+          "voo_return": 0.08218408204006966,
+          "return_gap": -0.0033138762045483716,
+          "relative_wealth": 0.99693778881103
+        },
+        "through_2026_11_30": {
+          "start": "2015-10-12",
+          "end": "2026-11-30",
+          "portfolio_return": 3.6350691651330607,
+          "voo_return": 3.3768429513664415,
+          "return_gap": 0.25822621376661914,
+          "relative_wealth": 1.058998281783449
+        }
+      }
+    }
+  }
+}

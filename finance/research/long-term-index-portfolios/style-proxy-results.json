@@ -1,0 +1,1091 @@
+{
+  "start_month_close": "1996-09",
+  "end_month_close": "2026-09",
+  "start_spy_session": "1996-09-30",
+  "end_spy_session": "2026-09-30",
+  "month_count": 360,
+  "initial_usd": 10000.0,
+  "sources": {
+    "big_high_dividend": {
+      "filename": "6_Portfolios_ME_DP_2x3_CSV.zip",
+      "sha256": "062db6d7caba22270d99cfb6056b9c751f7f169de160825e88286f8d92f527f9",
+      "raw_table_column": "BIG HiDP",
+      "crsp_vintage": "2026-09",
+      "last_month": "2026-09",
+      "sentinels_found": [],
+      "download_url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/6_Portfolios_ME_DP_2x3_CSV.zip",
+      "methodology_url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios_me_dp.html"
+    },
+    "big_high_momentum": {
+      "filename": "6_Portfolios_ME_Prior_12_2_CSV.zip",
+      "sha256": "e973a50bf2c2f3738132e6efa05533fb7a473c18995aa36899a493904842bfee",
+      "raw_table_column": "BIG HiPRIOR",
+      "crsp_vintage": "2026-09",
+      "last_month": "2026-09",
+      "sentinels_found": [],
+      "download_url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/6_Portfolios_ME_Prior_12_2_CSV.zip",
+      "methodology_url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/det_6_port_form_sz_pr_12_2.html"
+    },
+    "SPY": {
+      "filename": "SPY.json",
+      "sha256": "04900d5dbc3f80ef09ad9814e864dd9e768709a4d3bb783af33cdc768d0cc577",
+      "data_basis": "Yahoo dividend- and split-adjusted market closes, after fund expenses.",
+      "yahoo_chart_endpoint": "https://query1.finance.yahoo.com/v8/finance/chart/SPY"
+    }
+  },
+  "method": {
+    "factor_series": "Long-only value-weighted French portfolios, gross of fees and trading costs. These are academic style scenarios with their own stock selection and reconstitution.",
+    "spy_series": "SPY adjusted market close series with distributions reinvested and fund expenses embedded. All results use nominal USD, pre-tax, and exclude portfolio trading costs.",
+    "allocation": "The total satellite percentage is split equally between the two academic portfolios. New capital starts at target weights. After December returns, restore all three target weights for January onward.",
+    "independent_decades": "Each fixed ten-year segment starts again with new capital and target weights at the first month-end. Adjacent segments share an anchor date but no return months.",
+    "rolling": "Take all same-date 36/60/120-month slices of the continuously rebalanced path. Each opening month-end inherits the allocation in the existing path, which may have drifted since the previous December close. No extra rebalancing is applied at the opening close. Wins use a relative growth ratio greater than 1 by more than 1e-12. Exact or tolerance ties count separately and stay in the denominator. Windows overlap.",
+    "relative_return": "Relative wealth is strategy wealth divided by SPY wealth. Relative annualized return is the CAGR of that ratio. The strategy CAGR less the SPY CAGR is also reported as a distinct statistic.",
+    "relative_drawdown": "Measure relative wealth against its own past peak at each month-end. Longest underwater counts consecutive month-ends below that peak; a recovery close is excluded. A null recovery means the spell is unfinished if the duration is positive."
+  },
+  "strategies": {
+    "0": {
+      "target_weights": {
+        "SPY": 1.0,
+        "big_high_dividend": 0.0,
+        "big_high_momentum": 0.0
+      },
+      "whole_period": {
+        "final_usd": 185757.76668704938,
+        "total_return": 17.57577666870494,
+        "cagr": 0.10229600316655807,
+        "month_end_max_drawdown": -0.5078481520712963,
+        "drawdown_peak_month": "2007-10",
+        "drawdown_trough_month": "2009-02",
+        "spy_cagr": 0.10229600316655807,
+        "portfolio_minus_spy_cagr": 0.0,
+        "relative_wealth_end": 1.0,
+        "relative_annualized_return": 0.0,
+        "relative_month_end_max_drawdown": 0.0,
+        "relative_drawdown_peak_month": "1996-09",
+        "relative_drawdown_trough_month": "1996-09",
+        "longest_relative_underwater": {
+          "months_underwater": 0,
+          "peak_month": null,
+          "first_underwater_month": null,
+          "last_underwater_month": null,
+          "recovery_month": null
+        }
+      },
+      "independent_decades": {
+        "1996-09/2006-09": {
+          "final_usd": 22573.002923248223,
+          "total_return": 1.2573002923248224,
+          "cagr": 0.08482312343855192,
+          "month_end_max_drawdown": -0.44726571438457907,
+          "drawdown_peak_month": "2000-08",
+          "drawdown_trough_month": "2002-09",
+          "spy_cagr": 0.08482312343855192,
+          "portfolio_minus_spy_cagr": 0.0,
+          "relative_wealth_end": 1.0,
+          "relative_annualized_return": 0.0,
+          "relative_month_end_max_drawdown": 0.0,
+          "relative_drawdown_peak_month": "1996-09",
+          "relative_drawdown_trough_month": "1996-09",
+          "longest_relative_underwater": {
+            "months_underwater": 0,
+            "peak_month": null,
+            "first_underwater_month": null,
+            "last_underwater_month": null,
+            "recovery_month": null
+          }
+        },
+        "2006-09/2016-09": {
+          "final_usd": 19932.223147925535,
+          "total_return": 0.9932223147925534,
+          "cagr": 0.07140970030409521,
+          "month_end_max_drawdown": -0.5078481520712963,
+          "drawdown_peak_month": "2007-10",
+          "drawdown_trough_month": "2009-02",
+          "spy_cagr": 0.07140970030409521,
+          "portfolio_minus_spy_cagr": 0.0,
+          "relative_wealth_end": 1.0,
+          "relative_annualized_return": 0.0,
+          "relative_month_end_max_drawdown": 0.0,
+          "relative_drawdown_peak_month": "2006-09",
+          "relative_drawdown_trough_month": "2006-09",
+          "longest_relative_underwater": {
+            "months_underwater": 0,
+            "peak_month": null,
+            "first_underwater_month": null,
+            "last_underwater_month": null,
+            "recovery_month": null
+          }
+        },
+        "2016-09/2026-09": {
+          "final_usd": 41285.9139074007,
+          "total_return": 3.1285913907400706,
+          "cagr": 0.15233881366681046,
+          "month_end_max_drawdown": -0.23927174343355262,
+          "drawdown_peak_month": "2021-12",
+          "drawdown_trough_month": "2022-09",
+          "spy_cagr": 0.15233881366681046,
+          "portfolio_minus_spy_cagr": 0.0,
+          "relative_wealth_end": 1.0,
+          "relative_annualized_return": 0.0,
+          "relative_month_end_max_drawdown": 0.0,
+          "relative_drawdown_peak_month": "2016-09",
+          "relative_drawdown_trough_month": "2016-09",
+          "longest_relative_underwater": {
+            "months_underwater": 0,
+            "peak_month": null,
+            "first_underwater_month": null,
+            "last_underwater_month": null,
+            "recovery_month": null
+          }
+        }
+      },
+      "rolling_month_end": {
+        "3": {
+          "windows": 325,
+          "wins": 0,
+          "ties": 325,
+          "losses": 0,
+          "win_rate": 0.0,
+          "worst_relative_annualized": {
+            "start_month_close": "1996-09",
+            "end_month_close": "1999-09",
+            "relative_growth_ratio": 1.0,
+            "relative_annualized_return": 0.0,
+            "portfolio_minus_spy_cagr": 0.0,
+            "portfolio_cagr": 0.25048614521666024,
+            "spy_cagr": 0.25048614521666024
+          },
+          "worst_portfolio_minus_spy_cagr": {
+            "start_month_close": "1996-09",
+            "end_month_close": "1999-09",
+            "relative_growth_ratio": 1.0,
+            "relative_annualized_return": 0.0,
+            "portfolio_minus_spy_cagr": 0.0,
+            "portfolio_cagr": 0.25048614521666024,
+            "spy_cagr": 0.25048614521666024
+          }
+        },
+        "5": {
+          "windows": 301,
+          "wins": 0,
+          "ties": 301,
+          "losses": 0,
+          "win_rate": 0.0,
+          "worst_relative_annualized": {
+            "start_month_close": "1996-09",
+            "end_month_close": "2001-09",
+            "relative_growth_ratio": 1.0,
+            "relative_annualized_return": 0.0,
+            "portfolio_minus_spy_cagr": 0.0,
+            "portfolio_cagr": 0.10153526359342346,
+            "spy_cagr": 0.10153526359342346
+          },
+          "worst_portfolio_minus_spy_cagr": {
+            "start_month_close": "1996-09",
+            "end_month_close": "2001-09",
+            "relative_growth_ratio": 1.0,
+            "relative_annualized_return": 0.0,
+            "portfolio_minus_spy_cagr": 0.0,
+            "portfolio_cagr": 0.10153526359342346,
+            "spy_cagr": 0.10153526359342346
+          }
+        },
+        "10": {
+          "windows": 241,
+          "wins": 0,
+          "ties": 241,
+          "losses": 0,
+          "win_rate": 0.0,
+          "worst_relative_annualized": {
+            "start_month_close": "1996-09",
+            "end_month_close": "2006-09",
+            "relative_growth_ratio": 1.0,
+            "relative_annualized_return": 0.0,
+            "portfolio_minus_spy_cagr": 0.0,
+            "portfolio_cagr": 0.08482312343855192,
+            "spy_cagr": 0.08482312343855192
+          },
+          "worst_portfolio_minus_spy_cagr": {
+            "start_month_close": "1996-09",
+            "end_month_close": "2006-09",
+            "relative_growth_ratio": 1.0,
+            "relative_annualized_return": 0.0,
+            "portfolio_minus_spy_cagr": 0.0,
+            "portfolio_cagr": 0.08482312343855192,
+            "spy_cagr": 0.08482312343855192
+          }
+        }
+      }
+    },
+    "10": {
+      "target_weights": {
+        "SPY": 0.9,
+        "big_high_dividend": 0.05,
+        "big_high_momentum": 0.05
+      },
+      "whole_period": {
+        "final_usd": 193486.46232590365,
+        "total_return": 18.348646232590365,
+        "cagr": 0.1037948229763852,
+        "month_end_max_drawdown": -0.5087122322346401,
+        "drawdown_peak_month": "2007-10",
+        "drawdown_trough_month": "2009-02",
+        "spy_cagr": 0.10229600316655807,
+        "portfolio_minus_spy_cagr": 0.0014988198098271344,
+        "relative_wealth_end": 1.0416063122242116,
+        "relative_annualized_return": 0.001359725341942175,
+        "relative_month_end_max_drawdown": -0.02222380260730672,
+        "relative_drawdown_peak_month": "2008-10",
+        "relative_drawdown_trough_month": "2021-12",
+        "longest_relative_underwater": {
+          "months_underwater": 215,
+          "peak_month": "2008-10",
+          "first_underwater_month": "2008-11",
+          "last_underwater_month": "2026-09",
+          "recovery_month": null
+        }
+      },
+      "independent_decades": {
+        "1996-09/2006-09": {
+          "final_usd": 23540.749963786053,
+          "total_return": 1.3540749963786052,
+          "cagr": 0.08938660131000731,
+          "month_end_max_drawdown": -0.4250082112246216,
+          "drawdown_peak_month": "2000-08",
+          "drawdown_trough_month": "2002-09",
+          "spy_cagr": 0.08482312343855192,
+          "portfolio_minus_spy_cagr": 0.00456347787145539,
+          "relative_wealth_end": 1.0428718785811655,
+          "relative_annualized_return": 0.004206656156987565,
+          "relative_month_end_max_drawdown": -0.010470090877545357,
+          "relative_drawdown_peak_month": "1998-09",
+          "relative_drawdown_trough_month": "2000-03",
+          "longest_relative_underwater": {
+            "months_underwater": 28,
+            "peak_month": "2002-09",
+            "first_underwater_month": "2002-10",
+            "last_underwater_month": "2005-01",
+            "recovery_month": "2005-02"
+          }
+        },
+        "2006-09/2016-09": {
+          "final_usd": 20051.723476230563,
+          "total_return": 1.0051723476230565,
+          "cagr": 0.07205031973455567,
+          "month_end_max_drawdown": -0.5087122322346401,
+          "drawdown_peak_month": "2007-10",
+          "drawdown_trough_month": "2009-02",
+          "spy_cagr": 0.07140970030409521,
+          "portfolio_minus_spy_cagr": 0.000640619430460454,
+          "relative_wealth_end": 1.005995333657372,
+          "relative_annualized_return": 0.0005979219996594676,
+          "relative_month_end_max_drawdown": -0.012753823573745438,
+          "relative_drawdown_peak_month": "2008-10",
+          "relative_drawdown_trough_month": "2010-01",
+          "longest_relative_underwater": {
+            "months_underwater": 95,
+            "peak_month": "2008-10",
+            "first_underwater_month": "2008-11",
+            "last_underwater_month": "2016-09",
+            "recovery_month": null
+          }
+        },
+        "2016-09/2026-09": {
+          "final_usd": 40988.17709718617,
+          "total_return": 3.0988177097186167,
+          "cagr": 0.15150508570957522,
+          "month_end_max_drawdown": -0.22962537084126966,
+          "drawdown_peak_month": "2021-12",
+          "drawdown_trough_month": "2022-09",
+          "spy_cagr": 0.15233881366681046,
+          "portfolio_minus_spy_cagr": -0.0008337279572352418,
+          "relative_wealth_end": 0.9927884166284341,
+          "relative_annualized_return": -0.0007235093944135684,
+          "relative_month_end_max_drawdown": -0.01872201940566487,
+          "relative_drawdown_peak_month": "2016-09",
+          "relative_drawdown_trough_month": "2021-12",
+          "longest_relative_underwater": {
+            "months_underwater": 120,
+            "peak_month": "2016-09",
+            "first_underwater_month": "2016-10",
+            "last_underwater_month": "2026-09",
+            "recovery_month": null
+          }
+        }
+      },
+      "rolling_month_end": {
+        "3": {
+          "windows": 325,
+          "wins": 192,
+          "ties": 0,
+          "losses": 133,
+          "win_rate": 0.5907692307692308,
+          "worst_relative_annualized": {
+            "start_month_close": "2018-12",
+            "end_month_close": "2021-12",
+            "relative_growth_ratio": 0.9847166056622157,
+            "relative_annualized_return": -0.005120640987334668,
+            "portfolio_minus_spy_cagr": -0.006450411334437689,
+            "portfolio_cagr": 0.25323784847366193,
+            "spy_cagr": 0.2596882598080996
+          },
+          "worst_portfolio_minus_spy_cagr": {
+            "start_month_close": "2018-12",
+            "end_month_close": "2021-12",
+            "relative_growth_ratio": 0.9847166056622157,
+            "relative_annualized_return": -0.005120640987334668,
+            "portfolio_minus_spy_cagr": -0.006450411334437689,
+            "portfolio_cagr": 0.25323784847366193,
+            "spy_cagr": 0.2596882598080996
+          }
+        },
+        "5": {
+          "windows": 301,
+          "wins": 194,
+          "ties": 0,
+          "losses": 107,
+          "win_rate": 0.6445182724252492,
+          "worst_relative_annualized": {
+            "start_month_close": "2016-07",
+            "end_month_close": "2021-07",
+            "relative_growth_ratio": 0.9823060763345208,
+            "relative_annualized_return": -0.0035640999632796655,
+            "portfolio_minus_spy_cagr": -0.004178928494160239,
+            "portfolio_cagr": 0.16832704418195932,
+            "spy_cagr": 0.17250597267611956
+          },
+          "worst_portfolio_minus_spy_cagr": {
+            "start_month_close": "2016-07",
+            "end_month_close": "2021-07",
+            "relative_growth_ratio": 0.9823060763345208,
+            "relative_annualized_return": -0.0035640999632796655,
+            "portfolio_minus_spy_cagr": -0.004178928494160239,
+            "portfolio_cagr": 0.16832704418195932,
+            "spy_cagr": 0.17250597267611956
+          }
+        },
+        "10": {
+          "windows": 241,
+          "wins": 142,
+          "ties": 0,
+          "losses": 99,
+          "win_rate": 0.5892116182572614,
+          "worst_relative_annualized": {
+            "start_month_close": "2011-12",
+            "end_month_close": "2021-12",
+            "relative_growth_ratio": 0.9803447589334702,
+            "relative_annualized_return": -0.001983128432463288,
+            "portfolio_minus_spy_cagr": -0.0023092443609631363,
+            "portfolio_cagr": 0.16213594393924868,
+            "spy_cagr": 0.16444518830021182
+          },
+          "worst_portfolio_minus_spy_cagr": {
+            "start_month_close": "2011-12",
+            "end_month_close": "2021-12",
+            "relative_growth_ratio": 0.9803447589334702,
+            "relative_annualized_return": -0.001983128432463288,
+            "portfolio_minus_spy_cagr": -0.0023092443609631363,
+            "portfolio_cagr": 0.16213594393924868,
+            "spy_cagr": 0.16444518830021182
+          }
+        }
+      }
+    },
+    "20": {
+      "target_weights": {
+        "SPY": 0.8,
+        "big_high_dividend": 0.1,
+        "big_high_momentum": 0.1
+      },
+      "whole_period": {
+        "final_usd": 201251.0127281408,
+        "total_return": 19.12510127281408,
+        "cagr": 0.10524341434162832,
+        "month_end_max_drawdown": -0.5095940766491789,
+        "drawdown_peak_month": "2007-10",
+        "drawdown_trough_month": "2009-02",
+        "spy_cagr": 0.10229600316655807,
+        "portfolio_minus_spy_cagr": 0.002947411175070247,
+        "relative_wealth_end": 1.0834056433677557,
+        "relative_annualized_return": 0.002673883572654967,
+        "relative_month_end_max_drawdown": -0.044153533581550275,
+        "relative_drawdown_peak_month": "2008-10",
+        "relative_drawdown_trough_month": "2021-12",
+        "longest_relative_underwater": {
+          "months_underwater": 215,
+          "peak_month": "2008-10",
+          "first_underwater_month": "2008-11",
+          "last_underwater_month": "2026-09",
+          "recovery_month": null
+        }
+      },
+      "independent_decades": {
+        "1996-09/2006-09": {
+          "final_usd": 24532.983793217994,
+          "total_return": 1.4532983793217995,
+          "cagr": 0.09389348857700952,
+          "month_end_max_drawdown": -0.4022528388131893,
+          "drawdown_peak_month": "2000-08",
+          "drawdown_trough_month": "2002-09",
+          "spy_cagr": 0.08482312343855192,
+          "portfolio_minus_spy_cagr": 0.009070365138457603,
+          "relative_wealth_end": 1.0868285392348551,
+          "relative_annualized_return": 0.00836114657079512,
+          "relative_month_end_max_drawdown": -0.020857308094748617,
+          "relative_drawdown_peak_month": "1998-09",
+          "relative_drawdown_trough_month": "2000-03",
+          "longest_relative_underwater": {
+            "months_underwater": 28,
+            "peak_month": "2002-09",
+            "first_underwater_month": "2002-10",
+            "last_underwater_month": "2005-01",
+            "recovery_month": "2005-02"
+          }
+        },
+        "2006-09/2016-09": {
+          "final_usd": 20168.568932165606,
+          "total_return": 1.0168568932165605,
+          "cagr": 0.07267339307150733,
+          "month_end_max_drawdown": -0.5095940766491797,
+          "drawdown_peak_month": "2007-10",
+          "drawdown_trough_month": "2009-02",
+          "spy_cagr": 0.07140970030409521,
+          "portfolio_minus_spy_cagr": 0.0012636927674121168,
+          "relative_wealth_end": 1.0118574723193725,
+          "relative_annualized_return": 0.0011794673569349712,
+          "relative_month_end_max_drawdown": -0.025405623044449377,
+          "relative_drawdown_peak_month": "2008-10",
+          "relative_drawdown_trough_month": "2010-01",
+          "longest_relative_underwater": {
+            "months_underwater": 95,
+            "peak_month": "2008-10",
+            "first_underwater_month": "2008-11",
+            "last_underwater_month": "2016-09",
+            "recovery_month": null
+          }
+        },
+        "2016-09/2026-09": {
+          "final_usd": 40669.62182072939,
+          "total_return": 3.066962182072939,
+          "cagr": 0.1506070041473102,
+          "month_end_max_drawdown": -0.21997899824898604,
+          "drawdown_peak_month": "2021-12",
+          "drawdown_trough_month": "2022-09",
+          "spy_cagr": 0.15233881366681046,
+          "portfolio_minus_spy_cagr": -0.0017318095195002492,
+          "relative_wealth_end": 0.9850725821873857,
+          "relative_annualized_return": -0.001502864868354048,
+          "relative_month_end_max_drawdown": -0.03718325840104686,
+          "relative_drawdown_peak_month": "2016-09",
+          "relative_drawdown_trough_month": "2021-12",
+          "longest_relative_underwater": {
+            "months_underwater": 120,
+            "peak_month": "2016-09",
+            "first_underwater_month": "2016-10",
+            "last_underwater_month": "2026-09",
+            "recovery_month": null
+          }
+        }
+      },
+      "rolling_month_end": {
+        "3": {
+          "windows": 325,
+          "wins": 190,
+          "ties": 0,
+          "losses": 135,
+          "win_rate": 0.5846153846153846,
+          "worst_relative_annualized": {
+            "start_month_close": "2018-12",
+            "end_month_close": "2021-12",
+            "relative_growth_ratio": 0.9695897092498671,
+            "relative_annualized_return": -0.010241289545760757,
+            "portfolio_minus_spy_cagr": -0.012900832206090174,
+            "portfolio_cagr": 0.24678742760200945,
+            "spy_cagr": 0.2596882598080996
+          },
+          "worst_portfolio_minus_spy_cagr": {
+            "start_month_close": "2018-12",
+            "end_month_close": "2021-12",
+            "relative_growth_ratio": 0.9695897092498671,
+            "relative_annualized_return": -0.010241289545760757,
+            "portfolio_minus_spy_cagr": -0.012900832206090174,
+            "portfolio_cagr": 0.24678742760200945,
+            "spy_cagr": 0.2596882598080996
+          }
+        },
+        "5": {
+          "windows": 301,
+          "wins": 193,
+          "ties": 0,
+          "losses": 108,
+          "win_rate": 0.6411960132890365,
+          "worst_relative_annualized": {
+            "start_month_close": "2016-07",
+            "end_month_close": "2021-07",
+            "relative_growth_ratio": 0.9648562776315445,
+            "relative_annualized_return": -0.007129687091226633,
+            "portfolio_minus_spy_cagr": -0.008359600697775083,
+            "portfolio_cagr": 0.16414637197834447,
+            "spy_cagr": 0.17250597267611956
+          },
+          "worst_portfolio_minus_spy_cagr": {
+            "start_month_close": "2016-07",
+            "end_month_close": "2021-07",
+            "relative_growth_ratio": 0.9648562776315445,
+            "relative_annualized_return": -0.007129687091226633,
+            "portfolio_minus_spy_cagr": -0.008359600697775083,
+            "portfolio_cagr": 0.16414637197834447,
+            "spy_cagr": 0.17250597267611956
+          }
+        },
+        "10": {
+          "windows": 241,
+          "wins": 141,
+          "ties": 0,
+          "losses": 100,
+          "win_rate": 0.5850622406639004,
+          "worst_relative_annualized": {
+            "start_month_close": "2011-12",
+            "end_month_close": "2021-12",
+            "relative_growth_ratio": 0.9609815838122021,
+            "relative_annualized_return": -0.003972093659845521,
+            "portfolio_minus_spy_cagr": -0.004625285349684871,
+            "portfolio_cagr": 0.15981990295052695,
+            "spy_cagr": 0.16444518830021182
+          },
+          "worst_portfolio_minus_spy_cagr": {
+            "start_month_close": "2011-12",
+            "end_month_close": "2021-12",
+            "relative_growth_ratio": 0.9609815838122021,
+            "relative_annualized_return": -0.003972093659845521,
+            "portfolio_minus_spy_cagr": -0.004625285349684871,
+            "portfolio_cagr": 0.15981990295052695,
+            "spy_cagr": 0.16444518830021182
+          }
+        }
+      }
+    },
+    "40": {
+      "target_weights": {
+        "SPY": 0.6,
+        "big_high_dividend": 0.2,
+        "big_high_momentum": 0.2
+      },
+      "whole_period": {
+        "final_usd": 216826.00145207532,
+        "total_return": 20.68260014520753,
+        "cagr": 0.10799307326821705,
+        "month_end_max_drawdown": -0.5114110581832068,
+        "drawdown_peak_month": "2007-10",
+        "drawdown_trough_month": "2009-02",
+        "spy_cagr": 0.10229600316655807,
+        "portfolio_minus_spy_cagr": 0.005697070101658985,
+        "relative_wealth_end": 1.1672513366149995,
+        "relative_annualized_return": 0.005168366831860949,
+        "relative_month_end_max_drawdown": -0.08712987175813036,
+        "relative_drawdown_peak_month": "2008-10",
+        "relative_drawdown_trough_month": "2021-12",
+        "longest_relative_underwater": {
+          "months_underwater": 215,
+          "peak_month": "2008-10",
+          "first_underwater_month": "2008-11",
+          "last_underwater_month": "2026-09",
+          "recovery_month": null
+        }
+      },
+      "independent_decades": {
+        "1996-09/2006-09": {
+          "final_usd": 26591.305990695986,
+          "total_return": 1.6591305990695986,
+          "cagr": 0.10274212935781035,
+          "month_end_max_drawdown": -0.3552396645301239,
+          "drawdown_peak_month": "2000-08",
+          "drawdown_trough_month": "2002-09",
+          "spy_cagr": 0.08482312343855192,
+          "portfolio_minus_spy_cagr": 0.017919005919258435,
+          "relative_wealth_end": 1.1780136688552538,
+          "relative_annualized_return": 0.016517905575667458,
+          "relative_month_end_max_drawdown": -0.041386740723186266,
+          "relative_drawdown_peak_month": "1998-09",
+          "relative_drawdown_trough_month": "2000-03",
+          "longest_relative_underwater": {
+            "months_underwater": 28,
+            "peak_month": "2002-09",
+            "first_underwater_month": "2002-10",
+            "last_underwater_month": "2005-01",
+            "recovery_month": "2005-02"
+          }
+        },
+        "2006-09/2016-09": {
+          "final_usd": 20393.99528301629,
+          "total_return": 1.039399528301629,
+          "cagr": 0.07386634416149551,
+          "month_end_max_drawdown": -0.5114110581832065,
+          "drawdown_peak_month": "2007-10",
+          "drawdown_trough_month": "2009-02",
+          "spy_cagr": 0.07140970030409521,
+          "portfolio_minus_spy_cagr": 0.002456643857400298,
+          "relative_wealth_end": 1.0231671164658218,
+          "relative_annualized_return": 0.0022929079853422074,
+          "relative_month_end_max_drawdown": -0.05040977582171935,
+          "relative_drawdown_peak_month": "2008-10",
+          "relative_drawdown_trough_month": "2010-01",
+          "longest_relative_underwater": {
+            "months_underwater": 95,
+            "peak_month": "2008-10",
+            "first_underwater_month": "2008-11",
+            "last_underwater_month": "2016-09",
+            "recovery_month": null
+          }
+        },
+        "2016-09/2026-09": {
+          "final_usd": 39973.69588129668,
+          "total_return": 2.9973695881296676,
+          "cagr": 0.14862279388948418,
+          "month_end_max_drawdown": -0.20518542453666433,
+          "drawdown_peak_month": "2019-12",
+          "drawdown_trough_month": "2020-03",
+          "spy_cagr": 0.15233881366681046,
+          "portfolio_minus_spy_cagr": -0.0037160197773262738,
+          "relative_wealth_end": 0.9682163260562132,
+          "relative_annualized_return": -0.003224763180111778,
+          "relative_month_end_max_drawdown": -0.07333275760914004,
+          "relative_drawdown_peak_month": "2016-09",
+          "relative_drawdown_trough_month": "2021-12",
+          "longest_relative_underwater": {
+            "months_underwater": 120,
+            "peak_month": "2016-09",
+            "first_underwater_month": "2016-10",
+            "last_underwater_month": "2026-09",
+            "recovery_month": null
+          }
+        }
+      },
+      "rolling_month_end": {
+        "3": {
+          "windows": 325,
+          "wins": 189,
+          "ties": 0,
+          "losses": 136,
+          "win_rate": 0.5815384615384616,
+          "worst_relative_annualized": {
+            "start_month_close": "2018-12",
+            "end_month_close": "2021-12",
+            "relative_growth_ratio": 0.9398021891406855,
+            "relative_annualized_return": -0.02048260985318051,
+            "portfolio_minus_spy_cagr": -0.025801703162281253,
+            "portfolio_cagr": 0.23388655664581837,
+            "spy_cagr": 0.2596882598080996
+          },
+          "worst_portfolio_minus_spy_cagr": {
+            "start_month_close": "2018-12",
+            "end_month_close": "2021-12",
+            "relative_growth_ratio": 0.9398021891406855,
+            "relative_annualized_return": -0.02048260985318051,
+            "portfolio_minus_spy_cagr": -0.025801703162281253,
+            "portfolio_cagr": 0.23388655664581837,
+            "spy_cagr": 0.2596882598080996
+          }
+        },
+        "5": {
+          "windows": 301,
+          "wins": 189,
+          "ties": 0,
+          "losses": 112,
+          "win_rate": 0.627906976744186,
+          "worst_relative_annualized": {
+            "start_month_close": "2016-07",
+            "end_month_close": "2021-07",
+            "relative_growth_ratio": 0.9306788834378318,
+            "relative_annualized_return": -0.01426546547387153,
+            "portfolio_minus_spy_cagr": -0.016726343471119343,
+            "portfolio_cagr": 0.15577962920500021,
+            "spy_cagr": 0.17250597267611956
+          },
+          "worst_portfolio_minus_spy_cagr": {
+            "start_month_close": "2016-07",
+            "end_month_close": "2021-07",
+            "relative_growth_ratio": 0.9306788834378318,
+            "relative_annualized_return": -0.01426546547387153,
+            "portfolio_minus_spy_cagr": -0.016726343471119343,
+            "portfolio_cagr": 0.15577962920500021,
+            "spy_cagr": 0.17250597267611956
+          }
+        },
+        "10": {
+          "windows": 241,
+          "wins": 137,
+          "ties": 0,
+          "losses": 104,
+          "win_rate": 0.5684647302904564,
+          "worst_relative_annualized": {
+            "start_month_close": "2011-12",
+            "end_month_close": "2021-12",
+            "relative_growth_ratio": 0.9231199872514763,
+            "relative_annualized_return": -0.007967693896148043,
+            "portfolio_minus_spy_cagr": -0.009277942819218454,
+            "portfolio_cagr": 0.15516724548099337,
+            "spy_cagr": 0.16444518830021182
+          },
+          "worst_portfolio_minus_spy_cagr": {
+            "start_month_close": "2011-12",
+            "end_month_close": "2021-12",
+            "relative_growth_ratio": 0.9231199872514763,
+            "relative_annualized_return": -0.007967693896148043,
+            "portfolio_minus_spy_cagr": -0.009277942819218454,
+            "portfolio_cagr": 0.15516724548099337,
+            "spy_cagr": 0.16444518830021182
+          }
+        }
+      }
+    },
+    "60": {
+      "target_weights": {
+        "SPY": 0.4,
+        "big_high_dividend": 0.3,
+        "big_high_momentum": 0.3
+      },
+      "whole_period": {
+        "final_usd": 232355.64744680797,
+        "total_return": 22.235564744680797,
+        "cagr": 0.11055083013440226,
+        "month_end_max_drawdown": -0.5132990965775257,
+        "drawdown_peak_month": "2007-10",
+        "drawdown_trough_month": "2009-02",
+        "spy_cagr": 0.10229600316655807,
+        "portfolio_minus_spy_cagr": 0.008254826967844187,
+        "relative_wealth_end": 1.2508529338547867,
+        "relative_annualized_return": 0.007488757052670714,
+        "relative_month_end_max_drawdown": -0.12892813834488226,
+        "relative_drawdown_peak_month": "2008-10",
+        "relative_drawdown_trough_month": "2021-12",
+        "longest_relative_underwater": {
+          "months_underwater": 215,
+          "peak_month": "2008-10",
+          "first_underwater_month": "2008-11",
+          "last_underwater_month": "2026-09",
+          "recovery_month": null
+        }
+      },
+      "independent_decades": {
+        "1996-09/2006-09": {
+          "final_usd": 28748.626555646057,
+          "total_return": 1.8748626555646055,
+          "cagr": 0.11137778139045951,
+          "month_end_max_drawdown": -0.3062090292861548,
+          "drawdown_peak_month": "2000-08",
+          "drawdown_trough_month": "2002-09",
+          "spy_cagr": 0.08482312343855192,
+          "portfolio_minus_spy_cagr": 0.02655465795190759,
+          "relative_wealth_end": 1.2735844961964495,
+          "relative_annualized_return": 0.02447832958034457,
+          "relative_month_end_max_drawdown": -0.06159540346512182,
+          "relative_drawdown_peak_month": "1998-09",
+          "relative_drawdown_trough_month": "2000-03",
+          "longest_relative_underwater": {
+            "months_underwater": 28,
+            "peak_month": "2002-09",
+            "first_underwater_month": "2002-10",
+            "last_underwater_month": "2005-01",
+            "recovery_month": "2005-02"
+          }
+        },
+        "2006-09/2016-09": {
+          "final_usd": 20607.896589464963,
+          "total_return": 1.0607896589464962,
+          "cagr": 0.0749873820614837,
+          "month_end_max_drawdown": -0.5132990965775255,
+          "drawdown_peak_month": "2007-10",
+          "drawdown_trough_month": "2009-02",
+          "spy_cagr": 0.07140970030409521,
+          "portfolio_minus_spy_cagr": 0.0035776817573884845,
+          "relative_wealth_end": 1.0338985489237698,
+          "relative_annualized_return": 0.003339228454225296,
+          "relative_month_end_max_drawdown": -0.07502533403087919,
+          "relative_drawdown_peak_month": "2008-10",
+          "relative_drawdown_trough_month": "2010-01",
+          "longest_relative_underwater": {
+            "months_underwater": 95,
+            "peak_month": "2008-10",
+            "first_underwater_month": "2008-11",
+            "last_underwater_month": "2016-09",
+            "recovery_month": null
+          }
+        },
+        "2016-09/2026-09": {
+          "final_usd": 39205.29276653379,
+          "total_return": 2.920529276653379,
+          "cagr": 0.1463954933871323,
+          "month_end_max_drawdown": -0.21053973115494307,
+          "drawdown_peak_month": "2019-12",
+          "drawdown_trough_month": "2020-03",
+          "spy_cagr": 0.15233881366681046,
+          "portfolio_minus_spy_cagr": -0.005943320279678144,
+          "relative_wealth_end": 0.9496045758964312,
+          "relative_annualized_return": -0.005157615285704242,
+          "relative_month_end_max_drawdown": -0.10846714168977256,
+          "relative_drawdown_peak_month": "2016-09",
+          "relative_drawdown_trough_month": "2021-12",
+          "longest_relative_underwater": {
+            "months_underwater": 120,
+            "peak_month": "2016-09",
+            "first_underwater_month": "2016-10",
+            "last_underwater_month": "2026-09",
+            "recovery_month": null
+          }
+        }
+      },
+      "rolling_month_end": {
+        "3": {
+          "windows": 325,
+          "wins": 187,
+          "ties": 0,
+          "losses": 138,
+          "win_rate": 0.5753846153846154,
+          "worst_relative_annualized": {
+            "start_month_close": "2018-12",
+            "end_month_close": "2021-12",
+            "relative_growth_ratio": 0.9106309975508863,
+            "relative_annualized_return": -0.030723961902186736,
+            "portfolio_minus_spy_cagr": -0.03870261410297604,
+            "portfolio_cagr": 0.22098564570512358,
+            "spy_cagr": 0.2596882598080996
+          },
+          "worst_portfolio_minus_spy_cagr": {
+            "start_month_close": "2018-12",
+            "end_month_close": "2021-12",
+            "relative_growth_ratio": 0.9106309975508863,
+            "relative_annualized_return": -0.030723961902186736,
+            "portfolio_minus_spy_cagr": -0.03870261410297604,
+            "portfolio_cagr": 0.22098564570512358,
+            "spy_cagr": 0.2596882598080996
+          }
+        },
+        "5": {
+          "windows": 301,
+          "wins": 187,
+          "ties": 0,
+          "losses": 114,
+          "win_rate": 0.6212624584717608,
+          "worst_relative_annualized": {
+            "start_month_close": "2016-07",
+            "end_month_close": "2021-07",
+            "relative_growth_ratio": 0.8974476882837088,
+            "relative_annualized_return": -0.021407622426181216,
+            "portfolio_minus_spy_cagr": -0.02510056515549275,
+            "portfolio_cagr": 0.1474054075206268,
+            "spy_cagr": 0.17250597267611956
+          },
+          "worst_portfolio_minus_spy_cagr": {
+            "start_month_close": "2016-07",
+            "end_month_close": "2021-07",
+            "relative_growth_ratio": 0.8974476882837088,
+            "relative_annualized_return": -0.021407622426181216,
+            "portfolio_minus_spy_cagr": -0.02510056515549275,
+            "portfolio_cagr": 0.1474054075206268,
+            "spy_cagr": 0.17250597267611956
+          }
+        },
+        "10": {
+          "windows": 241,
+          "wins": 136,
+          "ties": 0,
+          "losses": 105,
+          "win_rate": 0.5643153526970954,
+          "worst_relative_annualized": {
+            "start_month_close": "2011-12",
+            "end_month_close": "2021-12",
+            "relative_growth_ratio": 0.8863924315019355,
+            "relative_annualized_return": -0.011987125204223958,
+            "portfolio_minus_spy_cagr": -0.013958350265610653,
+            "portfolio_cagr": 0.15048683803460117,
+            "spy_cagr": 0.16444518830021182
+          },
+          "worst_portfolio_minus_spy_cagr": {
+            "start_month_close": "2011-12",
+            "end_month_close": "2021-12",
+            "relative_growth_ratio": 0.8863924315019355,
+            "relative_annualized_return": -0.011987125204223958,
+            "portfolio_minus_spy_cagr": -0.013958350265610653,
+            "portfolio_cagr": 0.15048683803460117,
+            "spy_cagr": 0.16444518830021182
+          }
+        }
+      }
+    },
+    "100": {
+      "target_weights": {
+        "SPY": 0.0,
+        "big_high_dividend": 0.5,
+        "big_high_momentum": 0.5
+      },
+      "whole_period": {
+        "final_usd": 262747.3476230286,
+        "total_return": 25.274734762302863,
+        "cagr": 0.11511060139372042,
+        "month_end_max_drawdown": -0.5172883435746944,
+        "drawdown_peak_month": "2007-10",
+        "drawdown_trough_month": "2009-02",
+        "spy_cagr": 0.10229600316655807,
+        "portfolio_minus_spy_cagr": 0.012814598227162355,
+        "relative_wealth_end": 1.4144622446160482,
+        "relative_annualized_return": 0.011625369402002539,
+        "relative_month_end_max_drawdown": -0.20899428507032325,
+        "relative_drawdown_peak_month": "2008-10",
+        "relative_drawdown_trough_month": "2021-12",
+        "longest_relative_underwater": {
+          "months_underwater": 215,
+          "peak_month": "2008-10",
+          "first_underwater_month": "2008-11",
+          "last_underwater_month": "2026-09",
+          "recovery_month": null
+        }
+      },
+      "independent_decades": {
+        "1996-09/2006-09": {
+          "final_usd": 33361.799232282865,
+          "total_return": 2.3361799232282867,
+          "cagr": 0.1280411599035598,
+          "month_end_max_drawdown": -0.2020303912946152,
+          "drawdown_peak_month": "2000-08",
+          "drawdown_trough_month": "2002-09",
+          "spy_cagr": 0.08482312343855192,
+          "portfolio_minus_spy_cagr": 0.04321803646500788,
+          "relative_wealth_end": 1.4779513096116719,
+          "relative_annualized_return": 0.03983878618665493,
+          "relative_month_end_max_drawdown": -0.10107781400831317,
+          "relative_drawdown_peak_month": "1998-09",
+          "relative_drawdown_trough_month": "2000-03",
+          "longest_relative_underwater": {
+            "months_underwater": 28,
+            "peak_month": "2002-09",
+            "first_underwater_month": "2002-10",
+            "last_underwater_month": "2005-01",
+            "recovery_month": "2005-02"
+          }
+        },
+        "2006-09/2016-09": {
+          "final_usd": 20998.656703483317,
+          "total_return": 1.0998656703483318,
+          "cagr": 0.07700855081514568,
+          "month_end_max_drawdown": -0.5172883435746942,
+          "drawdown_peak_month": "2007-10",
+          "drawdown_trough_month": "2009-02",
+          "spy_cagr": 0.07140970030409521,
+          "portfolio_minus_spy_cagr": 0.005598850511050468,
+          "relative_wealth_end": 1.0535029909931939,
+          "relative_annualized_return": 0.005225685850577477,
+          "relative_month_end_max_drawdown": -0.1231393074914442,
+          "relative_drawdown_peak_month": "2008-10",
+          "relative_drawdown_trough_month": "2010-01",
+          "longest_relative_underwater": {
+            "months_underwater": 95,
+            "peak_month": "2008-10",
+            "first_underwater_month": "2008-11",
+            "last_underwater_month": "2016-09",
+            "recovery_month": null
+          }
+        },
+        "2016-09/2026-09": {
+          "final_usd": 37478.650954214194,
+          "total_return": 2.747865095421419,
+          "cagr": 0.14124370496304994,
+          "month_end_max_drawdown": -0.22124834439149998,
+          "drawdown_peak_month": "2019-12",
+          "drawdown_trough_month": "2020-03",
+          "spy_cagr": 0.15233881366681046,
+          "portfolio_minus_spy_cagr": -0.011095108703760515,
+          "relative_wealth_end": 0.9077830041082363,
+          "relative_annualized_return": -0.009628338967820893,
+          "relative_month_end_max_drawdown": -0.17576448546040346,
+          "relative_drawdown_peak_month": "2016-09",
+          "relative_drawdown_trough_month": "2021-12",
+          "longest_relative_underwater": {
+            "months_underwater": 120,
+            "peak_month": "2016-09",
+            "first_underwater_month": "2016-10",
+            "last_underwater_month": "2026-09",
+            "recovery_month": null
+          }
+        }
+      },
+      "rolling_month_end": {
+        "3": {
+          "windows": 325,
+          "wins": 185,
+          "ties": 0,
+          "losses": 140,
+          "win_rate": 0.5692307692307692,
+          "worst_relative_annualized": {
+            "start_month_close": "2018-12",
+            "end_month_close": "2021-12",
+            "relative_growth_ratio": 0.8541118314431589,
+            "relative_annualized_return": -0.05120676535731794,
+            "portfolio_minus_spy_cagr": -0.06450456114336167,
+            "portfolio_cagr": 0.19518369866473795,
+            "spy_cagr": 0.2596882598080996
+          },
+          "worst_portfolio_minus_spy_cagr": {
+            "start_month_close": "2018-12",
+            "end_month_close": "2021-12",
+            "relative_growth_ratio": 0.8541118314431589,
+            "relative_annualized_return": -0.05120676535731794,
+            "portfolio_minus_spy_cagr": -0.06450456114336167,
+            "portfolio_cagr": 0.19518369866473795,
+            "spy_cagr": 0.2596882598080996
+          }
+        },
+        "5": {
+          "windows": 301,
+          "wins": 182,
+          "ties": 0,
+          "losses": 119,
+          "win_rate": 0.6046511627906976,
+          "worst_relative_annualized": {
+            "start_month_close": "2016-07",
+            "end_month_close": "2021-07",
+            "relative_growth_ratio": 0.8337450620740232,
+            "relative_annualized_return": -0.03571223823757519,
+            "portfolio_minus_spy_cagr": -0.04187281263118936,
+            "portfolio_cagr": 0.1306331600449302,
+            "spy_cagr": 0.17250597267611956
+          },
+          "worst_portfolio_minus_spy_cagr": {
+            "start_month_close": "2016-07",
+            "end_month_close": "2021-07",
+            "relative_growth_ratio": 0.8337450620740232,
+            "relative_annualized_return": -0.03571223823757519,
+            "portfolio_minus_spy_cagr": -0.04187281263118936,
+            "portfolio_cagr": 0.1306331600449302,
+            "spy_cagr": 0.17250597267611956
+          }
+        },
+        "10": {
+          "windows": 241,
+          "wins": 134,
+          "ties": 0,
+          "losses": 107,
+          "win_rate": 0.5560165975103735,
+          "worst_relative_annualized": {
+            "start_month_close": "2011-12",
+            "end_month_close": "2021-12",
+            "relative_growth_ratio": 0.8162492190704171,
+            "relative_annualized_return": -0.020098826247320734,
+            "portfolio_minus_spy_cagr": -0.023403981514174443,
+            "portfolio_cagr": 0.14104120678603738,
+            "spy_cagr": 0.16444518830021182
+          },
+          "worst_portfolio_minus_spy_cagr": {
+            "start_month_close": "2011-12",
+            "end_month_close": "2021-12",
+            "relative_growth_ratio": 0.8162492190704171,
+            "relative_annualized_return": -0.020098826247320734,
+            "portfolio_minus_spy_cagr": -0.023403981514174443,
+            "portfolio_cagr": 0.14104120678603738,
+            "spy_cagr": 0.16444518830021182
+          }
+        }
+      }
+    }
+  }
+}

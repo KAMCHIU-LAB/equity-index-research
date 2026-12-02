@@ -1,0 +1,689 @@
+{
+  "initial_usd": 10000.0,
+  "end_cap_month": "2026-11",
+  "common_end_month": "2026-09",
+  "sources": {
+    "big_high_dividend": {
+      "filename": "6_Portfolios_ME_DP_2x3_CSV.zip",
+      "sha256": "062db6d7caba22270d99cfb6056b9c751f7f169de160825e88286f8d92f527f9",
+      "raw_table_column": "BIG HiDP",
+      "crsp_vintage": "2026-09",
+      "last_month": "2026-09",
+      "sentinels_found": [],
+      "download_url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/6_Portfolios_ME_DP_2x3_CSV.zip",
+      "methodology_url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/six_portfolios_me_dp.html"
+    },
+    "big_high_momentum": {
+      "filename": "6_Portfolios_ME_Prior_12_2_CSV.zip",
+      "sha256": "e973a50bf2c2f3738132e6efa05533fb7a473c18995aa36899a493904842bfee",
+      "raw_table_column": "BIG HiPRIOR",
+      "crsp_vintage": "2026-09",
+      "last_month": "2026-09",
+      "sentinels_found": [],
+      "download_url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/6_Portfolios_ME_Prior_12_2_CSV.zip",
+      "methodology_url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/det_6_port_form_sz_pr_12_2.html"
+    },
+    "SPY": {
+      "filename": "SPY.json",
+      "sha256": "04900d5dbc3f80ef09ad9814e864dd9e768709a4d3bb783af33cdc768d0cc577",
+      "data_basis": "Adjusted market close including distributions, after fund expenses",
+      "yahoo_chart_endpoint": "https://query1.finance.yahoo.com/v8/finance/chart/SPY"
+    },
+    "SCHD": {
+      "filename": "SCHD.json",
+      "sha256": "e64fdcc51038ea6f8db44dec2ebbe5c445f14dc661ae68a147694fa539bf512f",
+      "data_basis": "Adjusted market close including distributions, after fund expenses",
+      "yahoo_chart_endpoint": "https://query1.finance.yahoo.com/v8/finance/chart/SCHD"
+    },
+    "SPMO": {
+      "filename": "SPMO.json",
+      "sha256": "bc301c4912991018a1199cd57f7d2083a5168b55c0cc047f8b278b26a63eb838",
+      "data_basis": "Adjusted market close including distributions, after fund expenses",
+      "yahoo_chart_endpoint": "https://query1.finance.yahoo.com/v8/finance/chart/SPMO"
+    }
+  },
+  "method": {
+    "factor_series": "Value-weighted long-only academic total returns, gross of fees, trading costs and taxes.",
+    "fund_series": "Yahoo adjusted market closes, not official NAV returns. Fund expenses are embedded.",
+    "allocation": "Each window starts with equal allocations at its anchor month close. Annual strategy resets to 50/50 after applying December returns. Hold strategy lets leg weights drift. Academic legs still follow their own stock selection and reconstitution.",
+    "tracking_error": "Sample standard deviation of monthly factor minus ETF returns, multiplied by sqrt(12).",
+    "calendar": "Last observed adjusted close in the final four calendar days of a month. Missing required months are errors. The first month is an anchor with zero earned returns."
+  },
+  "trailing_years": {
+    "10": {
+      "start_month_close": "2016-09",
+      "end_month_close": "2026-09",
+      "start_spy_session": "2016-09-30",
+      "end_spy_session": "2026-09-30",
+      "month_count": 120,
+      "metrics": {
+        "big_high_dividend": {
+          "final_usd": 32651.89130823686,
+          "total_return": 2.265189130823686,
+          "cagr": 0.12561749416788626,
+          "month_end_max_drawdown": -0.27568743060699974,
+          "drawdown_peak_month": "2019-12",
+          "drawdown_trough_month": "2020-03"
+        },
+        "big_high_momentum": {
+          "final_usd": 40757.56604354693,
+          "total_return": 3.0757566043546936,
+          "cagr": 0.1508555702843366,
+          "month_end_max_drawdown": -0.24142692757922124,
+          "drawdown_peak_month": "2021-10",
+          "drawdown_trough_month": "2022-09"
+        },
+        "annual_50_50": {
+          "final_usd": 37478.650954214194,
+          "total_return": 2.747865095421419,
+          "cagr": 0.14124370496304994,
+          "month_end_max_drawdown": -0.22124834439149998,
+          "drawdown_peak_month": "2019-12",
+          "drawdown_trough_month": "2020-03"
+        },
+        "hold_50_50": {
+          "final_usd": 36704.728675891965,
+          "total_return": 2.670472867589196,
+          "cagr": 0.13886488341855197,
+          "month_end_max_drawdown": -0.21665551644568715,
+          "drawdown_peak_month": "2019-12",
+          "drawdown_trough_month": "2020-03"
+        },
+        "SPY": {
+          "final_usd": 41285.9139074007,
+          "total_return": 3.1285913907400706,
+          "cagr": 0.15233881366681046,
+          "month_end_max_drawdown": -0.23927174343355262,
+          "drawdown_peak_month": "2021-12",
+          "drawdown_trough_month": "2022-09"
+        }
+      }
+    },
+    "20": {
+      "start_month_close": "2006-09",
+      "end_month_close": "2026-09",
+      "start_spy_session": "2006-09-29",
+      "end_spy_session": "2026-09-30",
+      "month_count": 240,
+      "metrics": {
+        "big_high_dividend": {
+          "final_usd": 63536.480199197205,
+          "total_return": 5.353648019919721,
+          "cagr": 0.09685989535820849,
+          "month_end_max_drawdown": -0.5620034077643519,
+          "drawdown_peak_month": "2007-05",
+          "drawdown_trough_month": "2009-02"
+        },
+        "big_high_momentum": {
+          "final_usd": 90408.49081415936,
+          "total_return": 8.040849081415937,
+          "cagr": 0.11637592181859957,
+          "month_end_max_drawdown": -0.48007645356933526,
+          "drawdown_peak_month": "2007-10",
+          "drawdown_trough_month": "2009-02"
+        },
+        "annual_50_50": {
+          "final_usd": 78785.41080102423,
+          "total_return": 6.878541080102424,
+          "cagr": 0.10872104269852523,
+          "month_end_max_drawdown": -0.5172883435746942,
+          "drawdown_peak_month": "2007-10",
+          "drawdown_trough_month": "2009-02"
+        },
+        "hold_50_50": {
+          "final_usd": 76972.48550667828,
+          "total_return": 6.697248550667828,
+          "cagr": 0.10743125269670784,
+          "month_end_max_drawdown": -0.5155103356275601,
+          "drawdown_peak_month": "2007-10",
+          "drawdown_trough_month": "2009-02"
+        },
+        "SPY": {
+          "final_usd": 82292.00488683539,
+          "total_return": 7.229200488683539,
+          "cagr": 0.11113769758726755,
+          "month_end_max_drawdown": -0.5078481520712963,
+          "drawdown_peak_month": "2007-10",
+          "drawdown_trough_month": "2009-02"
+        }
+      }
+    },
+    "30": {
+      "start_month_close": "1996-09",
+      "end_month_close": "2026-09",
+      "start_spy_session": "1996-09-30",
+      "end_spy_session": "2026-09-30",
+      "month_count": 360,
+      "metrics": {
+        "big_high_dividend": {
+          "final_usd": 213537.11919890088,
+          "total_return": 20.353711919890088,
+          "cagr": 0.1074287124036657,
+          "month_end_max_drawdown": -0.5620034077643519,
+          "drawdown_peak_month": "2007-05",
+          "drawdown_trough_month": "2009-02"
+        },
+        "big_high_momentum": {
+          "final_usd": 268637.4233498762,
+          "total_return": 25.863742334987617,
+          "cagr": 0.11593496104529022,
+          "month_end_max_drawdown": -0.48007645356933504,
+          "drawdown_peak_month": "2007-10",
+          "drawdown_trough_month": "2009-02"
+        },
+        "annual_50_50": {
+          "final_usd": 262747.3476230286,
+          "total_return": 25.274734762302863,
+          "cagr": 0.11511060139372042,
+          "month_end_max_drawdown": -0.5172883435746944,
+          "drawdown_peak_month": "2007-10",
+          "drawdown_trough_month": "2009-02"
+        },
+        "hold_50_50": {
+          "final_usd": 241087.27127438888,
+          "total_return": 23.10872712743889,
+          "cagr": 0.11191727107687544,
+          "month_end_max_drawdown": -0.5178545294929904,
+          "drawdown_peak_month": "2007-10",
+          "drawdown_trough_month": "2009-02"
+        },
+        "SPY": {
+          "final_usd": 185757.76668704938,
+          "total_return": 17.57577666870494,
+          "cagr": 0.10229600316655807,
+          "month_end_max_drawdown": -0.5078481520712963,
+          "drawdown_peak_month": "2007-10",
+          "drawdown_trough_month": "2009-02"
+        }
+      }
+    }
+  },
+  "nonoverlapping_decades": {
+    "1996-09/2006-09": {
+      "start_month_close": "1996-09",
+      "end_month_close": "2006-09",
+      "start_spy_session": "1996-09-30",
+      "end_spy_session": "2006-09-29",
+      "month_count": 120,
+      "metrics": {
+        "big_high_dividend": {
+          "final_usd": 33608.58494669949,
+          "total_return": 2.360858494669949,
+          "cagr": 0.12887283592806686,
+          "month_end_max_drawdown": -0.2720174320534404,
+          "drawdown_peak_month": "1999-06",
+          "drawdown_trough_month": "2000-02"
+        },
+        "big_high_momentum": {
+          "final_usd": 29713.738270676196,
+          "total_return": 1.9713738270676195,
+          "cagr": 0.11505356195924632,
+          "month_end_max_drawdown": -0.4047753169664071,
+          "drawdown_peak_month": "2000-08",
+          "drawdown_trough_month": "2003-02"
+        },
+        "annual_50_50": {
+          "final_usd": 33361.799232282865,
+          "total_return": 2.3361799232282867,
+          "cagr": 0.1280411599035598,
+          "month_end_max_drawdown": -0.2020303912946152,
+          "drawdown_peak_month": "2000-08",
+          "drawdown_trough_month": "2002-09"
+        },
+        "hold_50_50": {
+          "final_usd": 31661.161608687868,
+          "total_return": 2.166116160868787,
+          "cagr": 0.12215457510978123,
+          "month_end_max_drawdown": -0.2435850547094912,
+          "drawdown_peak_month": "2000-08",
+          "drawdown_trough_month": "2002-09"
+        },
+        "SPY": {
+          "final_usd": 22573.002923248223,
+          "total_return": 1.2573002923248224,
+          "cagr": 0.08482312343855192,
+          "month_end_max_drawdown": -0.44726571438457907,
+          "drawdown_peak_month": "2000-08",
+          "drawdown_trough_month": "2002-09"
+        }
+      }
+    },
+    "2006-09/2016-09": {
+      "start_month_close": "2006-09",
+      "end_month_close": "2016-09",
+      "start_spy_session": "2006-09-29",
+      "end_spy_session": "2016-09-30",
+      "month_count": 120,
+      "metrics": {
+        "big_high_dividend": {
+          "final_usd": 19458.744242226894,
+          "total_return": 0.9458744242226893,
+          "cagr": 0.06883700393677161,
+          "month_end_max_drawdown": -0.5620034077643519,
+          "drawdown_peak_month": "2007-05",
+          "drawdown_trough_month": "2009-02"
+        },
+        "big_high_momentum": {
+          "final_usd": 22182.01418543088,
+          "total_return": 1.2182014185430878,
+          "cagr": 0.08292928408767386,
+          "month_end_max_drawdown": -0.48007645356933526,
+          "drawdown_peak_month": "2007-10",
+          "drawdown_trough_month": "2009-02"
+        },
+        "annual_50_50": {
+          "final_usd": 20998.656703483317,
+          "total_return": 1.0998656703483318,
+          "cagr": 0.07700855081514568,
+          "month_end_max_drawdown": -0.5172883435746942,
+          "drawdown_peak_month": "2007-10",
+          "drawdown_trough_month": "2009-02"
+        },
+        "hold_50_50": {
+          "final_usd": 20820.37921382887,
+          "total_return": 1.082037921382887,
+          "cagr": 0.07609066398042841,
+          "month_end_max_drawdown": -0.5155103356275601,
+          "drawdown_peak_month": "2007-10",
+          "drawdown_trough_month": "2009-02"
+        },
+        "SPY": {
+          "final_usd": 19932.223147925535,
+          "total_return": 0.9932223147925534,
+          "cagr": 0.07140970030409521,
+          "month_end_max_drawdown": -0.5078481520712963,
+          "drawdown_peak_month": "2007-10",
+          "drawdown_trough_month": "2009-02"
+        }
+      }
+    },
+    "2016-09/2026-09": {
+      "start_month_close": "2016-09",
+      "end_month_close": "2026-09",
+      "start_spy_session": "2016-09-30",
+      "end_spy_session": "2026-09-30",
+      "month_count": 120,
+      "metrics": {
+        "big_high_dividend": {
+          "final_usd": 32651.89130823686,
+          "total_return": 2.265189130823686,
+          "cagr": 0.12561749416788626,
+          "month_end_max_drawdown": -0.27568743060699974,
+          "drawdown_peak_month": "2019-12",
+          "drawdown_trough_month": "2020-03"
+        },
+        "big_high_momentum": {
+          "final_usd": 40757.56604354693,
+          "total_return": 3.0757566043546936,
+          "cagr": 0.1508555702843366,
+          "month_end_max_drawdown": -0.24142692757922124,
+          "drawdown_peak_month": "2021-10",
+          "drawdown_trough_month": "2022-09"
+        },
+        "annual_50_50": {
+          "final_usd": 37478.650954214194,
+          "total_return": 2.747865095421419,
+          "cagr": 0.14124370496304994,
+          "month_end_max_drawdown": -0.22124834439149998,
+          "drawdown_peak_month": "2019-12",
+          "drawdown_trough_month": "2020-03"
+        },
+        "hold_50_50": {
+          "final_usd": 36704.728675891965,
+          "total_return": 2.670472867589196,
+          "cagr": 0.13886488341855197,
+          "month_end_max_drawdown": -0.21665551644568715,
+          "drawdown_peak_month": "2019-12",
+          "drawdown_trough_month": "2020-03"
+        },
+        "SPY": {
+          "final_usd": 41285.9139074007,
+          "total_return": 3.1285913907400706,
+          "cagr": 0.15233881366681046,
+          "month_end_max_drawdown": -0.23927174343355262,
+          "drawdown_peak_month": "2021-12",
+          "drawdown_trough_month": "2022-09"
+        }
+      }
+    }
+  },
+  "stress_windows": {
+    "2000-2002": {
+      "start_month_close": "1999-12",
+      "end_month_close": "2002-12",
+      "start_spy_session": "1999-12-31",
+      "end_spy_session": "2002-12-31",
+      "month_count": 36,
+      "metrics": {
+        "big_high_dividend": {
+          "final_usd": 12396.79797470495,
+          "total_return": 0.23967979747049495,
+          "cagr": 0.07424458844527937,
+          "month_end_max_drawdown": -0.2333993989268799,
+          "drawdown_peak_month": "2002-05",
+          "drawdown_trough_month": "2002-09"
+        },
+        "big_high_momentum": {
+          "final_usd": 6669.902639547675,
+          "total_return": -0.33300973604523254,
+          "cagr": -0.1262782139921622,
+          "month_end_max_drawdown": -0.3975689790413631,
+          "drawdown_peak_month": "2000-08",
+          "drawdown_trough_month": "2002-09"
+        },
+        "annual_50_50": {
+          "final_usd": 9321.281343107798,
+          "total_return": -0.06787186568922021,
+          "cagr": -0.02315601762068098,
+          "month_end_max_drawdown": -0.20203039129461564,
+          "drawdown_peak_month": "2000-08",
+          "drawdown_trough_month": "2002-09"
+        },
+        "hold_50_50": {
+          "final_usd": 9533.350307126315,
+          "total_return": -0.04666496928736852,
+          "cagr": -0.01580342229344811,
+          "month_end_max_drawdown": -0.20733204234215008,
+          "drawdown_peak_month": "2002-05",
+          "drawdown_trough_month": "2002-09"
+        },
+        "SPY": {
+          "final_usd": 6245.427519309398,
+          "total_return": -0.3754572480690602,
+          "cagr": -0.14522057971544822,
+          "month_end_max_drawdown": -0.4472657143845794,
+          "drawdown_peak_month": "2000-08",
+          "drawdown_trough_month": "2002-09"
+        }
+      }
+    },
+    "2000": {
+      "start_month_close": "1999-12",
+      "end_month_close": "2000-12",
+      "start_spy_session": "1999-12-31",
+      "end_spy_session": "2000-12-29",
+      "month_count": 12,
+      "metrics": {
+        "big_high_dividend": {
+          "final_usd": 12892.24032672417,
+          "total_return": 0.2892240326724169,
+          "cagr": 0.2892240326724169,
+          "month_end_max_drawdown": -0.12999008,
+          "drawdown_peak_month": "1999-12",
+          "drawdown_trough_month": "2000-02"
+        },
+        "big_high_momentum": {
+          "final_usd": 8477.926239065393,
+          "total_return": -0.1522073760934607,
+          "cagr": -0.1522073760934607,
+          "month_end_max_drawdown": -0.2476594768000001,
+          "drawdown_peak_month": "2000-08",
+          "drawdown_trough_month": "2000-11"
+        },
+        "annual_50_50": {
+          "final_usd": 10685.083282894784,
+          "total_return": 0.0685083282894785,
+          "cagr": 0.0685083282894785,
+          "month_end_max_drawdown": -0.09760178800079666,
+          "drawdown_peak_month": "2000-08",
+          "drawdown_trough_month": "2000-11"
+        },
+        "hold_50_50": {
+          "final_usd": 10685.083282894784,
+          "total_return": 0.0685083282894785,
+          "cagr": 0.0685083282894785,
+          "month_end_max_drawdown": -0.09760178800079666,
+          "drawdown_peak_month": "2000-08",
+          "drawdown_trough_month": "2000-11"
+        },
+        "SPY": {
+          "final_usd": 9025.84938630675,
+          "total_return": -0.09741506136932487,
+          "cagr": -0.09741506136932487,
+          "month_end_max_drawdown": -0.13406095279342123,
+          "drawdown_peak_month": "2000-08",
+          "drawdown_trough_month": "2000-12"
+        }
+      }
+    },
+    "2001": {
+      "start_month_close": "2000-12",
+      "end_month_close": "2001-12",
+      "start_spy_session": "2000-12-29",
+      "end_spy_session": "2001-12-31",
+      "month_count": 12,
+      "metrics": {
+        "big_high_dividend": {
+          "final_usd": 10465.691723925584,
+          "total_return": 0.04656917239255831,
+          "cagr": 0.04656917239255831,
+          "month_end_max_drawdown": -0.10003060510684747,
+          "drawdown_peak_month": "2001-05",
+          "drawdown_trough_month": "2001-10"
+        },
+        "big_high_momentum": {
+          "final_usd": 9068.735710547073,
+          "total_return": -0.09312642894529277,
+          "cagr": -0.09312642894529277,
+          "month_end_max_drawdown": -0.15484871471826733,
+          "drawdown_peak_month": "2000-12",
+          "drawdown_trough_month": "2001-10"
+        },
+        "annual_50_50": {
+          "final_usd": 9767.213717236325,
+          "total_return": -0.023278628276367508,
+          "cagr": -0.023278628276367508,
+          "month_end_max_drawdown": -0.10195290317102612,
+          "drawdown_peak_month": "2001-05",
+          "drawdown_trough_month": "2001-10"
+        },
+        "hold_50_50": {
+          "final_usd": 9767.213717236325,
+          "total_return": -0.023278628276367508,
+          "cagr": -0.023278628276367508,
+          "month_end_max_drawdown": -0.10195290317102612,
+          "drawdown_peak_month": "2001-05",
+          "drawdown_trough_month": "2001-10"
+        },
+        "SPY": {
+          "final_usd": 8824.152205876462,
+          "total_return": -0.11758477941235379,
+          "cagr": -0.11758477941235379,
+          "month_end_max_drawdown": -0.23067392960874844,
+          "drawdown_peak_month": "2001-01",
+          "drawdown_trough_month": "2001-09"
+        }
+      }
+    },
+    "2002": {
+      "start_month_close": "2001-12",
+      "end_month_close": "2002-12",
+      "start_spy_session": "2001-12-31",
+      "end_spy_session": "2002-12-31",
+      "month_count": 12,
+      "metrics": {
+        "big_high_dividend": {
+          "final_usd": 9187.835120509888,
+          "total_return": -0.08121648794901126,
+          "cagr": -0.08121648794901126,
+          "month_end_max_drawdown": -0.23339939892688,
+          "drawdown_peak_month": "2002-05",
+          "drawdown_trough_month": "2002-09"
+        },
+        "big_high_momentum": {
+          "final_usd": 8675.272300559867,
+          "total_return": -0.13247276994401336,
+          "cagr": -0.13247276994401336,
+          "month_end_max_drawdown": -0.16667136602869692,
+          "drawdown_peak_month": "2002-03",
+          "drawdown_trough_month": "2002-09"
+        },
+        "annual_50_50": {
+          "final_usd": 8931.553710534876,
+          "total_return": -0.10684462894651237,
+          "cagr": -0.10684462894651237,
+          "month_end_max_drawdown": -0.1971472802482478,
+          "drawdown_peak_month": "2002-05",
+          "drawdown_trough_month": "2002-09"
+        },
+        "hold_50_50": {
+          "final_usd": 8931.553710534876,
+          "total_return": -0.10684462894651237,
+          "cagr": -0.10684462894651237,
+          "month_end_max_drawdown": -0.1971472802482478,
+          "drawdown_peak_month": "2002-05",
+          "drawdown_trough_month": "2002-09"
+        },
+        "SPY": {
+          "final_usd": 7841.5352632065515,
+          "total_return": -0.21584647367934484,
+          "cagr": -0.21584647367934484,
+          "month_end_max_drawdown": -0.28008904241243815,
+          "drawdown_peak_month": "2002-03",
+          "drawdown_trough_month": "2002-09"
+        }
+      }
+    },
+    "2008": {
+      "start_month_close": "2007-12",
+      "end_month_close": "2008-12",
+      "start_spy_session": "2007-12-31",
+      "end_spy_session": "2008-12-31",
+      "month_count": 12,
+      "metrics": {
+        "big_high_dividend": {
+          "final_usd": 6652.210429717889,
+          "total_return": -0.33477895702821103,
+          "cagr": -0.33477895702821103,
+          "month_end_max_drawdown": -0.3350449390525899,
+          "drawdown_peak_month": "2007-12",
+          "drawdown_trough_month": "2008-11"
+        },
+        "big_high_momentum": {
+          "final_usd": 6364.427739210596,
+          "total_return": -0.36355722607894037,
+          "cagr": -0.36355722607894037,
+          "month_end_max_drawdown": -0.36355722607894037,
+          "drawdown_peak_month": "2007-12",
+          "drawdown_trough_month": "2008-12"
+        },
+        "annual_50_50": {
+          "final_usd": 6508.319084464242,
+          "total_return": -0.34916809155357575,
+          "cagr": -0.34916809155357575,
+          "month_end_max_drawdown": -0.34916809155357575,
+          "drawdown_peak_month": "2007-12",
+          "drawdown_trough_month": "2008-12"
+        },
+        "hold_50_50": {
+          "final_usd": 6508.319084464242,
+          "total_return": -0.34916809155357575,
+          "cagr": -0.34916809155357575,
+          "month_end_max_drawdown": -0.34916809155357575,
+          "drawdown_peak_month": "2007-12",
+          "drawdown_trough_month": "2008-12"
+        },
+        "SPY": {
+          "final_usd": 6320.501273188539,
+          "total_return": -0.3679498726811461,
+          "cagr": -0.3679498726811461,
+          "month_end_max_drawdown": -0.3740816826534966,
+          "drawdown_peak_month": "2007-12",
+          "drawdown_trough_month": "2008-11"
+        }
+      }
+    },
+    "2022": {
+      "start_month_close": "2021-12",
+      "end_month_close": "2022-12",
+      "start_spy_session": "2021-12-31",
+      "end_spy_session": "2022-12-30",
+      "month_count": 12,
+      "metrics": {
+        "big_high_dividend": {
+          "final_usd": 10826.746252456782,
+          "total_return": 0.08267462524567826,
+          "cagr": 0.08267462524567826,
+          "month_end_max_drawdown": -0.13662811414504006,
+          "drawdown_peak_month": "2022-05",
+          "drawdown_trough_month": "2022-09"
+        },
+        "big_high_momentum": {
+          "final_usd": 8596.972125262393,
+          "total_return": -0.14030278747376068,
+          "cagr": -0.14030278747376068,
+          "month_end_max_drawdown": -0.21334618694057428,
+          "drawdown_peak_month": "2021-12",
+          "drawdown_trough_month": "2022-09"
+        },
+        "annual_50_50": {
+          "final_usd": 9711.859188859587,
+          "total_return": -0.028814081114041268,
+          "cagr": -0.028814081114041268,
+          "month_end_max_drawdown": -0.14904077316659858,
+          "drawdown_peak_month": "2022-03",
+          "drawdown_trough_month": "2022-09"
+        },
+        "hold_50_50": {
+          "final_usd": 9711.859188859587,
+          "total_return": -0.028814081114041268,
+          "cagr": -0.028814081114041268,
+          "month_end_max_drawdown": -0.14904077316659858,
+          "drawdown_peak_month": "2022-03",
+          "drawdown_trough_month": "2022-09"
+        },
+        "SPY": {
+          "final_usd": 8182.465162743863,
+          "total_return": -0.18175348372561362,
+          "cagr": -0.18175348372561362,
+          "month_end_max_drawdown": -0.23927174343355273,
+          "drawdown_peak_month": "2021-12",
+          "drawdown_trough_month": "2022-09"
+        }
+      }
+    }
+  },
+  "calibration": {
+    "start_month_close": "2015-10",
+    "end_month_close": "2026-09",
+    "start_etf_sessions": {
+      "SCHD": "2015-10-30",
+      "SPMO": "2015-10-30"
+    },
+    "end_etf_sessions": {
+      "SCHD": "2026-09-30",
+      "SPMO": "2026-09-30"
+    },
+    "month_count": 131,
+    "comparisons": {
+      "big_high_dividend_vs_SCHD": {
+        "correlation": 0.9380379438079699,
+        "tracking_error_annualized": 0.052845594009328006,
+        "factor_minus_etf_cagr": 0.002636920188215486,
+        "academic_gross_cagr": 0.1269749880161517,
+        "fund_net_expenses_adjusted_close_cagr": 0.12433806782793622
+      },
+      "big_high_momentum_vs_SPMO": {
+        "correlation": 0.9227196478145017,
+        "tracking_error_annualized": 0.06731168611424965,
+        "factor_minus_etf_cagr": -0.04587610414249621,
+        "academic_gross_cagr": 0.1423108771405459,
+        "fund_net_expenses_adjusted_close_cagr": 0.18818698128304212
+      },
+      "annual_50_50": {
+        "correlation": 0.9542515455978505,
+        "tracking_error_annualized": 0.04314178074075468,
+        "factor_minus_etf_cagr": -0.020255777699352384,
+        "academic_gross_cagr": 0.13765213320368241,
+        "fund_net_expenses_adjusted_close_cagr": 0.1579079109030348
+      },
+      "hold_50_50": {
+        "correlation": 0.9444889350185216,
+        "tracking_error_annualized": 0.048405902869349975,
+        "factor_minus_etf_cagr": -0.02567240933167292,
+        "academic_gross_cagr": 0.13489965501808854,
+        "fund_net_expenses_adjusted_close_cagr": 0.16057206434976146
+      }
+    }
+  }
+}

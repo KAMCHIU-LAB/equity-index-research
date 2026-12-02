@@ -1,0 +1,188 @@
+[
+  {
+    "id": "control_annual",
+    "name": "SCHD/SPMO 年度恢复各半",
+    "rule": "annual",
+    "group": "control",
+    "weights": {
+      "SCHD": 0.5,
+      "SPMO": 0.5
+    }
+  },
+  {
+    "id": "control_hold",
+    "name": "SCHD/SPMO 各半后持有",
+    "rule": "hold",
+    "group": "control",
+    "weights": {
+      "SCHD": 0.5,
+      "SPMO": 0.5
+    }
+  },
+  {
+    "id": "voo",
+    "name": "仅持标普 500（VOO）",
+    "rule": "hold",
+    "group": "control",
+    "weights": {
+      "VOO": 1.0
+    }
+  },
+  {
+    "id": "buffett",
+    "name": "巴菲特 90/10",
+    "rule": "annual",
+    "group": "selected",
+    "weights": {
+      "VOO": 0.9,
+      "BIL": 0.1
+    }
+  },
+  {
+    "id": "collins",
+    "name": "JL Collins 积累期",
+    "rule": "hold",
+    "group": "selected",
+    "weights": {
+      "VTI": 1.0
+    }
+  },
+  {
+    "id": "couch",
+    "name": "Scott Burns 传统 50/50",
+    "rule": "annual",
+    "group": "selected",
+    "weights": {
+      "VOO": 0.5,
+      "BND": 0.5
+    }
+  },
+  {
+    "id": "margarita",
+    "name": "Scott Burns 三等分",
+    "rule": "annual",
+    "group": "selected",
+    "weights": {
+      "VTI": 0.3333333333333333,
+      "VXUS": 0.3333333333333333,
+      "TIP": 0.3333333333333333
+    }
+  },
+  {
+    "id": "ferri",
+    "name": "Rick Ferri 核心四基金",
+    "rule": "annual",
+    "group": "selected",
+    "weights": {
+      "VTI": 0.35,
+      "VEU": 0.15,
+      "VNQ": 0.1,
+      "BND": 0.4
+    }
+  },
+  {
+    "id": "swensen",
+    "name": "David Swensen 个人六资产",
+    "rule": "annual",
+    "group": "selected",
+    "weights": {
+      "VTI": 0.3,
+      "VEA": 0.15,
+      "VWO": 0.05,
+      "VNQ": 0.2,
+      "IEF": 0.15,
+      "TIP": 0.15
+    }
+  },
+  {
+    "id": "merriman",
+    "name": "Paul Merriman 标普＋小盘价值",
+    "rule": "annual",
+    "group": "selected",
+    "weights": {
+      "VOO": 0.5,
+      "IJS": 0.5
+    }
+  },
+  {
+    "id": "bernstein",
+    "name": "William Bernstein 四等分",
+    "rule": "annual",
+    "group": "selected",
+    "weights": {
+      "VOO": 0.25,
+      "VB": 0.25,
+      "VXUS": 0.25,
+      "VGSH": 0.25
+    }
+  },
+  {
+    "id": "browne",
+    "name": "Harry Browne 永久组合",
+    "rule": "band",
+    "group": "selected",
+    "weights": {
+      "VTI": 0.25,
+      "TLT": 0.25,
+      "GLD": 0.25,
+      "BIL": 0.25
+    }
+  },
+  {
+    "id": "sv",
+    "name": "硅谷居士 温和三基金",
+    "rule": "hold",
+    "group": "selected",
+    "weights": {
+      "VOO": 0.5,
+      "VGT": 0.25,
+      "SMH": 0.25
+    }
+  },
+  {
+    "id": "sv_annual",
+    "name": "硅谷三基金 年度调仓情景",
+    "rule": "annual",
+    "group": "scenario",
+    "weights": {
+      "VOO": 0.5,
+      "VGT": 0.25,
+      "SMH": 0.25
+    }
+  },
+  {
+    "id": "lee0",
+    "name": "老李资产情景 短券 0%",
+    "rule": "annual",
+    "group": "scenario",
+    "weights": {
+      "VOO": 0.5,
+      "QQQ": 0.3,
+      "XLK": 0.2
+    }
+  },
+  {
+    "id": "lee10",
+    "name": "老李资产情景 短券 10%",
+    "rule": "annual",
+    "group": "scenario",
+    "weights": {
+      "VOO": 0.45,
+      "QQQ": 0.27,
+      "XLK": 0.18,
+      "BIL": 0.1
+    }
+  },
+  {
+    "id": "lee20",
+    "name": "老李资产情景 短券 20%",
+    "rule": "annual",
+    "group": "scenario",
+    "weights": {
+      "VOO": 0.4,
+      "QQQ": 0.24,
+      "XLK": 0.16,
+      "BIL": 0.2
+    }
+  }
+]

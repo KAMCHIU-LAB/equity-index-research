@@ -1,0 +1,1186 @@
+{
+  "sources": [
+    {
+      "filename": "VOO.json",
+      "sha256": "7c59cd4c661a199f933ded47177aa541ede1f2ec22bed74fb5d408a15eb702a9"
+    },
+    {
+      "filename": "SPMO.json",
+      "sha256": "bc301c4912991018a1199cd57f7d2083a5168b55c0cc047f8b278b26a63eb838"
+    },
+    {
+      "filename": "SPY.json",
+      "sha256": "04900d5dbc3f80ef09ad9814e864dd9e768709a4d3bb783af33cdc768d0cc577"
+    },
+    {
+      "filename": "6_Portfolios_ME_Prior_12_2_CSV.zip",
+      "sha256": "e973a50bf2c2f3738132e6efa05533fb7a473c18995aa36899a493904842bfee",
+      "raw_table_column": "BIG HiPRIOR",
+      "crsp_vintage": "2026-09",
+      "last_month": "2026-09",
+      "sentinels_found": [],
+      "download_url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/6_Portfolios_ME_Prior_12_2_CSV.zip",
+      "methodology_url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/Data_Library/det_6_port_form_sz_pr_12_2.html"
+    }
+  ],
+  "etf_first_signal_eligible": "2015-10-12",
+  "etf_end": "2026-11-30",
+  "proxy_start": "1993-01",
+  "proxy_end": "2026-09",
+  "fast_rebound_minimum_period_return": 0.1,
+  "panels": {
+    "ETF": {
+      "10": {
+        "events": [
+          {
+            "peak": "2018-01-26",
+            "signal": "2018-02-08",
+            "low": "2018-02-08",
+            "deepest": -0.10088865238792066,
+            "recovered": "2018-07-25",
+            "signal_short": {
+              "end": "2018-03-12",
+              "market": 0.08112676848232336,
+              "momentum": 0.11055711732035034,
+              "gap": 0.029430348838026976,
+              "catchup_after_window_if_lagging": null
+            },
+            "signal_long": {
+              "end": "2018-05-10",
+              "market": 0.06002290408396971,
+              "momentum": 0.09181396871259384,
+              "gap": 0.03179106462862413,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_short": {
+              "end": "2018-03-12",
+              "market": 0.08112676848232336,
+              "momentum": 0.11055711732035034,
+              "gap": 0.029430348838026976,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_long": {
+              "end": "2018-05-10",
+              "market": 0.06002290408396971,
+              "momentum": 0.09181396871259384,
+              "gap": 0.03179106462862413,
+              "catchup_after_window_if_lagging": null
+            }
+          },
+          {
+            "peak": "2018-09-20",
+            "signal": "2018-12-14",
+            "low": "2018-12-24",
+            "deepest": -0.1947676925013171,
+            "recovered": "2019-04-12",
+            "signal_short": {
+              "end": "2019-01-16",
+              "market": 0.007514085165310158,
+              "momentum": 0.027150087507855858,
+              "gap": 0.0196360023425457,
+              "catchup_after_window_if_lagging": null
+            },
+            "signal_long": {
+              "end": "2019-03-19",
+              "market": 0.09563158671629335,
+              "momentum": 0.12072741498373496,
+              "gap": 0.02509582826744161,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_short": {
+              "end": "2019-01-25",
+              "market": 0.1360022719131304,
+              "momentum": 0.1669867503359379,
+              "gap": 0.030984478422807493,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_long": {
+              "end": "2019-03-27",
+              "market": 0.20112536090952604,
+              "momentum": 0.24856908934340693,
+              "gap": 0.047443728433880894,
+              "catchup_after_window_if_lagging": null
+            }
+          },
+          {
+            "peak": "2020-02-19",
+            "signal": "2020-02-27",
+            "low": "2020-03-23",
+            "deepest": -0.3399299040011715,
+            "recovered": "2020-08-10",
+            "signal_short": {
+              "end": "2020-03-27",
+              "market": -0.14425157165145863,
+              "momentum": -0.10752919248902448,
+              "gap": 0.03672237916243415,
+              "catchup_after_window_if_lagging": null
+            },
+            "signal_long": {
+              "end": "2020-05-28",
+              "market": 0.023473189735981226,
+              "momentum": 0.061310747641325936,
+              "gap": 0.03783755790534471,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_short": {
+              "end": "2020-04-22",
+              "market": 0.25554388723208543,
+              "momentum": 0.2686994470769164,
+              "gap": 0.013155559844830966,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_long": {
+              "end": "2020-06-22",
+              "market": 0.4043174182561191,
+              "momentum": 0.41344684195412174,
+              "gap": 0.009129423698002626,
+              "catchup_after_window_if_lagging": null
+            }
+          },
+          {
+            "peak": "2022-01-03",
+            "signal": "2022-02-22",
+            "low": "2022-10-12",
+            "deepest": -0.24520711231408165,
+            "recovered": "2023-12-13",
+            "signal_short": {
+              "end": "2022-03-23",
+              "market": 0.03648852195437713,
+              "momentum": 0.04182765877147032,
+              "gap": 0.005339136817093193,
+              "catchup_after_window_if_lagging": null
+            },
+            "signal_long": {
+              "end": "2022-05-23",
+              "market": -0.0731322274093209,
+              "momentum": -0.0532823237902772,
+              "gap": 0.019849903619043707,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_short": {
+              "end": "2022-11-10",
+              "market": 0.10697700957196687,
+              "momentum": 0.10881954115030434,
+              "gap": 0.0018425315783374696,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_long": {
+              "end": "2023-01-12",
+              "market": 0.11877964801133278,
+              "momentum": 0.09753403288964746,
+              "gap": -0.021245615121685324,
+              "catchup_after_window_if_lagging": "2024-02-02"
+            }
+          },
+          {
+            "peak": "2025-02-19",
+            "signal": "2025-03-13",
+            "low": "2025-04-08",
+            "deepest": -0.1868939466978249,
+            "recovered": "2025-06-26",
+            "signal_short": {
+              "end": "2025-04-11",
+              "market": -0.029187140320641403,
+              "momentum": -0.01927893292128502,
+              "gap": 0.009908207399356384,
+              "catchup_after_window_if_lagging": null
+            },
+            "signal_long": {
+              "end": "2025-06-12",
+              "market": 0.09826235431226826,
+              "momentum": 0.17070726853077045,
+              "gap": 0.07244491421850219,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_short": {
+              "end": "2025-05-08",
+              "market": 0.1370583717671221,
+              "momentum": 0.19162821962002985,
+              "gap": 0.05456984785290775,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_long": {
+              "end": "2025-07-10",
+              "market": 0.2634455711466337,
+              "momentum": 0.36259727201658754,
+              "gap": 0.09915170086995384,
+              "catchup_after_window_if_lagging": null
+            }
+          },
+          {
+            "peak": "2026-10-06",
+            "signal": "2026-11-20",
+            "low": "2026-11-20",
+            "deepest": -0.11262221838160369,
+            "recovered": null,
+            "signal_short": null,
+            "signal_long": null,
+            "low_short": null,
+            "low_long": null
+          }
+        ],
+        "excluded_unavailable_momentum_at_signal": [
+          "2011-08-04",
+          "2015-08-24"
+        ],
+        "groups": {
+          "signal_all": {
+            "n": 5,
+            "lagged": 0,
+            "median_gap": 0.03179106462862413,
+            "worst_gap": 0.019849903619043707
+          },
+          "signal_fast": {
+            "n": 0,
+            "lagged": 0,
+            "median_gap": null,
+            "worst_gap": null
+          },
+          "signal_other": {
+            "n": 5,
+            "lagged": 0,
+            "median_gap": 0.03179106462862413,
+            "worst_gap": 0.019849903619043707
+          },
+          "low_all": {
+            "n": 5,
+            "lagged": 1,
+            "median_gap": 0.03179106462862413,
+            "worst_gap": -0.021245615121685324
+          },
+          "low_fast": {
+            "n": 4,
+            "lagged": 1,
+            "median_gap": 0.02828657606594176,
+            "worst_gap": -0.021245615121685324
+          },
+          "low_other": {
+            "n": 1,
+            "lagged": 0,
+            "median_gap": 0.03179106462862413,
+            "worst_gap": 0.03179106462862413
+          }
+        }
+      },
+      "15": {
+        "events": [
+          {
+            "peak": "2018-09-20",
+            "signal": "2018-12-20",
+            "low": "2018-12-24",
+            "deepest": -0.1947676925013171,
+            "recovered": "2019-04-12",
+            "signal_short": {
+              "end": "2019-01-23",
+              "market": 0.07254637116965901,
+              "momentum": 0.09145666628590687,
+              "gap": 0.018910295116247866,
+              "catchup_after_window_if_lagging": null
+            },
+            "signal_long": {
+              "end": "2019-03-25",
+              "market": 0.14191175378583476,
+              "momentum": 0.18680977424860412,
+              "gap": 0.04489802046276936,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_short": {
+              "end": "2019-01-25",
+              "market": 0.1360022719131304,
+              "momentum": 0.1669867503359379,
+              "gap": 0.030984478422807493,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_long": {
+              "end": "2019-03-27",
+              "market": 0.20112536090952604,
+              "momentum": 0.24856908934340693,
+              "gap": 0.047443728433880894,
+              "catchup_after_window_if_lagging": null
+            }
+          },
+          {
+            "peak": "2020-02-19",
+            "signal": "2020-03-09",
+            "low": "2020-03-23",
+            "deepest": -0.3399299040011715,
+            "recovered": "2020-08-10",
+            "signal_short": {
+              "end": "2020-04-07",
+              "market": -0.028979984818210958,
+              "momentum": -0.03750848260138895,
+              "gap": -0.00852849778317799,
+              "catchup_after_window_if_lagging": "2020-05-13"
+            },
+            "signal_long": {
+              "end": "2020-06-08",
+              "market": 0.18426490719104516,
+              "momentum": 0.14265118591472636,
+              "gap": -0.041613721276318794,
+              "catchup_after_window_if_lagging": "2020-06-30"
+            },
+            "low_short": {
+              "end": "2020-04-22",
+              "market": 0.25554388723208543,
+              "momentum": 0.2686994470769164,
+              "gap": 0.013155559844830966,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_long": {
+              "end": "2020-06-22",
+              "market": 0.4043174182561191,
+              "momentum": 0.41344684195412174,
+              "gap": 0.009129423698002626,
+              "catchup_after_window_if_lagging": null
+            }
+          },
+          {
+            "peak": "2022-01-03",
+            "signal": "2022-05-09",
+            "low": "2022-10-12",
+            "deepest": -0.24520711231408165,
+            "recovered": "2023-12-13",
+            "signal_short": {
+              "end": "2022-06-08",
+              "market": 0.03304165311496865,
+              "momentum": 0.04612694117029248,
+              "gap": 0.01308528805532383,
+              "catchup_after_window_if_lagging": null
+            },
+            "signal_long": {
+              "end": "2022-08-09",
+              "market": 0.037686439308485475,
+              "momentum": 0.01922794329097499,
+              "gap": -0.018458496017510484,
+              "catchup_after_window_if_lagging": "2022-08-26"
+            },
+            "low_short": {
+              "end": "2022-11-10",
+              "market": 0.10697700957196687,
+              "momentum": 0.10881954115030434,
+              "gap": 0.0018425315783374696,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_long": {
+              "end": "2023-01-12",
+              "market": 0.11877964801133278,
+              "momentum": 0.09753403288964746,
+              "gap": -0.021245615121685324,
+              "catchup_after_window_if_lagging": "2024-02-02"
+            }
+          },
+          {
+            "peak": "2025-02-19",
+            "signal": "2025-04-04",
+            "low": "2025-04-08",
+            "deepest": -0.1868939466978249,
+            "recovered": "2025-06-26",
+            "signal_short": {
+              "end": "2025-05-06",
+              "market": 0.10323949065158633,
+              "momentum": 0.17298346752949412,
+              "gap": 0.06974397687790779,
+              "catchup_after_window_if_lagging": null
+            },
+            "signal_long": {
+              "end": "2025-07-08",
+              "market": 0.2287130949834213,
+              "momentum": 0.3539840938084675,
+              "gap": 0.12527099882504622,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_short": {
+              "end": "2025-05-08",
+              "market": 0.1370583717671221,
+              "momentum": 0.19162821962002985,
+              "gap": 0.05456984785290775,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_long": {
+              "end": "2025-07-10",
+              "market": 0.2634455711466337,
+              "momentum": 0.36259727201658754,
+              "gap": 0.09915170086995384,
+              "catchup_after_window_if_lagging": null
+            }
+          }
+        ],
+        "excluded_unavailable_momentum_at_signal": [
+          "2011-08-08"
+        ],
+        "groups": {
+          "signal_all": {
+            "n": 4,
+            "lagged": 2,
+            "median_gap": 0.013219762222629439,
+            "worst_gap": -0.041613721276318794
+          },
+          "signal_fast": {
+            "n": 3,
+            "lagged": 1,
+            "median_gap": 0.04489802046276936,
+            "worst_gap": -0.041613721276318794
+          },
+          "signal_other": {
+            "n": 1,
+            "lagged": 1,
+            "median_gap": -0.018458496017510484,
+            "worst_gap": -0.018458496017510484
+          },
+          "low_all": {
+            "n": 4,
+            "lagged": 1,
+            "median_gap": 0.02828657606594176,
+            "worst_gap": -0.021245615121685324
+          },
+          "low_fast": {
+            "n": 4,
+            "lagged": 1,
+            "median_gap": 0.02828657606594176,
+            "worst_gap": -0.021245615121685324
+          },
+          "low_other": {
+            "n": 0,
+            "lagged": 0,
+            "median_gap": null,
+            "worst_gap": null
+          }
+        }
+      },
+      "20": {
+        "events": [
+          {
+            "peak": "2020-02-19",
+            "signal": "2020-03-12",
+            "low": "2020-03-23",
+            "deepest": -0.3399299040011715,
+            "recovered": "2020-08-10",
+            "signal_short": {
+              "end": "2020-04-13",
+              "market": 0.11793537045051306,
+              "momentum": 0.09950422372646428,
+              "gap": -0.018431146724048775,
+              "catchup_after_window_if_lagging": "2020-07-09"
+            },
+            "signal_long": {
+              "end": "2020-06-11",
+              "market": 0.22006390609542614,
+              "momentum": 0.20455917759945463,
+              "gap": -0.01550472849597151,
+              "catchup_after_window_if_lagging": "2020-07-09"
+            },
+            "low_short": {
+              "end": "2020-04-22",
+              "market": 0.25554388723208543,
+              "momentum": 0.2686994470769164,
+              "gap": 0.013155559844830966,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_long": {
+              "end": "2020-06-22",
+              "market": 0.4043174182561191,
+              "momentum": 0.41344684195412174,
+              "gap": 0.009129423698002626,
+              "catchup_after_window_if_lagging": null
+            }
+          },
+          {
+            "peak": "2022-01-03",
+            "signal": "2022-06-13",
+            "low": "2022-10-12",
+            "deepest": -0.24520711231408165,
+            "recovered": "2023-12-13",
+            "signal_short": {
+              "end": "2022-07-14",
+              "market": 0.012784438492283057,
+              "momentum": -0.02117864965862304,
+              "gap": -0.033963088150906096,
+              "catchup_after_window_if_lagging": "2022-09-29"
+            },
+            "signal_long": {
+              "end": "2022-09-13",
+              "market": 0.053419594060836406,
+              "momentum": 0.029404060353972916,
+              "gap": -0.02401553370686349,
+              "catchup_after_window_if_lagging": "2022-09-29"
+            },
+            "low_short": {
+              "end": "2022-11-10",
+              "market": 0.10697700957196687,
+              "momentum": 0.10881954115030434,
+              "gap": 0.0018425315783374696,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_long": {
+              "end": "2023-01-12",
+              "market": 0.11877964801133278,
+              "momentum": 0.09753403288964746,
+              "gap": -0.021245615121685324,
+              "catchup_after_window_if_lagging": "2024-02-02"
+            }
+          }
+        ],
+        "excluded_unavailable_momentum_at_signal": [],
+        "groups": {
+          "signal_all": {
+            "n": 2,
+            "lagged": 2,
+            "median_gap": -0.0197601311014175,
+            "worst_gap": -0.02401553370686349
+          },
+          "signal_fast": {
+            "n": 1,
+            "lagged": 1,
+            "median_gap": -0.01550472849597151,
+            "worst_gap": -0.01550472849597151
+          },
+          "signal_other": {
+            "n": 1,
+            "lagged": 1,
+            "median_gap": -0.02401553370686349,
+            "worst_gap": -0.02401553370686349
+          },
+          "low_all": {
+            "n": 2,
+            "lagged": 1,
+            "median_gap": -0.006058095711841349,
+            "worst_gap": -0.021245615121685324
+          },
+          "low_fast": {
+            "n": 2,
+            "lagged": 1,
+            "median_gap": -0.006058095711841349,
+            "worst_gap": -0.021245615121685324
+          },
+          "low_other": {
+            "n": 0,
+            "lagged": 0,
+            "median_gap": null,
+            "worst_gap": null
+          }
+        }
+      }
+    },
+    "academic_monthly": {
+      "10": {
+        "events": [
+          {
+            "peak": "1998-06",
+            "signal": "1998-08",
+            "low": "1998-08",
+            "deepest": -0.15278583370669852,
+            "recovered": "1998-11",
+            "signal_short": {
+              "end": "1998-09",
+              "market": 0.063640163141087,
+              "momentum": 0.06400000000000006,
+              "gap": 0.00035983685891305406,
+              "catchup_after_window_if_lagging": null
+            },
+            "signal_long": {
+              "end": "1998-11",
+              "market": 0.21390839876402,
+              "momentum": 0.2099898120799999,
+              "gap": -0.00391858668402012,
+              "catchup_after_window_if_lagging": "1998-12"
+            },
+            "low_short": {
+              "end": "1998-09",
+              "market": 0.063640163141087,
+              "momentum": 0.06400000000000006,
+              "gap": 0.00035983685891305406,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_long": {
+              "end": "1998-11",
+              "market": 0.21390839876402,
+              "momentum": 0.2099898120799999,
+              "gap": -0.00391858668402012,
+              "catchup_after_window_if_lagging": "1998-12"
+            }
+          },
+          {
+            "peak": "2000-08",
+            "signal": "2000-11",
+            "low": "2002-09",
+            "deepest": -0.4472657143845792,
+            "recovered": "2006-11",
+            "signal_short": {
+              "end": "2000-12",
+              "market": -0.005226514345505584,
+              "momentum": 0.036699999999999955,
+              "gap": 0.04192651434550554,
+              "catchup_after_window_if_lagging": null
+            },
+            "signal_long": {
+              "end": "2001-02",
+              "market": -0.06010688420133237,
+              "momentum": -0.05210843898500006,
+              "gap": 0.007998445216332306,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_short": {
+              "end": "2002-10",
+              "market": 0.08228349174086147,
+              "momentum": 0.04380000000000006,
+              "gap": -0.03848349174086141,
+              "catchup_after_window_if_lagging": "2005-08"
+            },
+            "low_long": {
+              "end": "2002-12",
+              "market": 0.08403925601580409,
+              "momentum": 0.01856813909599997,
+              "gap": -0.06547111691980412,
+              "catchup_after_window_if_lagging": "2005-08"
+            }
+          },
+          {
+            "peak": "2007-10",
+            "signal": "2008-01",
+            "low": "2009-02",
+            "deepest": -0.5078481520712961,
+            "recovered": "2012-03",
+            "signal_short": {
+              "end": "2008-02",
+              "market": -0.0258424986621546,
+              "momentum": -0.007900000000000018,
+              "gap": 0.017942498662154582,
+              "catchup_after_window_if_lagging": null
+            },
+            "signal_long": {
+              "end": "2008-04",
+              "market": 0.011461696348881834,
+              "momentum": 0.05698524483200007,
+              "gap": 0.04552354848311824,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_short": {
+              "end": "2009-03",
+              "market": 0.08331029173395055,
+              "momentum": 0.06010000000000004,
+              "gap": -0.023210291733950505,
+              "catchup_after_window_if_lagging": "2018-08"
+            },
+            "low_long": {
+              "end": "2009-05",
+              "market": 0.26054755066321156,
+              "momentum": 0.11832705259999998,
+              "gap": -0.14222049806321158,
+              "catchup_after_window_if_lagging": "2018-08"
+            }
+          },
+          {
+            "peak": "2018-09",
+            "signal": "2018-12",
+            "low": "2018-12",
+            "deepest": -0.13532121733881097,
+            "recovered": "2019-04",
+            "signal_short": {
+              "end": "2019-01",
+              "market": 0.08006563304159209,
+              "momentum": 0.07529999999999992,
+              "gap": -0.0047656330415921655,
+              "catchup_after_window_if_lagging": "2019-02"
+            },
+            "signal_long": {
+              "end": "2019-03",
+              "market": 0.13526066193120068,
+              "momentum": 0.14693922801499992,
+              "gap": 0.011678566083799247,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_short": {
+              "end": "2019-01",
+              "market": 0.08006563304159209,
+              "momentum": 0.07529999999999992,
+              "gap": -0.0047656330415921655,
+              "catchup_after_window_if_lagging": "2019-02"
+            },
+            "low_long": {
+              "end": "2019-03",
+              "market": 0.13526066193120068,
+              "momentum": 0.14693922801499992,
+              "gap": 0.011678566083799247,
+              "catchup_after_window_if_lagging": null
+            }
+          },
+          {
+            "peak": "2019-12",
+            "signal": "2020-03",
+            "low": "2020-03",
+            "deepest": -0.19447681130010763,
+            "recovered": "2020-07",
+            "signal_short": {
+              "end": "2020-04",
+              "market": 0.1269834817677289,
+              "momentum": 0.12739999999999996,
+              "gap": 0.0004165182322710681,
+              "catchup_after_window_if_lagging": null
+            },
+            "signal_long": {
+              "end": "2020-06",
+              "market": 0.20161734956154498,
+              "momentum": 0.23221690337599998,
+              "gap": 0.030599553814455005,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_short": {
+              "end": "2020-04",
+              "market": 0.1269834817677289,
+              "momentum": 0.12739999999999996,
+              "gap": 0.0004165182322710681,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_long": {
+              "end": "2020-06",
+              "market": 0.20161734956154498,
+              "momentum": 0.23221690337599998,
+              "gap": 0.030599553814455005,
+              "catchup_after_window_if_lagging": null
+            }
+          },
+          {
+            "peak": "2021-12",
+            "signal": "2022-04",
+            "low": "2022-09",
+            "deepest": -0.23927174343355284,
+            "recovered": "2023-12",
+            "signal_short": {
+              "end": "2022-05",
+              "market": 0.0022572324509637642,
+              "momentum": -0.0039000000000000146,
+              "gap": -0.006157232450963779,
+              "catchup_after_window_if_lagging": "2022-06"
+            },
+            "signal_long": {
+              "end": "2022-07",
+              "market": 0.004295358130607774,
+              "momentum": 0.0024359032309999584,
+              "gap": -0.0018594548996078153,
+              "catchup_after_window_if_lagging": "2022-08"
+            },
+            "low_short": {
+              "end": "2022-10",
+              "market": 0.08127552250407799,
+              "momentum": 0.09919999999999995,
+              "gap": 0.017924477495921964,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_long": {
+              "end": "2022-12",
+              "market": 0.07560946923090284,
+              "momentum": 0.09285329614399984,
+              "gap": 0.017243826913097005,
+              "catchup_after_window_if_lagging": null
+            }
+          }
+        ],
+        "excluded_unavailable_momentum_at_signal": [],
+        "groups": {
+          "signal_all": {
+            "n": 6,
+            "lagged": 2,
+            "median_gap": 0.009838505650065776,
+            "worst_gap": -0.00391858668402012
+          },
+          "signal_fast": {
+            "n": 3,
+            "lagged": 1,
+            "median_gap": 0.011678566083799247,
+            "worst_gap": -0.00391858668402012
+          },
+          "signal_other": {
+            "n": 3,
+            "lagged": 1,
+            "median_gap": 0.007998445216332306,
+            "worst_gap": -0.0018594548996078153
+          },
+          "low_all": {
+            "n": 6,
+            "lagged": 3,
+            "median_gap": 0.0038799896998895633,
+            "worst_gap": -0.14222049806321158
+          },
+          "low_fast": {
+            "n": 4,
+            "lagged": 2,
+            "median_gap": 0.0038799896998895633,
+            "worst_gap": -0.14222049806321158
+          },
+          "low_other": {
+            "n": 2,
+            "lagged": 1,
+            "median_gap": -0.024113645003353557,
+            "worst_gap": -0.06547111691980412
+          }
+        }
+      },
+      "15": {
+        "events": [
+          {
+            "peak": "1998-06",
+            "signal": "1998-08",
+            "low": "1998-08",
+            "deepest": -0.15278583370669852,
+            "recovered": "1998-11",
+            "signal_short": {
+              "end": "1998-09",
+              "market": 0.063640163141087,
+              "momentum": 0.06400000000000006,
+              "gap": 0.00035983685891305406,
+              "catchup_after_window_if_lagging": null
+            },
+            "signal_long": {
+              "end": "1998-11",
+              "market": 0.21390839876402,
+              "momentum": 0.2099898120799999,
+              "gap": -0.00391858668402012,
+              "catchup_after_window_if_lagging": "1998-12"
+            },
+            "low_short": {
+              "end": "1998-09",
+              "market": 0.063640163141087,
+              "momentum": 0.06400000000000006,
+              "gap": 0.00035983685891305406,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_long": {
+              "end": "1998-11",
+              "market": 0.21390839876402,
+              "momentum": 0.2099898120799999,
+              "gap": -0.00391858668402012,
+              "catchup_after_window_if_lagging": "1998-12"
+            }
+          },
+          {
+            "peak": "2000-08",
+            "signal": "2001-02",
+            "low": "2002-09",
+            "deepest": -0.4472657143845792,
+            "recovered": "2006-11",
+            "signal_short": {
+              "end": "2001-03",
+              "market": -0.05603758349706456,
+              "momentum": -0.03059999999999996,
+              "gap": 0.025437583497064598,
+              "catchup_after_window_if_lagging": null
+            },
+            "signal_long": {
+              "end": "2001-05",
+              "market": 0.01887146212464197,
+              "momentum": 0.031854719503999984,
+              "gap": 0.012983257379358015,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_short": {
+              "end": "2002-10",
+              "market": 0.08228349174086147,
+              "momentum": 0.04380000000000006,
+              "gap": -0.03848349174086141,
+              "catchup_after_window_if_lagging": "2005-08"
+            },
+            "low_long": {
+              "end": "2002-12",
+              "market": 0.08403925601580409,
+              "momentum": 0.01856813909599997,
+              "gap": -0.06547111691980412,
+              "catchup_after_window_if_lagging": "2005-08"
+            }
+          },
+          {
+            "peak": "2007-10",
+            "signal": "2008-06",
+            "low": "2009-02",
+            "deepest": -0.5078481520712961,
+            "recovered": "2012-03",
+            "signal_short": {
+              "end": "2008-07",
+              "market": -0.008985575295138437,
+              "momentum": -0.03590000000000004,
+              "gap": -0.026914424704861606,
+              "catchup_after_window_if_lagging": "2021-01"
+            },
+            "signal_long": {
+              "end": "2008-09",
+              "market": -0.08844074685870806,
+              "momentum": -0.14654556316500011,
+              "gap": -0.05810481630629205,
+              "catchup_after_window_if_lagging": "2021-01"
+            },
+            "low_short": {
+              "end": "2009-03",
+              "market": 0.08331029173395055,
+              "momentum": 0.06010000000000004,
+              "gap": -0.023210291733950505,
+              "catchup_after_window_if_lagging": "2018-08"
+            },
+            "low_long": {
+              "end": "2009-05",
+              "market": 0.26054755066321156,
+              "momentum": 0.11832705259999998,
+              "gap": -0.14222049806321158,
+              "catchup_after_window_if_lagging": "2018-08"
+            }
+          },
+          {
+            "peak": "2019-12",
+            "signal": "2020-03",
+            "low": "2020-03",
+            "deepest": -0.19447681130010763,
+            "recovered": "2020-07",
+            "signal_short": {
+              "end": "2020-04",
+              "market": 0.1269834817677289,
+              "momentum": 0.12739999999999996,
+              "gap": 0.0004165182322710681,
+              "catchup_after_window_if_lagging": null
+            },
+            "signal_long": {
+              "end": "2020-06",
+              "market": 0.20161734956154498,
+              "momentum": 0.23221690337599998,
+              "gap": 0.030599553814455005,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_short": {
+              "end": "2020-04",
+              "market": 0.1269834817677289,
+              "momentum": 0.12739999999999996,
+              "gap": 0.0004165182322710681,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_long": {
+              "end": "2020-06",
+              "market": 0.20161734956154498,
+              "momentum": 0.23221690337599998,
+              "gap": 0.030599553814455005,
+              "catchup_after_window_if_lagging": null
+            }
+          },
+          {
+            "peak": "2021-12",
+            "signal": "2022-06",
+            "low": "2022-09",
+            "deepest": -0.23927174343355284,
+            "recovered": "2023-12",
+            "signal_short": {
+              "end": "2022-07",
+              "market": 0.09208759118592336,
+              "momentum": 0.08689999999999998,
+              "gap": -0.005187591185923379,
+              "catchup_after_window_if_lagging": "2022-08"
+            },
+            "signal_long": {
+              "end": "2022-09",
+              "market": -0.049311427523547335,
+              "momentum": -0.009816655255000084,
+              "gap": 0.03949477226854725,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_short": {
+              "end": "2022-10",
+              "market": 0.08127552250407799,
+              "momentum": 0.09919999999999995,
+              "gap": 0.017924477495921964,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_long": {
+              "end": "2022-12",
+              "market": 0.07560946923090284,
+              "momentum": 0.09285329614399984,
+              "gap": 0.017243826913097005,
+              "catchup_after_window_if_lagging": null
+            }
+          }
+        ],
+        "excluded_unavailable_momentum_at_signal": [],
+        "groups": {
+          "signal_all": {
+            "n": 5,
+            "lagged": 2,
+            "median_gap": 0.012983257379358015,
+            "worst_gap": -0.05810481630629205
+          },
+          "signal_fast": {
+            "n": 2,
+            "lagged": 1,
+            "median_gap": 0.013340483565217442,
+            "worst_gap": -0.00391858668402012
+          },
+          "signal_other": {
+            "n": 3,
+            "lagged": 1,
+            "median_gap": 0.012983257379358015,
+            "worst_gap": -0.05810481630629205
+          },
+          "low_all": {
+            "n": 5,
+            "lagged": 3,
+            "median_gap": -0.00391858668402012,
+            "worst_gap": -0.14222049806321158
+          },
+          "low_fast": {
+            "n": 3,
+            "lagged": 2,
+            "median_gap": -0.00391858668402012,
+            "worst_gap": -0.14222049806321158
+          },
+          "low_other": {
+            "n": 2,
+            "lagged": 1,
+            "median_gap": -0.024113645003353557,
+            "worst_gap": -0.06547111691980412
+          }
+        }
+      },
+      "20": {
+        "events": [
+          {
+            "peak": "2000-08",
+            "signal": "2001-03",
+            "low": "2002-09",
+            "deepest": -0.4472657143845792,
+            "recovered": "2006-11",
+            "signal_short": {
+              "end": "2001-04",
+              "market": 0.08544090631531187,
+              "momentum": 0.04079999999999995,
+              "gap": -0.04464090631531192,
+              "catchup_after_window_if_lagging": "2001-07"
+            },
+            "signal_long": {
+              "end": "2001-06",
+              "market": 0.05363542467270821,
+              "momentum": 0.04249898110399997,
+              "gap": -0.011136443568708243,
+              "catchup_after_window_if_lagging": "2001-07"
+            },
+            "low_short": {
+              "end": "2002-10",
+              "market": 0.08228349174086147,
+              "momentum": 0.04380000000000006,
+              "gap": -0.03848349174086141,
+              "catchup_after_window_if_lagging": "2005-08"
+            },
+            "low_long": {
+              "end": "2002-12",
+              "market": 0.08403925601580409,
+              "momentum": 0.01856813909599997,
+              "gap": -0.06547111691980412,
+              "catchup_after_window_if_lagging": "2005-08"
+            }
+          },
+          {
+            "peak": "2007-10",
+            "signal": "2008-09",
+            "low": "2009-02",
+            "deepest": -0.5078481520712961,
+            "recovered": "2012-03",
+            "signal_short": {
+              "end": "2008-10",
+              "market": -0.16518672022573622,
+              "momentum": -0.14739999999999986,
+              "gap": 0.017786720225736352,
+              "catchup_after_window_if_lagging": null
+            },
+            "signal_long": {
+              "end": "2008-12",
+              "market": -0.2156860136152946,
+              "momentum": -0.2104848118599999,
+              "gap": 0.005201201755294704,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_short": {
+              "end": "2009-03",
+              "market": 0.08331029173395055,
+              "momentum": 0.06010000000000004,
+              "gap": -0.023210291733950505,
+              "catchup_after_window_if_lagging": "2018-08"
+            },
+            "low_long": {
+              "end": "2009-05",
+              "market": 0.26054755066321156,
+              "momentum": 0.11832705259999998,
+              "gap": -0.14222049806321158,
+              "catchup_after_window_if_lagging": "2018-08"
+            }
+          },
+          {
+            "peak": "2021-12",
+            "signal": "2022-09",
+            "low": "2022-09",
+            "deepest": -0.23927174343355284,
+            "recovered": "2023-12",
+            "signal_short": {
+              "end": "2022-10",
+              "market": 0.08127552250407799,
+              "momentum": 0.09919999999999995,
+              "gap": 0.017924477495921964,
+              "catchup_after_window_if_lagging": null
+            },
+            "signal_long": {
+              "end": "2022-12",
+              "market": 0.07560946923090284,
+              "momentum": 0.09285329614399984,
+              "gap": 0.017243826913097005,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_short": {
+              "end": "2022-10",
+              "market": 0.08127552250407799,
+              "momentum": 0.09919999999999995,
+              "gap": 0.017924477495921964,
+              "catchup_after_window_if_lagging": null
+            },
+            "low_long": {
+              "end": "2022-12",
+              "market": 0.07560946923090284,
+              "momentum": 0.09285329614399984,
+              "gap": 0.017243826913097005,
+              "catchup_after_window_if_lagging": null
+            }
+          }
+        ],
+        "excluded_unavailable_momentum_at_signal": [],
+        "groups": {
+          "signal_all": {
+            "n": 3,
+            "lagged": 1,
+            "median_gap": 0.005201201755294704,
+            "worst_gap": -0.011136443568708243
+          },
+          "signal_fast": {
+            "n": 0,
+            "lagged": 0,
+            "median_gap": null,
+            "worst_gap": null
+          },
+          "signal_other": {
+            "n": 3,
+            "lagged": 1,
+            "median_gap": 0.005201201755294704,
+            "worst_gap": -0.011136443568708243
+          },
+          "low_all": {
+            "n": 3,
+            "lagged": 2,
+            "median_gap": -0.06547111691980412,
+            "worst_gap": -0.14222049806321158
+          },
+          "low_fast": {
+            "n": 1,
+            "lagged": 1,
+            "median_gap": -0.14222049806321158,
+            "worst_gap": -0.14222049806321158
+          },
+          "low_other": {
+            "n": 2,
+            "lagged": 1,
+            "median_gap": -0.024113645003353557,
+            "worst_gap": -0.06547111691980412
+          }
+        }
+      }
+    }
+  }
+}
