@@ -1,0 +1,30 @@
+# Equity Index Research
+
+**English** · [简体中文](README.md)
+
+How much of a portfolio's historical return came from the market it held, the style it tilted toward, or the choice to rebalance? These studies compare portfolios over common trading dates using total returns. They distinguish actual fund histories from index and academic proxies.
+
+## Start with a comparison
+
+In the published 2,800-trading-day sample ending November 30, 2026, an initial $10,000 split equally between SCHD and SPMO grew to $49,149 with annual rebalancing and $48,636 if left alone. VOO reached $43,768. The $513 gap between the first two portfolios measures the effect of rebalancing in that sample. The comparison with VOO also changes the holdings. Across the ten complete calendar years 2016–2025, the rebalanced pair and VOO returned 14.90% and 14.80% annualized. The result depends on the window. [Published study and tables, Chinese](finance/research/long-term-index-portfolios/README.md) · [Machine-readable results](finance/research/long-term-index-portfolios/results.json)
+
+| Research question | What to inspect |
+| --- | --- |
+| How do ten published strategies compare on the same dates? | [Portfolio definitions](finance/research/long-term-index-portfolios/portfolios.json) and [comparison results](finance/research/long-term-index-portfolios/results.json) |
+| Does recent leadership persist across 10-, 20- and 30-year windows? | [Horizon results](finance/research/long-term-index-portfolios/horizon-results.json) and [source/proxy discussion, Chinese](finance/research/long-term-index-portfolios/horizons-zh.md) |
+| How much does a dividend or momentum sleeve change a VOO portfolio? | [Style allocations](finance/research/long-term-index-portfolios/style-sleeve-results.json) |
+| How do U.S. large caps compare with the total U.S. market and global equities? | [U.S. comparison](finance/research/long-term-index-portfolios/us-core-results.json) and [global comparison](finance/research/long-term-index-portfolios/global-core-results.json) |
+| Which factor exposures explain SCHD and SPMO returns? | [Attribution results under two benchmarks](finance/research/long-term-index-portfolios/attribution-results.json) |
+| How did momentum behave after sharp market falls? | [Rebound event study](finance/research/long-term-index-portfolios/rebound-results.json) |
+| How did starting CAPE relate to subsequent ten-year real returns? | [Valuation results](finance/research/long-term-index-portfolios/cape-results.json). The 34 completed observations with starting CAPE at least 35 cluster in 1998–2001. |
+
+ETF studies generally end November 30, 2026. The academic-factor and Shiller valuation inputs end in September 2026. Overlapping windows share trading days. Read their counts alongside sample dates before drawing conclusions.
+
+## Reproduce a study
+
+Inspect the published JSON directly, or use Python 3.12 to rebuild from upstream inputs. The English guide covers dependencies, cache locations, input fingerprints and the commands for the ETF, factor and valuation studies. [Reproduction guide](REPRODUCE.en.md)
+
+## Related tools and research
+
+- [S&P 500 timing research](https://github.com/KAMCHIU-LAB/sp500-timing-research/blob/main/README.en.md) tests historical credit-stress alerts against buy-and-hold and shows how much the 2008 episode contributed.
+- [Equity Market Monitor](https://github.com/KAMCHIU-LAB/equity-market-monitor) provides terminal reports and data-quality checks for individual markets and securities.

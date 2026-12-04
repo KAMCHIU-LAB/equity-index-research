@@ -1,4 +1,7 @@
 # 美股与全球指数投资研究
+
+[English](README.en.md) · **简体中文**
+
 *U.S. and Global Equity Index Research*
 
 围绕长期指数投资的可复算研究。用同窗总回报比较市场和策略，用长期样本检验近期领先能否复现，再用因子和事件研究解释差异。
@@ -26,4 +29,4 @@ ETF 研究主要截至 2026 年 11 月 30 日。学术因子和 Shiller 估值�
 
 ## 市场监测工具
 
-[Stock Monitor](https://github.com/KAMCHIU-LAB/Stock_Monitor)读取并分析市场数据，提供终端报告和数据质量检查。适合查行情与诊断数据，历史策略结论见上面的研究报告。
+[Stock Monitor](https://github.com/KAMCHIU-LAB/equity-market-monitor)读取并分析市场数据，提供终端报告和数据质量检查。适合查行情与诊断数据，历史策略结论见上面的研究报告。
