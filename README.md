@@ -33,6 +33,7 @@ flowchart LR
 | 研究问题 | 报告 |
 |---|---|
 | 十种公开指数投资策略，同一时期结果如何？ | [十种长期指数策略](finance/research/long-term-index-portfolios/README.md) |
+| 人民币工资定投、十年支出与约 30% 回撤如何一起考虑？ | [人民币定投决策报告](finance/research/long-term-index-portfolios/cny-payroll-investing-zh.md) · [English report](finance/research/long-term-index-portfolios/cny-payroll-investing-en.md)
 | 十年、二十年、三十年，结果对起点和数据口径有多敏感？ | [长期期限核验](finance/research/long-term-index-portfolios/horizons-zh.md) |
 | VOO 做核心，配多少 SCHD、SPMO 会改变结果？ | [宽基与风格仓](finance/research/long-term-index-portfolios/style-sleeve-zh.md) |
 | VOO 还是 VTI？ | [美国底仓对比](finance/research/long-term-index-portfolios/us-core-zh.md) |
