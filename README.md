@@ -8,6 +8,26 @@
 
 Reproducible research on long-term index investing, covering portfolio design, U.S. versus global equity exposure, valuation, and factor behavior. Reports are in Chinese and include Python scripts and machine-readable results.
 
+## 架构与调用链
+
+```mermaid
+flowchart LR
+    A[本地 ETF 与指数行情] --> B[组合回测、持有期与全球配置]
+    A --> C[因子归因]
+    D[French 因子档案] --> C
+    E[Shiller 工作簿] --> F[CAPE 与实际收益研究]
+    B --> G[研究结果 JSON]
+    C --> G
+    F --> G
+    G --> H[发布报告与图表]
+    A --> I[verify.py 独立复算 ETF 比较]
+    J[已发布 ETF 结果] --> I
+```
+
+复现时从仓库根目录运行对应的 Python 3.12 研究脚本。持有期研究、全球配置和因子归因复用回测模块的行情或组合函数。缺少 ETF 缓存时，回测调用 `curl` 获取行情。因子归因依赖 NumPy 和 SciPy，CAPE 工作簿依赖 xlrd，重新生成图表使用 Matplotlib。 [运行命令](REPRODUCE.md) · [组合回测](finance/research/long-term-index-portfolios/backtest.py) · [因子归因](finance/research/long-term-index-portfolios/attribution.py) · [估值研究](finance/research/long-term-index-portfolios/cape_study.py) · [ETF 核验](finance/research/long-term-index-portfolios/verify.py)
+
+仓库随附报告、图表、衍生结果和原始输入的 SHA-256 指纹。供应商原始文件保存在本地 `raw/`，下载后可先核对指纹，确认是否匹配发表时的快照。 [研究索引](finance/research/long-term-index-portfolios/README.md)
+
 ## 长期配置与收益来源
 
 | 研究问题 | 报告 |

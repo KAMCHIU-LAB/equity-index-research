@@ -4,6 +4,26 @@
 
 How much of a portfolio's historical return came from the market it held, the style it tilted toward, or the choice to rebalance? These studies compare portfolios over common trading dates using total returns. They distinguish actual fund histories from index and academic proxies.
 
+## Architecture and execution
+
+```mermaid
+flowchart LR
+    A[Local ETF and index prices] --> B[Portfolio backtests, horizons and global allocation]
+    A --> C[Factor attribution]
+    D[French factor archives] --> C
+    E[Shiller workbook] --> F[CAPE and real return study]
+    B --> G[Study result JSON]
+    C --> G
+    F --> G
+    G --> H[Published reports and figures]
+    A --> I[verify.py independently replays ETF comparisons]
+    J[Published ETF results] --> I
+```
+
+Run the Python 3.12 study scripts from the repository root. The holding-period study, global allocation and factor attribution reuse price or portfolio functions from the backtest module. The backtest calls `curl` when ETF prices are missing from the cache. Factor attribution uses NumPy and SciPy, the CAPE workbook uses xlrd, and chart regeneration uses Matplotlib. [Replay commands](REPRODUCE.en.md) · [Portfolio backtest](finance/research/long-term-index-portfolios/backtest.py) · [Factor attribution](finance/research/long-term-index-portfolios/attribution.py) · [Valuation study](finance/research/long-term-index-portfolios/cape_study.py) · [ETF verifier](finance/research/long-term-index-portfolios/verify.py)
+
+The repository includes reports, figures, derived results and SHA-256 fingerprints of the original inputs. Vendor files live in a local `raw/` directory. Compare fingerprints to determine whether a download matches the published snapshot. [Study index](finance/research/long-term-index-portfolios/README.md)
+
 ## Start with a comparison
 
 In the published 2,800-trading-day sample ending November 30, 2026, an initial $10,000 split equally between SCHD and SPMO grew to $49,149 with annual rebalancing and $48,636 if left alone. VOO reached $43,768. The $513 gap between the first two portfolios measures the effect of rebalancing in that sample. The comparison with VOO also changes the holdings. Across the ten complete calendar years 2016–2025, the rebalanced pair and VOO returned 14.90% and 14.80% annualized. The result depends on the window. [Published study and tables, Chinese](finance/research/long-term-index-portfolios/README.md) · [Machine-readable results](finance/research/long-term-index-portfolios/results.json)
