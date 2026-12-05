@@ -31,6 +31,7 @@ In the published 2,800-trading-day sample ending November 30, 2026, an initial $
 | Research question | What to inspect |
 | --- | --- |
 | How do ten published strategies compare on the same dates? | [Portfolio definitions](finance/research/long-term-index-portfolios/portfolios.json) and [comparison results](finance/research/long-term-index-portfolios/results.json) |
+| How should CNY contributions, ten-year spending, and a drawdown near 30% be balanced? | [English decision report](finance/research/long-term-index-portfolios/cny-payroll-investing-en.md) · [简体中文](finance/research/long-term-index-portfolios/cny-payroll-investing-zh.md)
 | Does recent leadership persist across 10-, 20- and 30-year windows? | [Horizon results](finance/research/long-term-index-portfolios/horizon-results.json) and [source/proxy discussion, Chinese](finance/research/long-term-index-portfolios/horizons-zh.md) |
 | How much does a dividend or momentum sleeve change a VOO portfolio? | [Style allocations](finance/research/long-term-index-portfolios/style-sleeve-results.json) |
 | How do U.S. large caps compare with the total U.S. market and global equities? | [U.S. comparison](finance/research/long-term-index-portfolios/us-core-results.json) and [global comparison](finance/research/long-term-index-portfolios/global-core-results.json) |
