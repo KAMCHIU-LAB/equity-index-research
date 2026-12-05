@@ -6,6 +6,8 @@
 
 [宽基还是风格仓](style-sleeve-zh.md)比较 0% 至 100% 六档风格仓，以及同样拿出 20% 时只配股息、只配动量和各配一半的差别。[下一轮的 20 个投资研究选题](equity-research-menu-zh.md)列出每一题对应的决定、检验方式与资料门槛。
 
+[人民币工资定投决策报告](cny-payroll-investing-zh.md)以 SPY 为人民币入金与出金基准，比较回撤目标、20% 支出安排和硅谷居士三基金方案。[English report](cny-payroll-investing-en.md).
+
 本轮五项专题已完成。先确定持有的股票市场，再评估估值和风格倾斜。
 
 | 投资问题 | 已完成的研究 |
