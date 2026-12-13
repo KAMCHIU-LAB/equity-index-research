@@ -2,7 +2,7 @@
 
 **English** · [简体中文](README.md)
 
-Part of the [KAMCHIU Investment Research Suite](https://github.com/KAMCHIU-LAB/equity-market-monitor/blob/main/docs/PROJECT_SERIES.md). See [Equity Index Research](https://github.com/KAMCHIU-LAB/equity-index-research) for long-horizon allocation and valuation, and [S&P 500 Timing Research](https://github.com/KAMCHIU-LAB/sp500-timing-research) for separate timing-rule tests.
+Part of the [KAMCHIU Investment Research Suite](https://github.com/KAMCHIU-LAB/equity-market-monitor/blob/main/docs/PROJECT_SERIES.md), focused on long-horizon index allocation and valuation. See [S&P 500 Timing Research](https://github.com/KAMCHIU-LAB/sp500-timing-research) for a separate credit-risk timing study and [Equity Market Monitor](https://github.com/KAMCHIU-LAB/equity-market-monitor) for watchlist and market observations.
 
 How much of a portfolio's historical return came from the market it held, the style it tilted toward, or the choice to rebalance? These studies compare portfolios over common trading dates using total returns. They distinguish actual fund histories from index and academic proxies.
 

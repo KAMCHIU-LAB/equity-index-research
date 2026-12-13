@@ -2,7 +2,7 @@
 
 [English](README.en.md) · **简体中文**
 
-本项目属于 [KAMCHIU 投资研究工具系列](https://github.com/KAMCHIU-LAB/equity-market-monitor/blob/main/docs/PROJECT_SERIES.md)。长期指数配置与估值研究见 [美股与全球指数投资研究](https://github.com/KAMCHIU-LAB/equity-index-research)；标普择时规则的独立检验见 [S&P 500 择时研究](https://github.com/KAMCHIU-LAB/sp500-timing-research)。
+本项目属于 [KAMCHIU 投资研究工具系列](https://github.com/KAMCHIU-LAB/equity-market-monitor/blob/main/docs/PROJECT_SERIES.md)，聚焦长期指数配置与估值；配套的标普信用风险择时研究见 [S&P 500 择时研究](https://github.com/KAMCHIU-LAB/sp500-timing-research)，个股与市场观察见 [Equity Market Monitor](https://github.com/KAMCHIU-LAB/equity-market-monitor)。
 
 *U.S. and Global Equity Index Research*
 
