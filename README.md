@@ -2,6 +2,8 @@
 
 [English](README.en.md) · **简体中文**
 
+本项目属于 [KAMCHIU 投资研究工具系列](https://github.com/KAMCHIU-LAB/equity-market-monitor/blob/main/docs/PROJECT_SERIES.md)。长期指数配置与估值研究见 [美股与全球指数投资研究](https://github.com/KAMCHIU-LAB/equity-index-research)；标普择时规则的独立检验见 [S&P 500 择时研究](https://github.com/KAMCHIU-LAB/sp500-timing-research)。
+
 *U.S. and Global Equity Index Research*
 
 围绕长期指数投资的可复算研究。用同窗总回报比较市场和策略，用长期样本检验近期领先能否复现，再用因子和事件研究解释差异。
