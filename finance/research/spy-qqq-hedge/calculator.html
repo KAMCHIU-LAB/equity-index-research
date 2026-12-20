@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SPY / QQQ｜模拟对冲计算器</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#172e37;background:#f6f5f1;font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1020px;margin:0 auto;padding:40px 26px 72px}header,section{border-bottom:1px solid #c3cfce;padding:22px 0}
+h1,h2,h3{line-height:1.4;margin:.4em 0}h1{font-size:clamp(27px,4vw,42px);letter-spacing:-.03em}h2{font-size:23px}h3{font-size:17px}p{margin:10px 0}
+a{color:#03645e;text-underline-offset:4px}nav{display:flex;gap:20px;flex-wrap:wrap;font-size:15px;margin:17px 0 4px}
+.sub,small{color:#4d6569;font-size:14px}.tag{color:#086760;letter-spacing:.09em;font-size:13px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:14px;margin:18px 0}
+.stat{border-left:3px solid #207667;padding-left:14px}.stat b{display:block;font-size:25px;line-height:1.35}
+fieldset{margin:14px 0;padding:14px 18px;border:1px solid #c3cfce;border-radius:8px}
+legend{font-weight:700}label{display:block;font-size:14px;color:#26454c}input,select,button{width:100%;background:white;font:inherit;color:#142e36;border:1px solid #95acab;border-radius:5px;padding:8px 10px;margin-top:3px}button{width:auto;cursor:pointer;font-size:14px}
+input:focus,select:focus{outline:2px solid #187865}#answer{background:#113d40;color:white;padding:18px 22px;border-radius:7px;margin:16px 0}#answer b{font-size:21px;color:#bff6de}#answer p{margin:6px 0}
+.warn{padding:12px 17px;background:#f6ead7;border-left:3px solid #ac641c}.scroll{overflow:auto;margin:14px 0}table{border-collapse:collapse;width:100%;white-space:nowrap;text-align:right;font-size:15px}
+th,td{padding:8px 11px;border-bottom:1px solid #d0d8d6}th{font-size:14px;color:#456369}td:first-child,th:first-child{text-align:left}tr.pick{background:#dbeee8;color:#114e45;font-weight:700}
+ol,ul{padding-left:1.4em}li{margin-bottom:8px}details{margin:12px 0}summary{font-weight:600;cursor:pointer}
+@media(max-width:540px){main{padding:12px 15px 40px}.grid{gap:10px}nav{gap:12px}fieldset{padding:8px 12px}td,th{padding:6px 8px}}
+@media print{body{background:white;font-size:11pt}main{padding:0}nav,button{display:none}.scroll{overflow:visible}table{font-size:10pt}th,td{padding:4px}tr,fieldset,.warn,#answer{break-inside:avoid}#answer{color:black;background:white;border:1px solid #888}#answer b{color:black}}
+</style></head>
+<body><main>
+<header><div class="tag">SPY / QQQ　研究工具　·　离线演算</div>
+<h1>双指数对冲的合约与资金计算器</h1>
+<p>股票目标各半。这里按模拟协议检查名义额度和保费，示例数据并非当前报价。须自行核对合约与账户限制。看跌价差有提前指派与流动性风险。只供研究。</p>
+<p>共同转弱要求两个 ETF 收盘各自低于 20 日 SMA 和 EMA，四条均线都下行。前一日 VIX 不高于 30 且 VXN 不高于 37.5。QQQ 收回两条均线且两条线上行视为恢复。模拟选择距下单至少 21 天的首个周五，同到期 95% / 85% 看跌价差。最迟到期前一交易日退出。</p></header>
+<section id="calc"><h2>整张与资金计算器</h2>
+<p>下方预填一组假设数据，供演算使用。手动填写最新数值，数据只在此页计算，无行情连接、自动提醒或券商下单功能。每组含一张买入看跌和一张卖出看跌。</p>
+<form id="form">
+<fieldset><legend>账户与资金 · 美元</legend><div class="grid">
+<label>年初账户含首次入金<input id="base" type="number" min="0" step="any" value="100000" required></label>
+<label>本年已付开仓成本<input id="spent" type="number" min="0" step="any" value="0" required></label>
+<label>尚未投入的当月月供<input id="cash" type="number" min="0" step="any" value="300" required></label>
+<label>当前 SPY 市值<input id="spy" type="number" min="0" step="any" value="50000" required></label>
+<label>当前 QQQ 市值<input id="qqq" type="number" min="0" step="any" value="50000" required></label>
+<label>已平仓可回投净额（可选）<input id="credit" type="number" min="0" step="any" value="0" required></label></div></fieldset>
+<fieldset><legend>前一收盘信号与下单前报价</legend><div class="grid">
+<label>持仓状态<select id="state"><option value="ready">无仓，本轮允许开仓</option><option value="waiting">已退出，等待 QQQ 恢复</option><option value="open">持有，尚未恢复</option><option value="recovery">持有，QQQ 已恢复</option><option value="due">持有，今天须到期前平仓</option></select></label>
+<label>两只 ETF 均符合双线转弱<select id="weak"><option value="0">否或尚未确认</option><option value="1">是</option></select></label>
+<label>信号日 VIX<input id="vix" type="number" min="0.01" step="any" value="23" required></label>
+<label>信号日 VXN<input id="vxn" type="number" min="0.01" step="any" value="30" required></label>
+<label>信号日 QQQ 收盘价<input id="prev" type="number" min="0.01" step="any" value="650" required></label>
+<label>本次 QQQ 市价<input id="spot" type="number" min="0.01" step="any" value="650" required></label>
+<label>每组净支出总额（已含佣金）<input id="prem" type="number" min="0.01" step="any" value="380" required></label></div>
+<small>若券商报每股价差 3.80 美元，乘以 100 再加双腿费用。这里填整组总额。计算器另对卖股筹资计 0.05% 成本。</small></fieldset>
+<button type="reset">恢复假设数据</button></form>
+<div id="answer" aria-live="polite"><b id="status"></b><p id="budget"></p><p id="size"></p><p id="pay"></p><p id="invest"></p></div>
+<p class="sub">组数取两个上限的较小整数值。名义上限按付款前股票市值的一半除以 100 倍 QQQ 市价。预算上限按剩余预算扣除所需卖股费用再除以一组总成本。成交前须复核价格、张数和额度。组合名义额度 50% 不等于能减少 50% 的亏损。95% 至 85% 这一段价差的到期毛赔付封顶，若覆盖恰好为 50%，对应股票市值约 5%，还要扣除成本并承担两指数走势差异。</p></section>
+</main>
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+const usd = value => value.toLocaleString('en-US',{style:'currency',currency:'USD'});
+const fee = .0005;
+function assess(input) {
+  const {base,spent,cash,spy,qqq,credit,state,weak,vix,vxn,prev,spot,prem}=input;
+  const cap=base*.0075, left=Math.max(0,cap-spent), equity=spy+qqq;
+  const nominal=Math.floor(equity/(200*spot));
+  const affordable=Math.max(0,Math.floor((left-fee*Math.max(0,left-cash)+1e-9)/prem));
+  const maxQty=Math.min(nominal,affordable);
+  let status="",qty=0;
+  if (state==="due") status="到期前退出日，检查整组平仓";
+  else if (state==="recovery") status="QQQ 已恢复，下一交易日整组平仓";
+  else if (state==="open") status="持有保护，检查到期前退出日";
+  else if (state==="waiting") status="等待 QQQ 恢复，本轮不再开仓";
+  else if (!weak) status="暂不启动，两只 ETF 尚未共同确认转弱";
+  else if (vix>30 || vxn>37.5) status="暂不启动，波动率超过上限";
+  else if (!nominal) status="跳过，股票市值不足一组名义额度";
+  else if (!affordable) status="跳过，年度剩余额度不足一组";
+  else {qty=maxQty;status="模拟上限 "+qty+" 组，须复核实际挂牌与报价";}
+  const debit=prem*qty, used=Math.min(debit,cash), sale=(debit-used)/(1-fee);
+  const sellSpy=equity>0?sale*spy/equity:0;
+  return {status,qty,cap,left,nominal,affordable,used,sale,sellSpy,remaining:Math.max(0,left-sale-used),
+    limit:200*spot,high:Math.round(.95*prev),low:Math.round(.85*prev),reinvest:credit/2};
+}
+function refresh() {
+  for (const id of ["budget","size","pay","invest"]) el(id).textContent="";
+  if (!el("form").checkValidity()) {el("status").textContent="请补齐有效的非负金额和正数报价";return;}
+  const values={};
+  for (const field of el("form").querySelectorAll("input")) values[field.id]=field.valueAsNumber;
+  values.state=el("state").value;values.weak=el("weak").value==="1";
+  const a=assess(values);
+  el("status").textContent=a.status;
+  el("budget").textContent="年上限 "+usd(a.cap)+"，尚余 "+usd(a.left)+"。按股票市值最多 "+a.nominal+" 组，按保费最多 "+a.affordable+" 组。";
+  if(values.state==="ready") el("size").textContent="一组要求股票总市值至少 "+usd(a.limit)+"。模型参考行权价为买入 "+a.high+"、卖出 "+a.low+"，须查同到期实际挂牌。";
+  if(a.qty>0) el("pay").textContent="使用月供 "+usd(a.used)+"，减持 SPY 约 "+usd(a.sellSpy)+"、QQQ 约 "+usd(a.sale-a.sellSpy)+"。开仓后年度余额 "+usd(a.remaining)+"。";
+  if(values.credit>0) el("invest").textContent="已平仓净额分给 SPY 和 QQQ 各 "+usd(a.reinvest)+"，再扣 ETF 交易费用。";
+}
+el("form").addEventListener("submit",event=>event.preventDefault());
+el("form").addEventListener("input",refresh);
+el("form").addEventListener("change",refresh);
+el("form").addEventListener("reset",()=>setTimeout(refresh,0));
+refresh();
+</script></body></html>

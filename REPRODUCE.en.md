@@ -4,6 +4,17 @@
 
 The repository includes reports, Python scripts, derived results, figures and SHA-256 fingerprints of the original inputs. Fetch vendor price, index and factor files separately. Keep them in a local `raw/` directory. A later download can contain revisions.
 
+## SPY and QQQ hedge study
+
+Run these commands from the repository root. The first check uses only Python 3.12 and the published tables. The full run also needs pandas, NumPy, SciPy and [the 12 local market inputs](finance/research/spy-qqq-hedge/README.en.md). The simulator reads `HEDGE_INPUTS`, defaulting to `raw/spy-qqq-hedge`. There are no broker credentials or scheduled tasks.
+
+```sh
+study=finance/research/spy-qqq-hedge
+python3.12 "$study/verify.py"
+python3.12 "$study/study.py" --output /tmp/spy-qqq-replay
+python3.12 "$study/verify.py" --compare /tmp/spy-qqq-replay
+```
+
 ## Environment
 
 Run from the repository root with Python 3.12, preferably in a virtual environment. Attribution uses NumPy and SciPy, the CAPE workbook uses xlrd, and chart regeneration uses Matplotlib. The remaining calculations use the standard library. The versions recorded in the original reproduction guide are:

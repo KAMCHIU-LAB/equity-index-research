@@ -4,6 +4,17 @@
 
 公开包包括原始研究报告、Python 脚本、派生结果、图表和原始输入的 SHA-256 指纹。数据提供方的原始行情、指数点位表及因子文件须从上游获取，放在本地 `raw/`。冻结后的上游数据可能修订历史值。用输入指纹判断两次计算是否使用同一快照。
 
+## 标普与纳指各半的对冲实验
+
+在仓库根目录运行。首条核验只需 Python 3.12 标准库和已发布的表格。完整实验另需 pandas、NumPy、SciPy 与[本地 12 份市场输入](finance/research/spy-qqq-hedge/README.md)。数据目录由 `HEDGE_INPUTS` 指定，默认使用 `raw/spy-qqq-hedge`。无需券商凭据，不创建定时任务。
+
+```sh
+study=finance/research/spy-qqq-hedge
+python3.12 "$study/verify.py"
+python3.12 "$study/study.py" --output /tmp/spy-qqq-replay
+python3.12 "$study/verify.py" --compare /tmp/spy-qqq-replay
+```
+
 ## 环境
 
 在仓库根目录使用 Python 3.12。归因用 NumPy 和 SciPy，CAPE 工作簿用 xlrd，重新制图用 Matplotlib。其他计算使用 Python 标准库。以下为本地验证的版本。

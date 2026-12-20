@@ -19,12 +19,19 @@ flowchart LR
     F --> G
     G --> H[Published reports and figures]
     A --> I[verify.py independently replays ETF comparisons]
+    K[Local ETF, breadth, rate and volatility files] --> L[SPY and QQQ simulation]
+    L --> M[Derived trades and experiment tables]
+    M --> N[Offline checks and workload estimates]
     J[Published ETF results] --> I
 ```
 
 Run the Python 3.12 study scripts from the repository root. The holding-period study, global allocation and factor attribution reuse price or portfolio functions from the backtest module. The backtest calls `curl` when ETF prices are missing from the cache. Factor attribution uses NumPy and SciPy, the CAPE workbook uses xlrd, and chart regeneration uses Matplotlib. [Replay commands](REPRODUCE.en.md) · [Portfolio backtest](finance/research/long-term-index-portfolios/backtest.py) · [Factor attribution](finance/research/long-term-index-portfolios/attribution.py) · [Valuation study](finance/research/long-term-index-portfolios/cape_study.py) · [ETF verifier](finance/research/long-term-index-portfolios/verify.py)
 
 The repository includes reports, figures, derived results and SHA-256 fingerprints of the original inputs. Vendor files live in a local `raw/` directory. Compare fingerprints to determine whether a download matches the published snapshot. [Study index](finance/research/long-term-index-portfolios/README.md)
+
+## Featured research project · SPY and QQQ downside protection
+
+[What does a hedge cost in money and time?](finance/research/spy-qqq-hedge/README.en.md) The study tests 88 variants and shows why whole-contract sizing, cash availability and the choice of expiry matter. Across 13 overlapping windows, the selected simulation had a smaller drawdown than regular investing in 12 and a higher annualized return in 7. Prices are modeled. [Check the results offline](finance/research/spy-qqq-hedge/verify.py) · [Monthly activity](finance/research/spy-qqq-hedge/results/activity.csv)
 
 ## Start with a comparison
 
