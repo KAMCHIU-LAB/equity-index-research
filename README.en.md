@@ -1,6 +1,6 @@
 # Equity Index Research
 
-**English** · [简体中文](README.md)
+**English** · [简体中文](README.md) · [Engineering evolution](docs/EVOLUTION.md)
 
 Part of the [KAMCHIU Investment Research Suite](https://github.com/KAMCHIU-LAB/equity-market-monitor/blob/main/docs/PROJECT_SERIES.md), focused on long-horizon index allocation and valuation. See [S&P 500 Timing Research](https://github.com/KAMCHIU-LAB/sp500-timing-research) for a separate credit-risk timing study and [Equity Market Monitor](https://github.com/KAMCHIU-LAB/equity-market-monitor) for watchlist and market observations.
 
