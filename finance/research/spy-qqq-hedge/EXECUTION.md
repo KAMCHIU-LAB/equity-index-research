@@ -35,6 +35,10 @@ flowchart LR
 
 执行时点从旧研究的下一收盘改为收盘前五分钟，是本次对齐的新约定，需要真实报价重新评估。所有模型价格、区间和原始结果保留用于比较。50% 是名义金额上限，实际保护力度随 Delta 而变化。
 
+年度预算默认 0.75%，可用 `compare --annual-budget 0.01` 检验 1% 备选；[297 组预算模型实验](BUDGET.md)显示增加预算的边际收益会下降。
+
+实际 IBKR 对接尚未完成，当前代码验证输入字段、时点、合约和费用规则，未查询用户的 TWS / IB Gateway 或订单预览。期权实时行情使用 watchlist streaming snapshots；实时逐笔 bid/ask API 对期权不可用，快照时间含义须与历史供应商一致。每个订单实际费用需核对券商订单预览和成交回执，包括最低费用、交易场所与卖出监管费用。[IBKR 行情权限](https://www.interactivebrokers.com/docs/market-data/requirements) · [实时行情](https://www.interactivebrokers.com/docs/tws-api/doc/md/streaming-data) · [逐笔限制](https://www.interactivebrokers.com/docs/tws-api/doc/md/live-ticks) · [期权费用](https://portal.interactivebrokers.com/en/pricing/commissions-options.php)
+
 ## 输入与数据来源
 
 使用 Python 3.12、原研究依赖 NumPy、pandas、SciPy。三份输入 CSV 均由用户在私有数据目录准备，报价整理为下述规范。本仓库没有自动连接 IBKR 的采集器，数据来源字段是输入方声明，需要与原始行情和授权凭据核验。不要将原始持牌数据、账号或仓位提交到公共仓库。

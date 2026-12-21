@@ -35,6 +35,10 @@ flowchart LR
 
 Moving execution from the prior study's next close to five minutes before close is a new convention requiring quote-based validation. Original model results stay available for comparison. Notional coverage does not establish actual delta protection.
 
+The budget defaults to 0.75%; use `compare --annual-budget 0.01` to test the alternative. [297 model-priced budget experiments](BUDGET.en.md) show diminishing benefits from higher caps.
+
+Actual IBKR integration is pending. The code validates supplied fields, timestamp, contract and fee rules without reading a user TWS / IB Gateway session or broker preview. Real-time options watchlist streaming consists of snapshots; real-time options tick-by-tick bid/ask data is unavailable. Snapshot semantics must match historical providers. Actual fees require broker previews and fill receipts, including order minimums, venue fees and sell-side charges. [IBKR data requirements](https://www.interactivebrokers.com/docs/market-data/requirements) · [Streaming data](https://www.interactivebrokers.com/docs/tws-api/doc/md/streaming-data) · [Tick-by-tick limitations](https://www.interactivebrokers.com/docs/tws-api/doc/md/live-ticks) · [Options commissions](https://portal.interactivebrokers.com/en/pricing/commissions-options.php)
+
 ## Inputs and provenance
 
 Use Python 3.12 with existing NumPy, pandas and SciPy dependencies. Provide three locally normalized CSVs. No automatic IBKR collection adapter is included; provenance labels are supplied by the input preparer and require verification against licensed originals. Keep licensed data, account identifiers and holdings outside the public repository.

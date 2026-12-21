@@ -95,6 +95,16 @@ class QuoteReplayTest(unittest.TestCase):
         dca,_=replay(self.market,QuoteBook(self.quotes),self.cal,self.start,self.end,self.fees,300000.,1000.,False)
         self.assertEqual(frame.flow.tolist(),dca.flow.tolist())
 
+    def test_annual_budget_parameter(self):
+        book=QuoteBook(self.quotes)
+        a,_=replay(self.market,book,self.cal,self.start,self.end,self.fees,300000.,1000.,True,annual_budget=.01)
+        self.assertAlmostEqual(a.cap.iloc[0],3010.)
+        b,log=replay(self.market,book,self.cal,self.start,self.end,self.fees,300000.,1000.,True,annual_budget=0)
+        self.assertEqual(b.cap.max(),0.)
+        self.assertTrue(log.empty)
+        with self.assertRaises(CoverageError):
+            replay(self.market,book,self.cal,self.start,self.end,self.fees,300000.,1000.,True,annual_budget=1.01)
+
     def test_missing_leg_fails_replay(self):
         self.rows=[r for r in self.rows if not (r["session"]==date.fromisoformat(self.start) and r["right"]=="P" and r["strike"]==self.upper)]
         self.write()

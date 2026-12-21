@@ -37,6 +37,8 @@ The repository includes reports, figures, derived results and SHA-256 fingerprin
 
 The aligned quote path shares contract selection, bid/ask pricing, fees and funding constraints between historical replay and IBKR pre-order review. Synthetic tests have passed; a licensed historical quote replay is pending. [Execution specification and commands](finance/research/spy-qqq-hedge/EXECUTION.en.md)
 
+[Annual hedge budget sensitivity](finance/research/spy-qqq-hedge/BUDGET.en.md) examines 0–3% caps and execution friction, retaining a 0.75% default.
+
 ## Start with a comparison
 
 In the published 2,800-trading-day sample ending November 30, 2026, an initial $10,000 split equally between SCHD and SPMO grew to $49,149 with annual rebalancing and $48,636 if left alone. VOO reached $43,768. The $513 gap between the first two portfolios measures the effect of rebalancing in that sample. The comparison with VOO also changes the holdings. Across the ten complete calendar years 2016–2025, the rebalanced pair and VOO returned 14.90% and 14.80% annualized. The result depends on the window. [Published study and tables, Chinese](finance/research/long-term-index-portfolios/README.md) · [Machine-readable results](finance/research/long-term-index-portfolios/results.json)

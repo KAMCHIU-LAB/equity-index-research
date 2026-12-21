@@ -21,6 +21,8 @@ flowchart LR
 
 [Experiments](study.py) · [Portfolio engine](engine.py) · [Tables](results) · [Offline checks](verify.py) · [Sizing calculator in Chinese](calculator.html) (download and open locally)
 
+[Annual budget sensitivity](BUDGET.en.md) (297 frozen-data experiments; 0.75% default, 1% alternative).
+
 ## Outcomes
 
 Each independent start invests $100,000 at the first open and adds $1,000 each month including the first. Stocks start at equal weights and rebalance at the close on the third Friday of August, moved back for holidays. Annualized time-weighted returns and peak-to-trough drawdowns use daily unit values adjusted for deposits. Final balances include deposits and exclude tax.

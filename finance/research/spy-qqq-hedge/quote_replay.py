@@ -17,6 +17,7 @@ from execution_market import SignalMarket
 from execution_quotes import Calendar, CoverageError, Fees, NY, QuoteBook, finite, opening_plan, proportional_sale, strikes
 
 SYMBOLS = ("SPY", "QQQ")
+DEFAULT_ANNUAL_BUDGET = .0075
 
 
 class Account:
@@ -99,7 +100,11 @@ def planned_fraction(action, dca_remaining):
     return {"first": 1/3, "second": 1/2, "third": 1., "month_end": 1.}[action]
 
 
-def replay(market, book, calendar, start, end, fees, initial, monthly, hedge, cash_only=False, flows=None):
+def replay(market, book, calendar, start, end, fees, initial, monthly, hedge, cash_only=False, flows=None,
+           annual_budget=DEFAULT_ANNUAL_BUDGET):
+    annual_budget = finite(annual_budget, "annual budget fraction")
+    if annual_budget > 1:
+        raise CoverageError("Annual budget must be a fraction between 0 and 1")
     indices = market.period(start, end)
     if len(indices) < 2:
         raise CoverageError("Replay needs at least two sessions")
@@ -138,7 +143,7 @@ def replay(market, book, calendar, start, end, fees, initial, monthly, hedge, ca
             flow = (initial if i == indices.start else 0.) + flows.get(day, 0.)
         account.cash += flow
         if i == indices.start or stamp.year != market.index[i-1].year:
-            budget = (previous+flow)*.0075 if hedge else 0.
+            budget = (previous+flow)*annual_budget if hedge else 0.
             spent = 0.
         actions = groups.get(stamp, [])
         lump = initial if i == indices.start else 0.
@@ -255,7 +260,7 @@ def compare(args, book, calendar, fees):
     sessions = {}
     for hedge, name in ((False,"dca"),(True,"timing_hedge")):
         frame, log = replay(market, book, calendar, args.start, args.end, fees,
-                            finite(args.initial,"initial"), finite(args.monthly,"monthly"), hedge, args.cash_only, flows)
+                            finite(args.initial,"initial"), finite(args.monthly,"monthly"), hedge, args.cash_only, flows, args.annual_budget)
         results[name] = metrics(frame, log)
         sessions[name] = (frame, log)
     # Input fingerprint names identify data without publishing private paths.
@@ -265,7 +270,7 @@ def compare(args, book, calendar, fees):
                   history_start=str(market.index[0].date()),
                   flows_sha256=sha(args.flows) if args.flows else None,
                   initial=args.initial, monthly=None if flows is not None else args.monthly,
-                  fees=vars(fees), cash_only=args.cash_only, results=results)
+                  fees=vars(fees), cash_only=args.cash_only, annual_budget_fraction=args.annual_budget, results=results)
     out=Path(args.output)
     if out.exists():
         raise CoverageError("Output directory must be new")
@@ -343,6 +348,8 @@ def main():
     run.add_argument("--initial",type=float,default=100000.)
     run.add_argument("--monthly",type=float,default=1000.)
     run.add_argument("--flows")
+    run.add_argument("--annual-budget", type=float, default=DEFAULT_ANNUAL_BUDGET,
+                     help="Annual gross budget as a fraction of opening portfolio value, e.g. 0.0075")
     run.add_argument("--output",required=True)
     run.add_argument("--synthetic",action="store_true",help="Label a synthetic fixture explicitly")
     live=subs.add_parser("review")

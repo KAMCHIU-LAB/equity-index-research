@@ -41,6 +41,8 @@ flowchart LR
 
 新版增加统一的实际报价执行口径，历史回放与 IBKR 下单前复核共用合约、买卖价、费用和资金约束计算。已通过合成数据测试，真实历史报价复算待取得完整数据。[执行口径与运行指南](finance/research/spy-qqq-hedge/EXECUTION.md)
 
+[年度保费预算研究](finance/research/spy-qqq-hedge/BUDGET.md)检验 0–3% 的预算及交易成本压力，默认 0.75%。
+
 ## 长期配置与收益来源
 
 | 研究问题 | 报告 |

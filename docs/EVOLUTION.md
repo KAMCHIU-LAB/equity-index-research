@@ -69,3 +69,11 @@ The earlier experiment estimated premiums from volatility, leaving historical li
 Evidence [Execution specification](../finance/research/spy-qqq-hedge/EXECUTION.en.md) · [Synthetic tests](../finance/research/spy-qqq-hedge/test_quote_replay.py)
 
 Checks: 13 synthetic tests and offline verification of the original derived tables; complete historical quotes, live IBKR accounts and fills remain pending.
+
+## 2026-12-21 · Hedge budget sensitivity and operational dependencies
+
+The fixed 0.75% allocation constrained protection, and increasing it may erode compounding due to contract sizing and execution costs. The 297 frozen experiments vary budget, sample, friction and capital; the default remains 0.75%, with a configurable external-quote replay budget and explicit dependencies for daily screening and actual IBKR execution.
+
+Evidence [Budget study](../finance/research/spy-qqq-hedge/BUDGET.en.md) · [Results](../finance/research/spy-qqq-hedge/results/budget_sensitivity.csv)
+
+Checks: 297 model-priced experiments and 14 synthetic quote tests; live brokerage and full historical quote data remain pending.
