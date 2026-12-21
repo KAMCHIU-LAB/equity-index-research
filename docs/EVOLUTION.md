@@ -61,3 +61,11 @@ Release notes and study records were distributed across documents, making sequen
 Current checks: bilingual links, historical commit references, passed offline verification of published derived hedge tables and documentation diff check.
 
 For each version merged to GitHub, append or update the corresponding milestone with up to two sentences describing the problem and engineering decision, plus the commit references and verified outcomes.
+
+## 2026-12-21 · Research and trading execution alignment
+
+The earlier experiment estimated premiums from volatility, leaving historical listings, executable quotes and broker fees without a shared validation path. Historical replay and pre-order review now share SIP/OPRA quote fields, the market calendar, whole-contract sizing and cash budgets and stop on missing data.
+
+Evidence [Execution specification](../finance/research/spy-qqq-hedge/EXECUTION.en.md) · [Synthetic tests](../finance/research/spy-qqq-hedge/test_quote_replay.py)
+
+Checks: 13 synthetic tests and offline verification of the original derived tables; complete historical quotes, live IBKR accounts and fills remain pending.

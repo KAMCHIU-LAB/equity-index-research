@@ -4,6 +4,8 @@
 
 **Featured research project.** With identical cash contributions, test how much depends on purchase timing, the cost of protection and the ability to buy a whole spread. In 13 overlapping windows the selected simulation reduced drawdown in 12 and outperformed regular contributions in 7. The project measures the work required to act on the signals. Executable option returns still need validation.
 
+**2026-12-21 execution alignment.** The [shared external-quote path](EXECUTION.en.md) applies identical quote fields, bid/ask prices, contract specifications, funding and fee rules to historical replay and IBKR pre-order review. The 16.17% result below comes from the original model experiment; complete historical quote validation is pending.
+
 ## Architecture and execution
 
 ```mermaid
@@ -12,6 +14,8 @@ flowchart LR
   B --> C[engine.py generates purchase and risk signals]
   C --> D[Whole spreads, cash flows and unit value]
   D --> E[Eight derived tables]
+  G[SIP and OPRA quotes, daily signals and calendar] --> H[Shared quote calculation]
+  H --> I[Historical replay and broker pre-order review]
   E --> F[verify.py checks trades and estimates time]
 ```
 

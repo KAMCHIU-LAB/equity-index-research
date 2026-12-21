@@ -26,6 +26,8 @@ flowchart LR
     K[本地行情、宽度、利率和波动率] --> L[标普与纳指组合模拟]
     L --> M[衍生交易记录与实验结果]
     M --> N[离线核验与耗时估算]
+    O[SIP 与 OPRA 报价及日线] --> P[统一报价核算]
+    P --> Q[历史回放与下单前复核]
     J[已发布 ETF 结果] --> I
 ```
 
@@ -36,6 +38,8 @@ flowchart LR
 ## 有价值的项目探究 · 标普与纳指各半，买保护值得吗？
 
 [双指数择时与期权对冲](finance/research/spy-qqq-hedge/README.md)把整张合约门槛、保费来源和执行时间放在同一组对照中。88 组探索之后，候选方案在 13 个重叠窗口中有 12 个回撤更小，7 个年化跑赢定投。期权价格采用模型估算。[离线核验](finance/research/spy-qqq-hedge/verify.py) · [每月触发统计](finance/research/spy-qqq-hedge/results/activity.csv)
+
+新版增加统一的实际报价执行口径，历史回放与 IBKR 下单前复核共用合约、买卖价、费用和资金约束计算。已通过合成数据测试，真实历史报价复算待取得完整数据。[执行口径与运行指南](finance/research/spy-qqq-hedge/EXECUTION.md)
 
 ## 长期配置与收益来源
 

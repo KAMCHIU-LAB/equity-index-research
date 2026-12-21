@@ -15,6 +15,12 @@ python3.12 "$study/study.py" --output /tmp/spy-qqq-replay
 python3.12 "$study/verify.py" --compare /tmp/spy-qqq-replay
 ```
 
+新增的[统一实际报价路径](finance/research/spy-qqq-hedge/EXECUTION.md)另需 SIP、OPRA 报价、统一日线和交易日历。先运行合成数据测试，真实数据完整后按链接中的命令完成定投对照与券商下单前复核。
+
+```sh
+python3.12 -m unittest discover -s "$study" -p test_quote_replay.py
+```
+
 ## 环境
 
 在仓库根目录使用 Python 3.12。归因用 NumPy 和 SciPy，CAPE 工作簿用 xlrd，重新制图用 Matplotlib。其他计算使用 Python 标准库。以下为本地验证的版本。

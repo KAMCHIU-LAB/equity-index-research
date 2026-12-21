@@ -15,6 +15,12 @@ python3.12 "$study/study.py" --output /tmp/spy-qqq-replay
 python3.12 "$study/verify.py" --compare /tmp/spy-qqq-replay
 ```
 
+The [aligned external-quote path](finance/research/spy-qqq-hedge/EXECUTION.en.md) requires SIP and OPRA quotes, a shared daily panel and an exchange calendar. Run the synthetic test suite first; the guide contains the paired comparison and broker pre-order review commands for complete external data.
+
+```sh
+python3.12 -m unittest discover -s "$study" -p test_quote_replay.py
+```
+
 ## Environment
 
 Run from the repository root with Python 3.12, preferably in a virtual environment. Attribution uses NumPy and SciPy, the CAPE workbook uses xlrd, and chart regeneration uses Matplotlib. The remaining calculations use the standard library. The versions recorded in the original reproduction guide are:

@@ -22,6 +22,8 @@ flowchart LR
     K[Local ETF, breadth, rate and volatility files] --> L[SPY and QQQ simulation]
     L --> M[Derived trades and experiment tables]
     M --> N[Offline checks and workload estimates]
+    O[SIP and OPRA quotes and daily signals] --> P[Shared execution calculation]
+    P --> Q[Historical replay and pre-order review]
     J[Published ETF results] --> I
 ```
 
@@ -32,6 +34,8 @@ The repository includes reports, figures, derived results and SHA-256 fingerprin
 ## Featured research project · SPY and QQQ downside protection
 
 [What does a hedge cost in money and time?](finance/research/spy-qqq-hedge/README.en.md) The study tests 88 variants and shows why whole-contract sizing, cash availability and the choice of expiry matter. Across 13 overlapping windows, the selected simulation had a smaller drawdown than regular investing in 12 and a higher annualized return in 7. Prices are modeled. [Check the results offline](finance/research/spy-qqq-hedge/verify.py) · [Monthly activity](finance/research/spy-qqq-hedge/results/activity.csv)
+
+The aligned quote path shares contract selection, bid/ask pricing, fees and funding constraints between historical replay and IBKR pre-order review. Synthetic tests have passed; a licensed historical quote replay is pending. [Execution specification and commands](finance/research/spy-qqq-hedge/EXECUTION.en.md)
 
 ## Start with a comparison
 
