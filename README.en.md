@@ -35,6 +35,8 @@ The repository includes reports, figures, derived results and SHA-256 fingerprin
 
 [What does a hedge cost in money and time?](finance/research/spy-qqq-hedge/README.en.md) The study tests 88 variants and shows why whole-contract sizing, cash availability and the choice of expiry matter. Across 13 overlapping windows, the selected simulation had a smaller drawdown than regular investing in 12 and a higher annualized return in 7. Prices are modeled. [Check the results offline](finance/research/spy-qqq-hedge/verify.py) · [Monthly activity](finance/research/spy-qqq-hedge/results/activity.csv)
 
+Equity tranches replay at the next U.S. session's 09:30 ET open, or 22:30/21:30 China time in standard/daylight time. Options and month-end sweeps use a separate pre-close window. [Bilingual timing and execution convention](finance/research/spy-qqq-hedge/EXECUTION.en.md)
+
 The aligned quote path shares contract selection, bid/ask pricing, fees and funding constraints between historical replay and IBKR pre-order review. Synthetic tests have passed; a licensed historical quote replay is pending. [Execution specification and commands](finance/research/spy-qqq-hedge/EXECUTION.en.md)
 
 [Annual hedge budget sensitivity](finance/research/spy-qqq-hedge/BUDGET.en.md) examines 0–3% caps and execution friction, retaining a 0.75% default.

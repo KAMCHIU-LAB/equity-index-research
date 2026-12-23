@@ -77,3 +77,11 @@ The fixed 0.75% allocation constrained protection, and increasing it may erode c
 Evidence [Budget study](../finance/research/spy-qqq-hedge/BUDGET.en.md) · [Results](../finance/research/spy-qqq-hedge/results/budget_sensitivity.csv)
 
 Checks: 297 model-priced experiments and 14 synthetic quote tests; live brokerage and full historical quote data remain pending.
+
+## 2026-12-23 · China evening purchases and signal timing
+
+The daily alert ran before the U.S. close, so some “next session open” prompts arrived after that execution had passed; hedge and month-end review times also fell in early morning China time. Reports now wait for the latest completed session and the 16:15 ET Cboe close, preserve equity fills at the next U.S. session's 09:30 ET opening with China-time conversion, and flag pre-close transactions as unavailable for evening-only execution unless the replay is rerun.
+
+Evidence: [Purchase rules](../finance/research/spy-qqq-hedge/README.en.md) · [Execution convention](../finance/research/spy-qqq-hedge/EXECUTION.en.md)
+
+Checks: bilingual timing notes cross-checked against the replay timestamps; no strategy code or backtest returns changed.
