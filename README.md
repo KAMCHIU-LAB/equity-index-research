@@ -39,6 +39,8 @@ flowchart LR
 
 [双指数择时与期权对冲](finance/research/spy-qqq-hedge/README.md)把整张合约门槛、保费来源和执行时间放在同一组对照中。88 组探索之后，候选方案在 13 个重叠窗口中有 12 个回撤更小，7 个年化跑赢定投。期权价格采用模型估算。[离线核验](finance/research/spy-qqq-hedge/verify.py) · [每月触发统计](finance/research/spy-qqq-hedge/results/activity.csv)
 
+分批股票买入按下一美股交易日 09:30 ET 开盘回放，换算为中国时间冬令时 22:30、夏令时 21:30；期权与月底收尾采用收盘前时点，属于另一执行窗口。[中英文时区与执行口径](finance/research/spy-qqq-hedge/EXECUTION.md)
+
 新版增加统一的实际报价执行口径，历史回放与 IBKR 下单前复核共用合约、买卖价、费用和资金约束计算。已通过合成数据测试，真实历史报价复算待取得完整数据。[执行口径与运行指南](finance/research/spy-qqq-hedge/EXECUTION.md)
 
 [年度保费预算研究](finance/research/spy-qqq-hedge/BUDGET.md)检验 0–3% 的预算及交易成本压力，默认 0.75%。

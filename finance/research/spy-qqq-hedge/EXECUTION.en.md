@@ -26,12 +26,18 @@ flowchart LR
 | Field | Historical replay and broker review |
 |---|---|
 | Daily signals | One consistently sourced regular-session SPY/QQQ/RSP close and RSP low series, with separate dividend-adjusted total-return columns. Official Cboe VIX/VXN closing values and a consistent point-in-time breadth definition. |
-| Timestamp | Previous completed session generates the risk signal. Execute/review against the next 15:55 New York snapshot, 12:55 on early closes. Index opening batches use 09:30 snapshots; month-end residual buys use the pre-close snapshot. Explicit calendar and New York timezone. |
+| Timestamp | Previous completed session generates the risk signal. Execute/review against the next 15:55 New York snapshot, 12:55 on early closes. Index purchase batches use the next session's 09:30 opening snapshot; month-end residual buys use the pre-close snapshot. Explicit calendar and New York timezone. |
 | Contracts | QQQ put strikes at 95%/85% of signal-day close, rounded to whole dollars; first Friday at least 21 days out, moved back for holidays. Require exact standard USD deliverables of 100 shares. Missing contracts halt the evaluation/review, with no nearby-strike or theoretical substitute. |
 | Quotes | SIP best bid/ask for ETFs and OPRA best bid/ask for options. Buys cross ask, sells cross bid; both option legs share one timestamp and displayed size is checked. Synchronous midpoints mark the portfolio. |
 | Fees | Explicit per-contract per-leg option cost, per-share equity cost and stock order minimum. Same schedule for review and replay, including stock bid/ask and financing friction. Actual IBKR fees may vary by venue, tier and execution. |
 | Funding and sizing | Annual gross opening allowance 0.75% of year-opening assets plus that day's flow. Use available cash first and sell proportional stock if needed, or use `--cash-only`. Size limited by allowance, 50% pooled notional, whole contracts and displayed size. Timing buys use one-third, one-half, then all remaining available investment cash; sweep residual at month end. |
 | Exit and state | One opening per weakness episode. Close on QQQ recovery or the session before expiry and reinvest positive proceeds equally. Never substitute theoretical expiry settlement for absent market quotes. |
+
+### Signal and execution in China time
+
+- A daily report uses the most recent **completed U.S. trading session**, not mechanically the previous calendar day. Read its close after 05:25 China time, allowing for the official Cboe VIX/VXN close at 16:15 ET. If required data is not published or is incomplete, defer the decision and mark it non-executable.
+- Historical equity tranches fill at the next U.S. session's 09:30 ET opening snapshot. That is 22:30 China time during U.S. standard time and 21:30 during daylight time. Weekends and exchange holidays follow the U.S. trading calendar, so the next session may fall on a later China calendar date.
+- Hedge entry/exit reviews and the month-end cash sweep remain at 15:55 ET, or 12:55 on early closes. These map to 04:55/03:55 and 01:55/00:55 the following China day (standard/daylight time). They are not evening openings. If the user cannot trade then, treat the result as a research convention, not as an execution matching the backtest; moving fills to an evening session requires a new replay using the same data, fee and funding constraints.
 
 Moving execution from the prior study's next close to five minutes before close is a new convention requiring quote-based validation. Original model results stay available for comparison. Notional coverage does not establish actual delta protection.
 
